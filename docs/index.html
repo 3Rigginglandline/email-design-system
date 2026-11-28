@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Email Design System — Live Block &amp; Flow Gallery (by FlowCandy)</title>
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --ink: #161614;
+      --muted: #5f5c56;
+      --border: #e3dfd6;
+      --accent: #9a3412;
+      --dark: #161614;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 28px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .header-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+    .brand span {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .segmented {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px;
+    }
+    .segmented button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .segmented button.active {
+      background: var(--ink);
+      color: #fff;
+    }
+    .install-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      background: var(--ink);
+      color: #fafaf8;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 0;
+      cursor: pointer;
+    }
+    .install-pill:hover { opacity: 0.9; }
+    main {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 24px 28px 60px;
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 24px;
+    }
+    @media (max-width: 900px) {
+      main { grid-template-columns: 1fr; }
+    }
+    aside {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      height: fit-content;
+      max-height: calc(100vh - 110px);
+      overflow-y: auto;
+      position: sticky;
+      top: 86px;
+    }
+    .search-box {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    .cat-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 14px 4px 6px;
+    }
+    .item-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      padding: 8px 10px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .item-btn:hover { background: var(--bg); }
+    .item-btn.active {
+      background: #efeae1;
+      border-color: #d6cec0;
+      font-weight: 700;
+    }
+    .item-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .stage {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .stage-top {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .stage-title {
+      margin: 0 0 4px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      font-weight: 400;
+    }
+    .stage-meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+    .badge.klaviyo { background: #161614; color: #fff; border-color: #161614; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #fff;
+    }
+    .btn.secondary {
+      background: #fff;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .canvas-wrap {
+      padding: 28px 20px;
+      background: #eae7df;
+      display: flex;
+      justify-content: center;
+      min-height: 520px;
+      transition: background 0.2s ease;
+    }
+    .canvas-wrap.dark-preview {
+      background: #0b0b0a;
+    }
+    iframe#previewFrame {
+      border: 1px solid rgba(0,0,0,0.12);
+      border-radius: 8px;
+      background: #fff;
+      width: 640px;
+      min-height: 620px;
+      transition: width 0.2s ease;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    iframe#previewFrame.mobile {
+      width: 375px;
+    }
+    .details-bar {
+      padding: 18px 22px;
+      border-top: 1px solid var(--border);
+      background: #faf9f6;
+      font-size: 13px;
+    }
+    .details-bar h3 {
+      margin: 0 0 8px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .slot-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .slot-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    pre.code-box {
+      display: none;
+      margin: 12px 0 0;
+      padding: 14px;
+      background: #161614;
+      color: #f4f3ef;
+      border-radius: 8px;
+      font-size: 12px;
+      overflow-x: auto;
+      max-height: 360px;
+    }
+    pre.code-box.open { display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Email Design System</h1>
+        <span id="statsLabel">by FlowCandy · Open Source (MIT)</span>
+      </div>
+      <div class="controls">
+        <div class="segmented" role="group" aria-label="View Mode">
+          <button id="tabFlows" class="active">16 Flow Blueprints</button>
+          <button id="tabBlocks">Modular Blocks</button>
+        </div>
+        <div class="segmented" role="group" aria-label="Viewport">
+          <button id="vpDesktop" class="active">Desktop 600px</button>
+          <button id="vpMobile">Mobile 375px</button>
+        </div>
+        <div class="segmented" role="group" aria-label="Theme">
+          <button id="modeLight" class="active">Light</button>
+          <button id="modeDark">Dark</button>
+        </div>
+        <button class="install-pill" id="copyInstall" title="Copy skills CLI install command">npx skills add flowcandy/email-design-system</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <aside>
+      <input class="search-box" id="searchInput" type="search" placeholder="Filter blocks or flows..." />
+      <div id="navList"></div>
+    </aside>
+
+    <section class="stage">
+      <div class="stage-top">
+        <div>
+          <h2 class="stage-title" id="itemTitle">Loading...</h2>
+          <p class="stage-meta" id="itemDesc"></p>
+          <div class="badges" id="itemBadges"></div>
+        </div>
+        <div class="actions">
+          <button class="btn secondary" id="toggleCodeBtn">View Klaviyo HTML</button>
+          <button class="btn" id="copyHtmlBtn">Copy Klaviyo HTML</button>
+        </div>
+      </div>
+
+      <div class="canvas-wrap" id="canvasWrap">
+        <iframe id="previewFrame" title="Email preview"></iframe>
+      </div>
+
+      <div class="details-bar">
+        <h3 id="anatomyHeading">Anatomy &amp; Slot Contracts</h3>
+        <div class="slot-list" id="slotList"></div>
+        <pre class="code-box" id="codeBox"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="./gallery-data.js"></script>
+  <script>
+    const DATA = window.EDS_GALLERY_DATA;
+    let currentTab = 'flows';
+    let currentId = DATA.flows[0].id;
+    let viewport = 'desktop';
+    let theme = 'light';
+    let query = '';
+
+    document.getElementById('statsLabel').textContent =
+      `by FlowCandy · ${DATA.block_count} Blocks · ${DATA.flow_count} Flows · MIT`;
+    document.getElementById('tabBlocks').textContent = `${DATA.block_count} Modular Blocks`;
+    document.getElementById('tabFlows').textContent = `${DATA.flow_count} Flow Blueprints`;
+
+    function getCurrentItem() {
+      return currentTab === 'flows'
+        ? DATA.flows.find((f) => f.id === currentId) || DATA.flows[0]
+        : DATA.blocks.find((b) => b.id === currentId) || DATA.blocks[0];
+    }
+
+    function renderNav() {
+      const container = document.getElementById('navList');
+      container.innerHTML = '';
+      const q = query.trim().toLowerCase();
+
+      if (currentTab === 'flows') {
+        const stages = [...new Set(DATA.flows.map((f) => f.stage))];
+        for (const stage of stages) {
+          const items = DATA.flows.filter((f) =>
+            f.stage === stage && (!q || f.name.toLowerCase().includes(q) || f.id.toLowerCase().includes(q))
+          );
+          if (!items.length) continue;
+          const lbl = document.createElement('div');
+          lbl.className = 'cat-label';
+          lbl.textContent = stage;
+          container.appendChild(lbl);
+          for (const f of items) {
+            const btn = document.createElement('button');
+            btn.className = 'item-btn' + (f.id === currentId ? ' active' : '');
+            btn.innerHTML = `<span>${f.name}</span><span class="item-id">${f.kb}KB</span>`;
+            btn.onclick = () => { currentId = f.id; renderAll(); };
+            container.appendChild(btn);
+          }
+        }
+      } else {
+        for (const cat of DATA.categories) {
+          const items = DATA.blocks.filter((b) =>
+            b.category === cat && (!q || b.name.toLowerCase().includes(q) || b.id.toLowerCase().includes(q) || b.description.toLowerCase().includes(q))
+          );
+          if (!items.length) continue;
+          const lbl = document.createElement('div');
+          lbl.className = 'cat-label';
+          lbl.textContent = cat;
+          container.appendChild(lbl);
+          for (const b of items) {
+            const btn = document.createElement('button');
+            btn.className = 'item-btn' + (b.id === currentId ? ' active' : '');
+            btn.innerHTML = `<span>${b.name}</span><span class="item-id">${b.id}</span>`;
+            btn.onclick = () => { currentId = b.id; renderAll(); };
+            container.appendChild(btn);
+          }
+        }
+      }
+    }
+
+    function injectDarkPreview(html) {
+      if (theme !== 'dark') return html;
+      const darkOverride = `<style>
+        html, body, .dm-canvas { background-color: #0E0E0D !important; }
+        .dm-surface { background-color: #181816 !important; }
+        .dm-muted { background-color: #22221F !important; }
+        .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
+        .dm-border { border-color: #34332F !important; }
+        .dm-text { color: #F5F4F0 !important; }
+        .dm-sub { color: #C2BFB7 !important; }
+        .dm-btn { background-color: #F5F4F0 !important; color: #141413 !important; border-color: #F5F4F0 !important; }
+        .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
+      </style>`;
+      return html.replace('</head>', darkOverride + '</head>');
+    }
+
+    function renderStage() {
+      const item = getCurrentItem();
+      document.getElementById('itemTitle').textContent = item.name;
+      document.getElementById('itemDesc').textContent = currentTab === 'flows'
+        ? `Subject: "${item.email_title}" · Preheader: "${item.preheader}"`
+        : `${item.klaviyo_name} — ${item.description}`;
+
+      const badges = document.getElementById('itemBadges');
+      if (currentTab === 'flows') {
+        badges.innerHTML = `
+          <span class="badge klaviyo">Klaviyo USER_DRAGGABLE</span>
+          <span class="badge">${item.block_ids.length} Modular Blocks</span>
+          <span class="badge">${item.kb} KB / 80 KB Budget</span>
+          <span class="badge">${item.stage}</span>
+        `;
+      } else {
+        badges.innerHTML = `
+          <span class="badge klaviyo">${item.id}</span>
+          <span class="badge">${item.category}</span>
+          <span class="badge">${(item.byte_size / 1024).toFixed(1)} KB</span>
+          ${item.supports_dynamic_data ? '<span class="badge">Dynamic Klaviyo Tags</span>' : ''}
+        `;
+      }
+
+      const frame = document.getElementById('previewFrame');
+      frame.className = viewport === 'mobile' ? 'mobile' : '';
+      document.getElementById('canvasWrap').className = 'canvas-wrap' + (theme === 'dark' ? ' dark-preview' : '');
+
+      const previewDoc = injectDarkPreview(item.preview_html);
+      frame.srcdoc = previewDoc;
+      frame.onload = () => {
+        try {
+          const h = frame.contentDocument.documentElement.scrollHeight;
+          frame.style.height = Math.max(420, Math.min(h + 24, 3400)) + 'px';
+        } catch (_) {}
+      };
+
+      const slotList = document.getElementById('slotList');
+      if (currentTab === 'flows') {
+        document.getElementById('anatomyHeading').textContent = 'Ordered Lego-Brick Block Stack';
+        slotList.innerHTML = item.block_ids.map((id) => `<span class="slot-chip">${id}</span>`).join('');
+      } else {
+        document.getElementById('anatomyHeading').textContent = 'Editable Slot Contracts & Dynamic Variables';
+        const chips = Object.entries(item.slots || {}).map(([k, v]) => {
+          const limit = v.max_words ? `max ${v.max_words}w` : (v.aspect || v.type || 'slot');
+          return `<span class="slot-chip">${k} (${limit})</span>`;
+        });
+        for (const v of (item.dynamic_vars || [])) {
+          chips.push(`<span class="slot-chip">${v}</span>`);
+        }
+        slotList.innerHTML = chips.length ? chips.join('') : '<span class="slot-chip">Token-driven layout</span>';
+      }
+
+      document.getElementById('codeBox').textContent = item.klaviyo_html;
+    }
+
+    function renderAll() {
+      renderNav();
+      renderStage();
+    }
+
+    document.getElementById('tabFlows').onclick = () => {
+      currentTab = 'flows';
+      currentId = DATA.flows[0].id;
+      document.getElementById('tabFlows').classList.add('active');
+      document.getElementById('tabBlocks').classList.remove('active');
+      renderAll();
+    };
+    document.getElementById('tabBlocks').onclick = () => {
+      currentTab = 'blocks';
+      currentId = DATA.blocks[0].id;
+      document.getElementById('tabBlocks').classList.add('active');
+      document.getElementById('tabFlows').classList.remove('active');
+      renderAll();
+    };
+    document.getElementById('vpDesktop').onclick = () => {
+      viewport = 'desktop';
+      document.getElementById('vpDesktop').classList.add('active');
+      document.getElementById('vpMobile').classList.remove('active');
+      renderStage();
+    };
+    document.getElementById('vpMobile').onclick = () => {
+      viewport = 'mobile';
+      document.getElementById('vpMobile').classList.add('active');
+      document.getElementById('vpDesktop').classList.remove('active');
+      renderStage();
+    };
+    document.getElementById('modeLight').onclick = () => {
+      theme = 'light';
+      document.getElementById('modeLight').classList.add('active');
+      document.getElementById('modeDark').classList.remove('active');
+      renderStage();
+    };
+    document.getElementById('modeDark').onclick = () => {
+      theme = 'dark';
+      document.getElementById('modeDark').classList.add('active');
+      document.getElementById('modeLight').classList.remove('active');
+      renderStage();
+    };
+    document.getElementById('searchInput').oninput = (e) => {
+      query = e.target.value;
+      renderNav();
+    };
+    document.getElementById('toggleCodeBtn').onclick = () => {
+      document.getElementById('codeBox').classList.toggle('open');
+    };
+    document.getElementById('copyHtmlBtn').onclick = async () => {
+      const btn = document.getElementById('copyHtmlBtn');
+      await navigator.clipboard.writeText(getCurrentItem().klaviyo_html);
+      btn.textContent = 'Copied Klaviyo HTML!';
+      setTimeout(() => { btn.textContent = 'Copy Klaviyo HTML'; }, 1600);
+    };
+    document.getElementById('copyInstall').onclick = async () => {
+      const btn = document.getElementById('copyInstall');
+      await navigator.clipboard.writeText('npx skills add flowcandy/email-design-system');
+      btn.textContent = 'Copied install command!';
+      setTimeout(() => { btn.textContent = 'npx skills add flowcandy/email-design-system'; }, 1600);
+    };
+
+    renderAll();
+  </script>
+</body>
+</html>

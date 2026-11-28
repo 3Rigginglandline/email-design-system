@@ -1,0 +1,71 @@
+{
+  "brand": {
+    "name": "Atelier Studio",
+    "tagline": "Modern essentials, designed to last.",
+    "url": "https://atelierstudio.example",
+    "support_email": "care@atelierstudio.example",
+    "logo_light_url": "",
+    "logo_dark_url": "",
+    "logo_width": 150,
+    "sms_number": "12345",
+    "sms_keyword": "VIP"
+  },
+  "colors": {
+    "bg_canvas": "#F4F3EF",
+    "bg_surface": "#FFFFFF",
+    "bg_muted": "#F8F7F4",
+    "bg_accent_soft": "#EFECE6",
+    "bg_dark": "#161614",
+    "text_primary": "#161614",
+    "text_secondary": "#55534E",
+    "text_muted": "#6B6862",
+    "text_inverse": "#FAFAF8",
+    "text_inverse_muted": "#C8C5BD",
+    "accent_primary": "#161614",
+    "accent_text": "#FFFFFF",
+    "accent_highlight": "#9A3412",
+    "border_subtle": "#E6E3DC",
+    "border_dark": "#2E2D29",
+    "star_color": "#B45309",
+    "success_color": "#166534",
+    "danger_color": "#991B1B"
+  },
+  "typography": {
+    "font_display": "Georgia, 'Times New Roman', serif",
+    "font_body": "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif",
+    "font_mono": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace",
+    "google_fonts_url": "",
+    "size_h1": "34px",
+    "line_h1": "1.15",
+    "size_h2": "24px",
+    "line_h2": "1.22",
+    "size_h3": "17px",
+    "line_h3": "1.3",
+    "size_body": "16px",
+    "line_body": "1.6",
+    "size_small": "13px",
+    "size_micro": "12px"
+  },
+  "layout": {
+    "container_width": 600,
+    "padding_x": "32px",
+    "padding_y": "32px",
+    "radius_card": "8px",
+    "radius_button": "6px",
+    "radius_badge": "999px"
+  },
+  "footer": {
+    "reason_text": "You are receiving this email because you subscribed at {{ organization.name }}.",
+    "nav_links": [
+      { "label": "Shop All", "url": "https://atelierstudio.example/shop" },
+      { "label": "Best Sellers", "url": "https://atelierstudio.example/best-sellers" },
+      { "label": "Our Story", "url": "https://atelierstudio.example/about" },
+      { "label": "Help Center", "url": "https://atelierstudio.example/help" }
+    ],
+    "social_links": [
+      { "label": "Instagram", "url": "https://instagram.com" },
+      { "label": "TikTok", "url": "https://tiktok.com" },
+      { "label": "YouTube", "url": "https://youtube.com" }
+    ]
+  }
+}

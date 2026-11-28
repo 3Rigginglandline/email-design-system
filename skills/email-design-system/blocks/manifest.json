@@ -1,0 +1,2105 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-11-28T17:48:44.892Z",
+  "atom_count": 5,
+  "block_count": 56,
+  "atoms": [
+    {
+      "id": "ATOM-PREHEADER",
+      "name": "Hidden Preheader + Whitespace Hack",
+      "category": "Atoms",
+      "description": "Controls inbox preview snippet and pads with zero-width non-joiners so header links never bleed into the preview.",
+      "file": "blocks/atoms/ATOM-PREHEADER.html"
+    },
+    {
+      "id": "ATOM-BTN",
+      "name": "Bulletproof CTA Button (Primary & Outline)",
+      "category": "Atoms",
+      "description": "Outlook-safe table button with ≥44px mobile tap target, token-driven radius, and dark-mode inversion class.",
+      "file": "blocks/atoms/ATOM-BTN.html"
+    },
+    {
+      "id": "ATOM-BADGE",
+      "name": "Eyebrow Badge / Pill Tag",
+      "category": "Atoms",
+      "description": "Compact uppercase pill tag for NEW, BEST SELLER, SAVE 20%, or RESTOCKED callouts.",
+      "file": "blocks/atoms/ATOM-BADGE.html"
+    },
+    {
+      "id": "ATOM-SPACER",
+      "name": "Outlook-Safe Spacer & Hairline Divider",
+      "category": "Atoms",
+      "description": "Explicit height table row and 1px hairline divider that never collapses in classic Outlook.",
+      "file": "blocks/atoms/ATOM-SPACER.html"
+    },
+    {
+      "id": "ATOM-LOGO",
+      "name": "Dark-Mode-Safe Brand Logo",
+      "category": "Atoms",
+      "description": "Renders crisp wordmark or light/dark adaptive logo pair so transparent dark logos never vanish in dark mode.",
+      "file": "blocks/atoms/ATOM-LOGO.html"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "HDR-01",
+      "name": "Minimal Centered Logo Header",
+      "category": "Headers",
+      "klaviyo_name": "EDS | HDR-01 — Minimal Centered Logo Header",
+      "description": "Clean centered brand wordmark/logo with bottom hairline rule. Ideal for welcome, cart, and editorial emails.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "abandon-cart",
+        "post-purchase",
+        "campaign"
+      ],
+      "byte_size": 708,
+      "file": "blocks/HDR-01.html",
+      "slots": {
+        "logo_alt": {
+          "max_words": 4,
+          "default": "Atelier Studio"
+        }
+      }
+    },
+    {
+      "id": "HDR-02",
+      "name": "Logo + Navigation Links Header",
+      "category": "Headers",
+      "klaviyo_name": "EDS | HDR-02 — Logo + Nav Links Header",
+      "description": "Centered brand wordmark paired with 4 scannable category links. Great for campaigns and cross-sell flows.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign",
+        "cross-sell",
+        "active-on-site"
+      ],
+      "byte_size": 1834,
+      "file": "blocks/HDR-02.html",
+      "slots": {
+        "nav_1": {
+          "max_words": 2,
+          "default": "Shop All"
+        },
+        "nav_2": {
+          "max_words": 2,
+          "default": "Best Sellers"
+        },
+        "nav_3": {
+          "max_words": 2,
+          "default": "Bundles"
+        },
+        "nav_4": {
+          "max_words": 2,
+          "default": "Our Story"
+        }
+      }
+    },
+    {
+      "id": "HDR-03",
+      "name": "Split Logo + Utility CTA Header",
+      "category": "Headers",
+      "klaviyo_name": "EDS | HDR-03 — Split Logo + Utility CTA",
+      "description": "Left-aligned logo with right-aligned compact utility link (Account, Shop, or Cart). Stacks cleanly on mobile.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "abandon-cart",
+        "abandon-checkout",
+        "replenishment"
+      ],
+      "byte_size": 1800,
+      "file": "blocks/HDR-03.html",
+      "slots": {
+        "utility_label": {
+          "max_words": 3,
+          "default": "View Cart →"
+        },
+        "utility_url": {
+          "max_words": 1,
+          "default": "{{tokens.brand.url}}/cart"
+        }
+      }
+    },
+    {
+      "id": "BAN-01",
+      "name": "Free Shipping Threshold Strip",
+      "category": "Banners",
+      "klaviyo_name": "EDS | BAN-01 — Free Shipping Strip",
+      "description": "High-contrast top utility bar communicating free shipping threshold or core store perk.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "abandon-cart",
+        "campaign"
+      ],
+      "byte_size": 591,
+      "file": "blocks/BAN-01.html",
+      "slots": {
+        "banner_text": {
+          "max_words": 10,
+          "default": "Complimentary shipping on orders $65+ · 30-day guarantee"
+        }
+      }
+    },
+    {
+      "id": "BAN-02",
+      "name": "Urgency Promo Notification Bar",
+      "category": "Banners",
+      "klaviyo_name": "EDS | BAN-02 — Urgency Promo Bar",
+      "description": "Accent-colored announcement strip for limited drops, price drops, restocks, and expiring offers.",
+      "surface": "accent_highlight",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "price-drop",
+        "back-in-stock",
+        "abandon-checkout",
+        "campaign"
+      ],
+      "byte_size": 585,
+      "file": "blocks/BAN-02.html",
+      "slots": {
+        "banner_text": {
+          "max_words": 11,
+          "default": "Limited Restock: Back in small batches — ships within 24 hours"
+        }
+      }
+    },
+    {
+      "id": "BAN-03",
+      "name": "VIP / Store Credit Alert Bar",
+      "category": "Banners",
+      "klaviyo_name": "EDS | BAN-03 — VIP / Store Credit Alert",
+      "description": "Personalized top bar surfacing dynamic Klaviyo loyalty points or expiring store credit balance.",
+      "surface": "bg_accent_soft",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ first_name|default:'Friend' }}",
+        "{{ person|lookup:'store_credit'|default:'$15' }}"
+      ],
+      "best_for_flows": [
+        "loyalty-credits-referral",
+        "winback-sunset"
+      ],
+      "byte_size": 672,
+      "file": "blocks/BAN-03.html",
+      "slots": {
+        "banner_text": {
+          "max_words": 12,
+          "default": "{{ first_name|default:'Friend' }}, you have {{ person|lookup:'store_credit'|default:'$15' }} in store credit waiting →"
+        }
+      }
+    },
+    {
+      "id": "HERO-01",
+      "name": "Full-Bleed Image + Live-Text Hero",
+      "category": "Heroes",
+      "klaviyo_name": "EDS | HERO-01 — Full-Bleed Editorial Hero",
+      "description": "Flagship DTC hero: edge-to-edge swappable image above live editable eyebrow, serif headline, subhead, and bulletproof CTA.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "campaign"
+      ],
+      "byte_size": 3049,
+      "file": "blocks/HERO-01.html",
+      "slots": {
+        "hero_image_url": {
+          "type": "image",
+          "aspect": "600x400",
+          "default": "./assets/placeholders/hero-editorial.png"
+        },
+        "hero_image_alt": {
+          "max_words": 8,
+          "default": "Signature daily essentials arranged on travertine stone"
+        },
+        "eyebrow": {
+          "max_words": 4,
+          "default": "NEW ARRIVAL · VOL. 04"
+        },
+        "headline": {
+          "max_words": 8,
+          "default": "Daily rituals built to outlast trends."
+        },
+        "body": {
+          "max_words": 24,
+          "default": "Small-batch botanical essentials formulated without synthetic fillers. Thoughtfully made for sensitive skin and quiet mornings."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Explore The Collection"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/shop"
+        }
+      }
+    },
+    {
+      "id": "HERO-02",
+      "name": "Split 50/50 Editorial Hero",
+      "category": "Heroes",
+      "klaviyo_name": "EDS | HERO-02 — Split 50/50 Editorial Hero",
+      "description": "Two-column asymmetric hero (image left, live copy + CTA right) with Outlook ghost table and crisp mobile stack.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "cross-sell",
+        "replenishment",
+        "quiz-routine-finder"
+      ],
+      "byte_size": 2850,
+      "file": "blocks/HERO-02.html",
+      "slots": {
+        "hero_image_url": {
+          "type": "image",
+          "aspect": "280x340",
+          "default": "./assets/placeholders/product-spotlight.png"
+        },
+        "hero_image_alt": {
+          "max_words": 8,
+          "default": "Featured glass serum bottle in warm morning light"
+        },
+        "eyebrow": {
+          "max_words": 4,
+          "default": "CURATED PAIRING"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Ready for your next step?"
+        },
+        "body": {
+          "max_words": 22,
+          "default": "Pair your daily cleanser with our barrier-repair elixir for calmer skin by day seven."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Shop The Pairing"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/shop"
+        }
+      }
+    },
+    {
+      "id": "HERO-03",
+      "name": "Typography-First Hero (Image-Blocked Safe)",
+      "category": "Heroes",
+      "klaviyo_name": "EDS | HERO-03 — Typography-First Hero",
+      "description": "High-deliverability editorial hero with zero hero image dependency. Ideal for Cart, Post-Purchase, Active on Site, and Winback.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ first_name|default:'friend' }}"
+      ],
+      "best_for_flows": [
+        "abandon-cart",
+        "post-purchase",
+        "active-on-site",
+        "winback-sunset"
+      ],
+      "byte_size": 2128,
+      "file": "blocks/HERO-03.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "SAVED FOR YOU"
+        },
+        "headline": {
+          "max_words": 8,
+          "default": "Still thinking it over, {{ first_name|default:'friend' }}?"
+        },
+        "body": {
+          "max_words": 24,
+          "default": "We held your items in your bag so you can pick up right where you left off — backed by our 30-day guarantee."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Return To My Bag"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{ event.extra.checkout_url|default:tokens.brand.url }}"
+        }
+      }
+    },
+    {
+      "id": "HERO-04",
+      "name": "Dark Accent Launch Hero",
+      "category": "Heroes",
+      "klaviyo_name": "EDS | HERO-04 — Dark Accent Launch Hero",
+      "description": "Dramatic dark-band hero for VIP launches, subscription upgrades, and seasonal drops with crisp inverse typography.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "subscription-upsell",
+        "campaign"
+      ],
+      "byte_size": 1811,
+      "file": "blocks/HERO-04.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "AUTO-DELIVERY MEMBERS"
+        },
+        "headline": {
+          "max_words": 8,
+          "default": "Never run low. Save 20% every delivery."
+        },
+        "body": {
+          "max_words": 24,
+          "default": "Skip, pause, or swap your cadence in two clicks — plus free shipping on every refill order."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Upgrade & Save 20%"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/subscribe"
+        }
+      }
+    },
+    {
+      "id": "HERO-05",
+      "name": "Back-in-Stock Restock Alert Hero",
+      "category": "Heroes",
+      "klaviyo_name": "EDS | HERO-05 — Back-in-Stock Alert Hero",
+      "description": "High-urgency restock header with pill badge, punchy headline, and direct PDP CTA.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ event.ProductName|default:'Our #1 Best Seller' }}"
+      ],
+      "best_for_flows": [
+        "back-in-stock"
+      ],
+      "byte_size": 2282,
+      "file": "blocks/HERO-05.html",
+      "slots": {
+        "badge": {
+          "max_words": 3,
+          "default": "RESTOCK ALERT"
+        },
+        "headline": {
+          "max_words": 9,
+          "default": "It's back: {{ event.ProductName|default:'The Barrier Serum' }}."
+        },
+        "body": {
+          "max_words": 22,
+          "default": "You asked to be first in line. Our fresh batch just landed — grab yours before it sells out again."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Claim Mine Now"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{ event.URL|default:tokens.brand.url }}"
+        }
+      }
+    },
+    {
+      "id": "TEXT-01",
+      "name": "Single-Column Editorial Block",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-01 — Single-Column Editorial",
+      "description": "Clean, centered editorial section for brand story, education, or newsletter essays.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "post-purchase",
+        "campaign"
+      ],
+      "byte_size": 1362,
+      "file": "blocks/TEXT-01.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "WHY WE MADE THIS"
+        },
+        "headline": {
+          "max_words": 9,
+          "default": "Fewer ingredients, chosen with obsession."
+        },
+        "body": {
+          "max_words": 50,
+          "default": "Most formulas hide behind twenty filler ingredients. We spent fourteen months stripping ours down to five clinically proven botanicals that absorb cleanly and work together every morning."
+        },
+        "link_label": {
+          "max_words": 4,
+          "default": "Read our formulation standards →"
+        },
+        "link_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/about"
+        }
+      }
+    },
+    {
+      "id": "TEXT-02",
+      "name": "Founder Letter / Brand Note Card",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-02 — Founder Letter Card",
+      "description": "Warm paper-tinted founder note with editorial border, personal greeting, and signature block.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ first_name|default:'friend' }}"
+      ],
+      "best_for_flows": [
+        "welcome",
+        "post-purchase",
+        "winback-sunset"
+      ],
+      "byte_size": 1784,
+      "file": "blocks/TEXT-02.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "A NOTE FROM OUR FOUNDER"
+        },
+        "greeting": {
+          "max_words": 4,
+          "default": "Hi {{ first_name|default:'friend' }},"
+        },
+        "body_1": {
+          "max_words": 45,
+          "default": "Thank you for letting us into your inbox. We started this studio out of frustration with products that looked great on a shelf but left skin feeling worse by week two."
+        },
+        "body_2": {
+          "max_words": 35,
+          "default": "Every bottle is still mixed in small runs, and if anything ever falls short of your expectations, hit reply — my team reads every single note."
+        },
+        "signature": {
+          "max_words": 5,
+          "default": "Elena Vance, Founder"
+        }
+      }
+    },
+    {
+      "id": "TEXT-03",
+      "name": "Numbered 3-Step \"How It Works\"",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-03 — Numbered 3-Step Routine",
+      "description": "Three crisp numbered steps for post-purchase onboarding, usage education, or quiz routine breakdowns.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "post-purchase",
+        "quiz-routine-finder",
+        "welcome"
+      ],
+      "byte_size": 2939,
+      "file": "blocks/TEXT-03.html",
+      "slots": {
+        "headline": {
+          "max_words": 7,
+          "default": "Your 60-second daily ritual"
+        },
+        "step_1_title": {
+          "max_words": 4,
+          "default": "Cleanse gently"
+        },
+        "step_1_desc": {
+          "max_words": 16,
+          "default": "Massage two pumps onto damp skin for 30 seconds, then rinse with lukewarm water."
+        },
+        "step_2_title": {
+          "max_words": 4,
+          "default": "Press in 3 drops"
+        },
+        "step_2_desc": {
+          "max_words": 16,
+          "default": "Warm the serum between your palms and press evenly across face and neck."
+        },
+        "step_3_title": {
+          "max_words": 4,
+          "default": "Lock in moisture"
+        },
+        "step_3_desc": {
+          "max_words": 16,
+          "default": "Seal with our barrier cream morning and night for 24-hour hydration."
+        }
+      }
+    },
+    {
+      "id": "TEXT-04",
+      "name": "Ingredient / Material Anatomy Breakdown",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-04 — Ingredient / Material Breakdown",
+      "description": "2×2 clean specification grid highlighting active ingredients, fabrics, or craft details.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign",
+        "welcome",
+        "browse-abandon"
+      ],
+      "byte_size": 5690,
+      "file": "blocks/TEXT-04.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "WHAT IS INSIDE"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Four actives. Zero guesswork."
+        },
+        "ing_1_name": {
+          "max_words": 3,
+          "default": "2% Niacinamide"
+        },
+        "ing_1_desc": {
+          "max_words": 12,
+          "default": "Visibly calms redness and refines uneven texture."
+        },
+        "ing_2_name": {
+          "max_words": 3,
+          "default": "Ceramide NP"
+        },
+        "ing_2_desc": {
+          "max_words": 12,
+          "default": "Restores lipid barrier strength overnight."
+        },
+        "ing_3_name": {
+          "max_words": 3,
+          "default": "Squalane"
+        },
+        "ing_3_desc": {
+          "max_words": 12,
+          "default": "Weightless plant-derived moisture that never clogs."
+        },
+        "ing_4_name": {
+          "max_words": 3,
+          "default": "Oat Beta-Glucan"
+        },
+        "ing_4_desc": {
+          "max_words": 12,
+          "default": "Cushions reactive skin from environmental stress."
+        }
+      }
+    },
+    {
+      "id": "PROD-01",
+      "name": "Single Product Spotlight",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-01 — Single Product Spotlight",
+      "description": "High-focus 50/50 product card with badge, title, price, 1-line benefit, and single CTA.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "replenishment",
+        "campaign",
+        "welcome"
+      ],
+      "byte_size": 3509,
+      "file": "blocks/PROD-01.html",
+      "slots": {
+        "product_image": {
+          "type": "image",
+          "aspect": "240x280",
+          "default": "./assets/placeholders/product-1.png"
+        },
+        "badge": {
+          "max_words": 2,
+          "default": "BEST SELLER"
+        },
+        "product_title": {
+          "max_words": 5,
+          "default": "Daily Barrier Serum"
+        },
+        "product_price": {
+          "max_words": 2,
+          "default": "$48"
+        },
+        "product_desc": {
+          "max_words": 18,
+          "default": "Weightless hydration with 2% niacinamide and ceramides. 4.9★ across 2,100+ reviews."
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "Add To Bag"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/products/barrier-serum"
+        }
+      }
+    },
+    {
+      "id": "PROD-02",
+      "name": "2-Column Product Grid",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-02 — 2-Column Product Grid",
+      "description": "Clean 2-column showcase with image, concise title, price, 1-line subtitle, and compact CTA.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "quiz-routine-finder",
+        "loyalty-credits-referral",
+        "campaign"
+      ],
+      "byte_size": 4824,
+      "file": "blocks/PROD-02.html",
+      "slots": {
+        "section_title": {
+          "max_words": 5,
+          "default": "Picked For Your Routine"
+        },
+        "p1_img": {
+          "type": "image",
+          "aspect": "256x256",
+          "default": "./assets/placeholders/product-1.png"
+        },
+        "p1_title": {
+          "max_words": 4,
+          "default": "Daily Barrier Serum"
+        },
+        "p1_price": {
+          "max_words": 2,
+          "default": "$48"
+        },
+        "p1_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/products/barrier-serum"
+        },
+        "p2_img": {
+          "type": "image",
+          "aspect": "256x256",
+          "default": "./assets/placeholders/product-2.png"
+        },
+        "p2_title": {
+          "max_words": 4,
+          "default": "Cloud Velvet Cream"
+        },
+        "p2_price": {
+          "max_words": 2,
+          "default": "$54"
+        },
+        "p2_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/products/velvet-cream"
+        }
+      }
+    },
+    {
+      "id": "PROD-03",
+      "name": "3-Column Best Sellers Grid",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-03 — 3-Column Best Sellers Grid",
+      "description": "High-converting 3-SKU showcase with tight 4-word title ceiling, price, and MSO ghost table.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "campaign"
+      ],
+      "byte_size": 6662,
+      "file": "blocks/PROD-03.html",
+      "slots": {
+        "section_title": {
+          "max_words": 5,
+          "default": "Start With Best Sellers"
+        },
+        "p1_img": {
+          "type": "image",
+          "aspect": "168x190",
+          "default": "./assets/placeholders/product-1.png"
+        },
+        "p1_title": {
+          "max_words": 4,
+          "default": "Barrier Serum"
+        },
+        "p1_price": {
+          "max_words": 2,
+          "default": "$48"
+        },
+        "p2_img": {
+          "type": "image",
+          "aspect": "168x190",
+          "default": "./assets/placeholders/product-2.png"
+        },
+        "p2_title": {
+          "max_words": 4,
+          "default": "Velvet Cream"
+        },
+        "p2_price": {
+          "max_words": 2,
+          "default": "$54"
+        },
+        "p3_img": {
+          "type": "image",
+          "aspect": "168x190",
+          "default": "./assets/placeholders/product-3.png"
+        },
+        "p3_title": {
+          "max_words": 4,
+          "default": "Botanical Cleanser"
+        },
+        "p3_price": {
+          "max_words": 2,
+          "default": "$34"
+        }
+      }
+    },
+    {
+      "id": "PROD-04",
+      "name": "Alternating Z-Pattern Feature Rows",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-04 — Alternating Z-Pattern Feature",
+      "description": "Two alternating image+copy rows (left then right) for storytelling around product features.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign",
+        "welcome"
+      ],
+      "byte_size": 3900,
+      "file": "blocks/PROD-04.html",
+      "slots": {
+        "row_1_img": {
+          "type": "image",
+          "aspect": "248x220",
+          "default": "./assets/placeholders/product-1.png"
+        },
+        "row_1_title": {
+          "max_words": 5,
+          "default": "Morning: Brighten & Protect"
+        },
+        "row_1_desc": {
+          "max_words": 18,
+          "default": "Lightweight vitamin C complex that sits smoothly under SPF without pilling."
+        },
+        "row_2_img": {
+          "type": "image",
+          "aspect": "248x220",
+          "default": "./assets/placeholders/product-2.png"
+        },
+        "row_2_title": {
+          "max_words": 5,
+          "default": "Evening: Deep Barrier Repair"
+        },
+        "row_2_desc": {
+          "max_words": 18,
+          "default": "Rich ceramide balm that cushions dry skin while you sleep."
+        }
+      }
+    },
+    {
+      "id": "PROD-05",
+      "name": "Bundle & Save Tiered Card (AOV Booster)",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-05 — Bundle & Save Tiered Card",
+      "description": "High-AOV bundle block showing crossed-out value price, savings badge, included items, and single bundle CTA.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "cross-sell",
+        "campaign",
+        "abandon-cart"
+      ],
+      "byte_size": 3454,
+      "file": "blocks/PROD-05.html",
+      "slots": {
+        "badge": {
+          "max_words": 4,
+          "default": "BUNDLE & SAVE 22%"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "The Complete 3-Step Kit"
+        },
+        "bundle_img": {
+          "type": "image",
+          "aspect": "536x280",
+          "default": "./assets/placeholders/bundle-kit.png"
+        },
+        "bundle_price": {
+          "max_words": 3,
+          "default": "$106"
+        },
+        "compare_price": {
+          "max_words": 2,
+          "default": "$136"
+        },
+        "bundle_desc": {
+          "max_words": 22,
+          "default": "Includes Botanical Cleanser, Daily Barrier Serum, and Cloud Velvet Cream — plus complimentary priority shipping."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Shop The Kit — $106"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/bundles/complete-kit"
+        }
+      }
+    },
+    {
+      "id": "DYN-01",
+      "name": "Dynamic Abandoned Cart / Checkout Line Items",
+      "category": "Dynamic Product Blocks",
+      "klaviyo_name": "EDS | DYN-01 — Dynamic Cart Line Items",
+      "description": "Klaviyo Django loop iterating over event.extra.line_items with product photo, title, qty, price, and checkout resume CTA.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{% for item in event.extra.line_items %}",
+        "{{ item.product.title }}",
+        "{{ item.line_price }}",
+        "{{ event.extra.checkout_url }}"
+      ],
+      "best_for_flows": [
+        "abandon-cart",
+        "abandon-checkout"
+      ],
+      "byte_size": 3177,
+      "file": "blocks/DYN-01.html",
+      "slots": {
+        "section_title": {
+          "max_words": 5,
+          "default": "Items Waiting In Your Bag"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Complete My Order"
+        },
+        "fallback_img": {
+          "type": "image",
+          "aspect": "120x120",
+          "default": "./assets/placeholders/product-1.png"
+        }
+      }
+    },
+    {
+      "id": "DYN-02",
+      "name": "Dynamic Browse Abandonment Viewed Item",
+      "category": "Dynamic Product Blocks",
+      "klaviyo_name": "EDS | DYN-02 — Browse Abandon Viewed Item",
+      "description": "Highlights the exact SKU a subscriber viewed via Klaviyo Viewed Product event variables.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ event.Name }}",
+        "{{ event.Price }}",
+        "{{ event.ImageURL }}",
+        "{{ event.URL }}"
+      ],
+      "best_for_flows": [
+        "browse-abandon"
+      ],
+      "byte_size": 3173,
+      "file": "blocks/DYN-02.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "CAUGHT YOUR EYE"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Take Another Look"
+        }
+      }
+    },
+    {
+      "id": "DYN-03",
+      "name": "Dynamic Back-in-Stock / Price Drop Card",
+      "category": "Dynamic Product Blocks",
+      "klaviyo_name": "EDS | DYN-03 — Back-in-Stock / Price Drop Card",
+      "description": "Dynamic alert card for Price Drop or Back-in-Stock triggers showing item image, updated price, and direct buy CTA.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ event.ProductName }}",
+        "{{ event.Price }}",
+        "{{ event.OldPrice }}",
+        "{{ event.ImageURL }}",
+        "{{ event.URL }}"
+      ],
+      "best_for_flows": [
+        "price-drop",
+        "back-in-stock"
+      ],
+      "byte_size": 3556,
+      "file": "blocks/DYN-03.html",
+      "slots": {
+        "badge": {
+          "max_words": 3,
+          "default": "NEW LOWER PRICE"
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "Shop It Now"
+        }
+      }
+    },
+    {
+      "id": "KPF-01",
+      "name": "2-Column Klaviyo Catalog Feed",
+      "category": "Klaviyo Product Feeds",
+      "klaviyo_name": "EDS | KPF-01 — 2-Col Klaviyo Catalog Feed",
+      "description": "Personalized 2-column recommendation block structured for Klaviyo catalog feeds (feeds.Recommended_Products).",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{% for item in feeds.Recommended_Products|slice:\":2\" %}",
+        "{{ item.title }}",
+        "{{ item.price }}"
+      ],
+      "best_for_flows": [
+        "cross-sell",
+        "post-purchase",
+        "browse-abandon"
+      ],
+      "byte_size": 4991,
+      "file": "blocks/KPF-01.html",
+      "slots": {
+        "section_title": {
+          "max_words": 5,
+          "default": "Recommended For You"
+        }
+      }
+    },
+    {
+      "id": "KPF-02",
+      "name": "3-Column Klaviyo Catalog Feed",
+      "category": "Klaviyo Product Feeds",
+      "klaviyo_name": "EDS | KPF-02 — 3-Col Klaviyo Catalog Feed",
+      "description": "Compact 3-column dynamic catalog feed for cross-sell, price-drop, and newsletter discovery.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "feeds.Recommended_Products.0..2"
+      ],
+      "best_for_flows": [
+        "price-drop",
+        "campaign",
+        "active-on-site"
+      ],
+      "byte_size": 3948,
+      "file": "blocks/KPF-02.html",
+      "slots": {
+        "section_title": {
+          "max_words": 5,
+          "default": "You Might Also Like"
+        }
+      }
+    },
+    {
+      "id": "CAT-01",
+      "name": "2×2 Visual Category Grid",
+      "category": "Category Blocks",
+      "klaviyo_name": "EDS | CAT-01 — 2x2 Visual Category Grid",
+      "description": "Four clickable collection cards guiding browsers to their preferred category.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "active-on-site",
+        "welcome",
+        "campaign"
+      ],
+      "byte_size": 4914,
+      "file": "blocks/CAT-01.html",
+      "slots": {
+        "section_title": {
+          "max_words": 4,
+          "default": "Shop By Category"
+        },
+        "cat_1": {
+          "max_words": 2,
+          "default": "Serums"
+        },
+        "cat_2": {
+          "max_words": 2,
+          "default": "Moisturizers"
+        },
+        "cat_3": {
+          "max_words": 2,
+          "default": "Cleansers"
+        },
+        "cat_4": {
+          "max_words": 2,
+          "default": "Value Sets"
+        }
+      }
+    },
+    {
+      "id": "CAT-02",
+      "name": "Horizontal 3-Tile Category Strip",
+      "category": "Category Blocks",
+      "klaviyo_name": "EDS | CAT-02 — 3-Tile Category Strip",
+      "description": "Compact 3-column category row for footer-adjacent discovery or quick navigation.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "campaign"
+      ],
+      "byte_size": 2747,
+      "file": "blocks/CAT-02.html",
+      "slots": {
+        "cat_1": {
+          "max_words": 2,
+          "default": "Dry Skin"
+        },
+        "cat_2": {
+          "max_words": 2,
+          "default": "Sensitive"
+        },
+        "cat_3": {
+          "max_words": 2,
+          "default": "Glow Sets"
+        }
+      }
+    },
+    {
+      "id": "CAT-03",
+      "name": "Category Pill / Button Nav Row",
+      "category": "Category Blocks",
+      "klaviyo_name": "EDS | CAT-03 — Category Button Nav",
+      "description": "Clean full-width stacked or inline category links for high-click-rate mobile browsing.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "active-on-site",
+        "winback-sunset"
+      ],
+      "byte_size": 2259,
+      "file": "blocks/CAT-03.html",
+      "slots": {
+        "title": {
+          "max_words": 5,
+          "default": "Explore Our Top Collections"
+        }
+      }
+    },
+    {
+      "id": "CPN-01",
+      "name": "Dynamic Klaviyo Coupon Dashed Box",
+      "category": "Coupon & Offer Blocks",
+      "klaviyo_name": "EDS | CPN-01 — Dynamic Coupon Code Box",
+      "description": "High-clarity offer callout featuring Klaviyo unique coupon code tag, monospace code display, expiry note, and CTA.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{% coupon_code 'WELCOME15' %}"
+      ],
+      "best_for_flows": [
+        "welcome",
+        "abandon-checkout",
+        "winback-sunset"
+      ],
+      "byte_size": 2797,
+      "file": "blocks/CPN-01.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "YOUR WELCOME GIFT"
+        },
+        "offer_headline": {
+          "max_words": 7,
+          "default": "Enjoy 15% off your first order"
+        },
+        "coupon_code": {
+          "max_words": 2,
+          "default": "{% coupon_code 'WELCOME15' %}"
+        },
+        "expiry_note": {
+          "max_words": 10,
+          "default": "Applied automatically at checkout · Valid for 7 days"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Apply 15% Off Now"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/discount/WELCOME15"
+        }
+      }
+    },
+    {
+      "id": "CPN-02",
+      "name": "Tiered Savings Breakdown",
+      "category": "Coupon & Offer Blocks",
+      "klaviyo_name": "EDS | CPN-02 — Tiered Savings Breakdown",
+      "description": "3-tier Buy More Save More strip ideal for seasonal sales, BFCM, and AOV lift campaigns.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign"
+      ],
+      "byte_size": 3569,
+      "file": "blocks/CPN-02.html",
+      "slots": {
+        "headline": {
+          "max_words": 5,
+          "default": "The More You Build, The More You Save"
+        },
+        "t1_val": {
+          "max_words": 2,
+          "default": "15% OFF"
+        },
+        "t1_cond": {
+          "max_words": 3,
+          "default": "Orders $75+"
+        },
+        "t2_val": {
+          "max_words": 2,
+          "default": "20% OFF"
+        },
+        "t2_cond": {
+          "max_words": 3,
+          "default": "Orders $125+"
+        },
+        "t3_val": {
+          "max_words": 2,
+          "default": "25% OFF"
+        },
+        "t3_cond": {
+          "max_words": 3,
+          "default": "Orders $175+"
+        }
+      }
+    },
+    {
+      "id": "CPN-03",
+      "name": "Secondary Dark Promo Banner",
+      "category": "Coupon & Offer Blocks",
+      "klaviyo_name": "EDS | CPN-03 — Secondary Dark Promo Banner",
+      "description": "Compact high-contrast mid-email promo callout for secondary perks or free gift with purchase.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign",
+        "welcome"
+      ],
+      "byte_size": 1440,
+      "file": "blocks/CPN-03.html",
+      "slots": {
+        "headline": {
+          "max_words": 8,
+          "default": "Free travel-size cleanser on orders $75+"
+        },
+        "subtext": {
+          "max_words": 12,
+          "default": "Automatically added in your cart while supplies last."
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "Unlock Gift"
+        }
+      }
+    },
+    {
+      "id": "CTA-01",
+      "name": "High-Contrast Centered CTA Band",
+      "category": "CTA & Conversion",
+      "klaviyo_name": "EDS | CTA-01 — Centered Closing CTA Band",
+      "description": "Clean closing conversion band with short nudge and single bulletproof CTA.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "active-on-site",
+        "replenishment",
+        "subscription-upsell"
+      ],
+      "byte_size": 1773,
+      "file": "blocks/CTA-01.html",
+      "slots": {
+        "headline": {
+          "max_words": 7,
+          "default": "Ready to simplify your shelf?"
+        },
+        "subtext": {
+          "max_words": 16,
+          "default": "Try our best sellers risk-free with complimentary 30-day returns."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Shop Best Sellers"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/best-sellers"
+        }
+      }
+    },
+    {
+      "id": "CTA-02",
+      "name": "Dual-Path Split CTA (Stay vs. Opt-Down)",
+      "category": "CTA & Conversion",
+      "klaviyo_name": "EDS | CTA-02 — Dual-Path Preference CTA",
+      "description": "Two clean actions (Primary Keep Me In + Secondary Unsubscribe/Less Often) ideal for Sunset & Winback flows.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{% unsubscribe_link %}",
+        "{% manage_preferences_link %}"
+      ],
+      "best_for_flows": [
+        "winback-sunset"
+      ],
+      "byte_size": 2575,
+      "file": "blocks/CTA-02.html",
+      "slots": {
+        "headline": {
+          "max_words": 7,
+          "default": "Want to keep hearing from us?"
+        },
+        "body": {
+          "max_words": 20,
+          "default": "We hate cluttered inboxes too. Confirm your spot for early drops or update your frequency below."
+        },
+        "primary_label": {
+          "max_words": 4,
+          "default": "Yes, Keep Me In"
+        },
+        "secondary_label": {
+          "max_words": 4,
+          "default": "Send Fewer Emails"
+        }
+      }
+    },
+    {
+      "id": "CTA-03",
+      "name": "Risk-Reversal 30-Day Guarantee Seal",
+      "category": "CTA & Conversion",
+      "klaviyo_name": "EDS | CTA-03 — Risk-Reversal Guarantee Seal",
+      "description": "High-trust guarantee & concierge block placed near cart/checkout CTAs to eliminate purchase anxiety.",
+      "surface": "bg_accent_soft",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "abandon-cart",
+        "abandon-checkout",
+        "browse-abandon"
+      ],
+      "byte_size": 1189,
+      "file": "blocks/CTA-03.html",
+      "slots": {
+        "headline": {
+          "max_words": 6,
+          "default": "Our 30-Day Love-It Guarantee"
+        },
+        "body": {
+          "max_words": 22,
+          "default": "Try it in your real routine. Not completely thrilled? Reply to this email within 30 days for a full refund — zero hassle."
+        },
+        "support_note": {
+          "max_words": 10,
+          "default": "Questions? Reply directly or email {{tokens.brand.support_email}}"
+        }
+      }
+    },
+    {
+      "id": "BRND-01",
+      "name": "3-Column USP Value Prop Bar",
+      "category": "Brand & Comparison",
+      "klaviyo_name": "EDS | BRND-01 — 3-Column USP Bar",
+      "description": "Three crisp trust pillars with clean typographic icons (no broken icon PNGs) and concise 2-line captions.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "abandon-checkout",
+        "campaign"
+      ],
+      "byte_size": 3251,
+      "file": "blocks/BRND-01.html",
+      "slots": {
+        "u1_title": {
+          "max_words": 3,
+          "default": "Free Shipping"
+        },
+        "u1_desc": {
+          "max_words": 8,
+          "default": "Complimentary on all US orders $65+."
+        },
+        "u2_title": {
+          "max_words": 3,
+          "default": "Dermatologist Tested"
+        },
+        "u2_desc": {
+          "max_words": 8,
+          "default": "Safe for reactive and sensitive skin."
+        },
+        "u3_title": {
+          "max_words": 3,
+          "default": "30-Day Returns"
+        },
+        "u3_desc": {
+          "max_words": 8,
+          "default": "Full refund if you do not love it."
+        }
+      }
+    },
+    {
+      "id": "BRND-02",
+      "name": "\"Us vs. Them\" Comparison Table",
+      "category": "Brand & Comparison",
+      "klaviyo_name": "EDS | BRND-02 — Us vs. Them Comparison",
+      "description": "High-converting DTC objection-buster contrasting your brand against conventional alternatives.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "browse-abandon",
+        "subscription-upsell"
+      ],
+      "byte_size": 5080,
+      "file": "blocks/BRND-02.html",
+      "slots": {
+        "headline": {
+          "max_words": 6,
+          "default": "Why thousands switched to us"
+        },
+        "them_label": {
+          "max_words": 2,
+          "default": "Standard Brands"
+        },
+        "row_1": {
+          "max_words": 5,
+          "default": "Clinical active levels"
+        },
+        "row_2": {
+          "max_words": 5,
+          "default": "Zero synthetic fragrance"
+        },
+        "row_3": {
+          "max_words": 5,
+          "default": "Small-batch freshness"
+        },
+        "row_4": {
+          "max_words": 5,
+          "default": "30-day open-bottle returns"
+        }
+      }
+    },
+    {
+      "id": "BRND-03",
+      "name": "Brand Mission / Values Manifesto Callout",
+      "category": "Brand & Comparison",
+      "klaviyo_name": "EDS | BRND-03 — Brand Mission Callout",
+      "description": "Editorial dark-accent manifesto block anchoring brand identity in Welcome & Storytelling sends.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "campaign"
+      ],
+      "byte_size": 791,
+      "file": "blocks/BRND-03.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "OUR STANDARD"
+        },
+        "quote": {
+          "max_words": 22,
+          "default": "“We believe everyday objects should earn their place on your counter — through honest materials and quiet performance.”"
+        }
+      }
+    },
+    {
+      "id": "REV-01",
+      "name": "5-Star Featured Quote Card",
+      "category": "Testimonials & Reviews",
+      "klaviyo_name": "EDS | REV-01 — 5-Star Featured Quote",
+      "description": "High-impact verified customer review with 5-star rating, pull-quote, and reviewer attribution.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "abandon-cart",
+        "active-on-site",
+        "cross-sell",
+        "price-drop"
+      ],
+      "byte_size": 1436,
+      "file": "blocks/REV-01.html",
+      "slots": {
+        "quote": {
+          "max_words": 28,
+          "default": "“Within one week my dry patches completely calmed down. It replaced three different bottles in my cabinet and feels like silk.”"
+        },
+        "author": {
+          "max_words": 5,
+          "default": "Hannah R. · Verified Buyer"
+        },
+        "product_ref": {
+          "max_words": 4,
+          "default": "Daily Barrier Serum"
+        }
+      }
+    },
+    {
+      "id": "REV-02",
+      "name": "2-Column Verified Customer Reviews",
+      "category": "Testimonials & Reviews",
+      "klaviyo_name": "EDS | REV-02 — 2-Col Verified Reviews",
+      "description": "Side-by-side customer reviews stacking cleanly on mobile for social proof density.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "browse-abandon",
+        "welcome",
+        "campaign"
+      ],
+      "byte_size": 2977,
+      "file": "blocks/REV-02.html",
+      "slots": {
+        "headline": {
+          "max_words": 5,
+          "default": "Rated 4.9★ By Real Customers"
+        },
+        "q1": {
+          "max_words": 20,
+          "default": "“Zero irritation on my super-sensitive skin. Already on my third bottle.”"
+        },
+        "a1": {
+          "max_words": 4,
+          "default": "Maya K. · Verified"
+        },
+        "q2": {
+          "max_words": 20,
+          "default": "“Absorbs in seconds with no sticky residue. Worth every single penny.”"
+        },
+        "a2": {
+          "max_words": 4,
+          "default": "Jordan T. · Verified"
+        }
+      }
+    },
+    {
+      "id": "REV-03",
+      "name": "Before & After Visual Proof Block",
+      "category": "Testimonials & Reviews",
+      "klaviyo_name": "EDS | REV-03 — Before & After Proof",
+      "description": "Side-by-side transformation card with timeframe labels and honest clinical/customer caption.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign",
+        "welcome",
+        "browse-abandon"
+      ],
+      "byte_size": 2711,
+      "file": "blocks/REV-03.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "REAL RESULTS · DAY 14"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Visible calm in two weeks"
+        },
+        "before_img": {
+          "type": "image",
+          "aspect": "256x220",
+          "default": "./assets/placeholders/before-after-1.png"
+        },
+        "after_img": {
+          "type": "image",
+          "aspect": "256x220",
+          "default": "./assets/placeholders/before-after-2.png"
+        },
+        "caption": {
+          "max_words": 20,
+          "default": "Unretouched results after 14 days of twice-daily use. Individual results may vary."
+        }
+      }
+    },
+    {
+      "id": "REV-04",
+      "name": "UGC 3-Photo Community Strip",
+      "category": "Testimonials & Reviews",
+      "klaviyo_name": "EDS | REV-04 — UGC 3-Photo Strip",
+      "description": "Three square lifestyle/UGC tiles with social handle CTA for community warmth.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "back-in-stock",
+        "post-purchase",
+        "welcome"
+      ],
+      "byte_size": 2286,
+      "file": "blocks/REV-04.html",
+      "slots": {
+        "headline": {
+          "max_words": 5,
+          "default": "In Your Daily Rituals"
+        },
+        "handle": {
+          "max_words": 4,
+          "default": "Tag @atelierstudio to be featured"
+        }
+      }
+    },
+    {
+      "id": "RET-01",
+      "name": "\"As Seen In\" Press Logo Bar + Pull Quote",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-01 — Press Bar + Pull Quote",
+      "description": "Editorial third-party press validation strip with clean live-text typographic mastheads + featured quote.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign",
+        "welcome"
+      ],
+      "byte_size": 1147,
+      "file": "blocks/RET-01.html",
+      "slots": {
+        "quote": {
+          "max_words": 18,
+          "default": "“The rare minimalist formula that actually delivers clinical-level calm.”"
+        },
+        "pub_1": {
+          "max_words": 2,
+          "default": "VOGUE"
+        },
+        "pub_2": {
+          "max_words": 2,
+          "default": "ALLURE"
+        },
+        "pub_3": {
+          "max_words": 2,
+          "default": "BYRDIE"
+        },
+        "pub_4": {
+          "max_words": 2,
+          "default": "FAST COMPANY"
+        }
+      }
+    },
+    {
+      "id": "RET-02",
+      "name": "Proof-Stat 3-Metric Counter Bar",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-02 — Proof-Stat Metric Bar",
+      "description": "Three bold clinical or customer metrics arranged horizontally for instant visual credibility.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "welcome",
+        "browse-abandon",
+        "campaign"
+      ],
+      "byte_size": 2320,
+      "file": "blocks/RET-02.html",
+      "slots": {
+        "s1_num": {
+          "max_words": 1,
+          "default": "94%"
+        },
+        "s1_lbl": {
+          "max_words": 6,
+          "default": "saw calmer skin in 14 days"
+        },
+        "s2_num": {
+          "max_words": 1,
+          "default": "4.9★"
+        },
+        "s2_lbl": {
+          "max_words": 6,
+          "default": "average across 8,400+ reviews"
+        },
+        "s3_num": {
+          "max_words": 1,
+          "default": "100%"
+        },
+        "s3_lbl": {
+          "max_words": 6,
+          "default": "fragrance-free & vegan"
+        }
+      }
+    },
+    {
+      "id": "RET-03",
+      "name": "SMS Cross-Promotion Block (Tap-to-Text)",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-03 — SMS Cross-Promotion Block",
+      "description": "Migrates email subscribers onto owned SMS using mobile sms:// tap-to-text CTA for VIP drops & instant credit.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "post-purchase",
+        "welcome"
+      ],
+      "byte_size": 1726,
+      "file": "blocks/RET-03.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "VIP TEXT LIST"
+        },
+        "headline": {
+          "max_words": 8,
+          "default": "Get early access & $10 off via text."
+        },
+        "body": {
+          "max_words": 18,
+          "default": "Text {{tokens.brand.sms_keyword}} to {{tokens.brand.sms_number}} for first dibs on limited batches. Unsubscribe anytime."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Join VIP Texts"
+        }
+      }
+    },
+    {
+      "id": "RET-04",
+      "name": "Referral Block (\"Give $20, Get $20\")",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-04 — Give $20 Get $20 Referral",
+      "description": "High-LTV post-purchase referral block with 3-step breakdown and referral link CTA.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "post-purchase",
+        "loyalty-credits-referral"
+      ],
+      "byte_size": 2755,
+      "file": "blocks/RET-04.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "SHARE THE RITUAL"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Give $20, Get $20"
+        },
+        "body": {
+          "max_words": 20,
+          "default": "Send a friend $20 off their first order and we will drop $20 in store credit straight into your account."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Get My Referral Link"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/refer"
+        }
+      }
+    },
+    {
+      "id": "RET-05",
+      "name": "Subscribe & Save Auto-Delivery Perks",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-05 — Subscribe & Save Perks",
+      "description": "Converts repeat buyers onto recurring subscriptions (Recharge / Skio / Stay AI) with flexibility callouts.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "subscription-upsell",
+        "replenishment"
+      ],
+      "byte_size": 2849,
+      "file": "blocks/RET-05.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "SUBSCRIBE & SAVE"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Zero commitment. 20% off forever."
+        },
+        "perk_1": {
+          "max_words": 8,
+          "default": "Save 20% + free shipping on every refill"
+        },
+        "perk_2": {
+          "max_words": 8,
+          "default": "Skip, swap cadence, or cancel in two clicks"
+        },
+        "perk_3": {
+          "max_words": 8,
+          "default": "Early VIP access to small-batch seasonal drops"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Switch To Subscribe"
+        }
+      }
+    },
+    {
+      "id": "RET-05B",
+      "name": "Loyalty Points & Store Credit Balance Card",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-05B — Loyalty / Store Credit Balance",
+      "description": "Dynamic rewards & expiring store credit card for Rise.ai, Yotpo, or Smile.io Klaviyo flows.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ first_name|default:'Member' }}",
+        "{{ person|lookup:'store_credit'|default:'$15.00' }}",
+        "{{ person|lookup:'loyalty_points'|default:'300' }}"
+      ],
+      "best_for_flows": [
+        "loyalty-credits-referral"
+      ],
+      "byte_size": 2575,
+      "file": "blocks/RET-05B.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "YOUR REWARDS BALANCE"
+        },
+        "headline": {
+          "max_words": 8,
+          "default": "{{ first_name|default:'Friend' }}, don't leave credit behind"
+        },
+        "subtext": {
+          "max_words": 18,
+          "default": "Apply your available store credit toward any order — no minimum spend required."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Redeem My Credit"
+        }
+      }
+    },
+    {
+      "id": "RET-06",
+      "name": "1-Click Zero-Party Data Poll (Klaviyo Property Link)",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-06 — 1-Click Zero-Party Data Poll",
+      "description": "Works in EVERY inbox without AMP: clicking any option updates a Klaviyo profile property via {% update_property_link %}.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{% update_property_link 'primary_goal' 'hydration' ... %}"
+      ],
+      "best_for_flows": [
+        "quiz-routine-finder",
+        "welcome",
+        "winback-sunset"
+      ],
+      "byte_size": 2587,
+      "file": "blocks/RET-06.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "1-CLICK PERSONALIZATION"
+        },
+        "headline": {
+          "max_words": 8,
+          "default": "What is your #1 skin priority right now?"
+        },
+        "opt_1": {
+          "max_words": 4,
+          "default": "Deep Hydration & Glow"
+        },
+        "opt_2": {
+          "max_words": 4,
+          "default": "Calming Sensitivity"
+        },
+        "opt_3": {
+          "max_words": 4,
+          "default": "Smoothing Fine Texture"
+        }
+      }
+    },
+    {
+      "id": "RET-07",
+      "name": "Video Thumbnail Block with Play Overlay",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-07 — Video Thumbnail Block",
+      "description": "Inbox-safe clickable video poster linking to product demos, founder clips, or how-to tutorials.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "post-purchase",
+        "campaign",
+        "welcome"
+      ],
+      "byte_size": 1269,
+      "file": "blocks/RET-07.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "WATCH · 45 SECONDS"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "See how it layers in real life"
+        },
+        "video_poster": {
+          "type": "image",
+          "aspect": "536x300",
+          "default": "./assets/placeholders/video-poster.png"
+        },
+        "video_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/how-to"
+        }
+      }
+    },
+    {
+      "id": "RET-08",
+      "name": "Order / Shipping Milestone Progress Bar",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-08 — Order Milestone Progress Bar",
+      "description": "Clean 3-step visual tracker (Ordered → Packed → On The Way) for Post-Purchase onboarding emails.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "post-purchase"
+      ],
+      "byte_size": 1458,
+      "file": "blocks/RET-08.html",
+      "slots": {
+        "step_1": {
+          "max_words": 2,
+          "default": "Confirmed"
+        },
+        "step_2": {
+          "max_words": 2,
+          "default": "Hand-Packed"
+        },
+        "step_3": {
+          "max_words": 2,
+          "default": "Arriving Soon"
+        }
+      }
+    },
+    {
+      "id": "PLAIN-01",
+      "name": "1:1 Plain-Text Personal Founder Email",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | PLAIN-01 — Plain-Text Founder Note",
+      "description": "Zero-chrome personal email layout for ultra-high deliverability, reply rates, and VIP/Welcome #3/Winback.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ first_name|default:'there' }}"
+      ],
+      "best_for_flows": [
+        "plain-text-founder",
+        "welcome",
+        "winback-sunset"
+      ],
+      "byte_size": 1328,
+      "file": "blocks/PLAIN-01.html",
+      "slots": {
+        "greeting": {
+          "max_words": 4,
+          "default": "Hey {{ first_name|default:'there' }},"
+        },
+        "p1": {
+          "max_words": 40,
+          "default": "Quick personal note — I saw you checked out {{tokens.brand.name}} earlier this week and wanted to ask if you had any questions about picking the right formula."
+        },
+        "p2": {
+          "max_words": 40,
+          "default": "Most people start with our Daily Barrier Serum because it plays well with everything else on your shelf. If you want a tailored recommendation, just hit reply and tell me your skin type."
+        },
+        "p3": {
+          "max_words": 20,
+          "default": "Talk soon,"
+        },
+        "signoff": {
+          "max_words": 6,
+          "default": "Elena · Founder, {{tokens.brand.name}}"
+        }
+      }
+    },
+    {
+      "id": "FTR-01",
+      "name": "Full DTC Footer (Nav, Social & Klaviyo Compliance)",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | FTR-01 — Full DTC Footer",
+      "description": "Complete dark-band DTC footer with nav links, social links, reason-for-receiving, org address, and required Klaviyo unsubscribe tags.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ organization.name }}",
+        "{{ organization.full_address }}",
+        "{% manage_preferences %}",
+        "{% unsubscribe %}"
+      ],
+      "best_for_flows": [
+        "welcome",
+        "abandon-cart",
+        "post-purchase",
+        "campaign"
+      ],
+      "byte_size": 2920,
+      "file": "blocks/FTR-01.html",
+      "slots": {
+        "reason_text": {
+          "max_words": 18,
+          "default": "You are receiving this email because you subscribed at {{ organization.name }}."
+        }
+      }
+    },
+    {
+      "id": "FTR-02",
+      "name": "Minimal Editorial Footer",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | FTR-02 — Minimal Editorial Footer",
+      "description": "Lightweight surface-tinted footer for newsletters, sunset flows, and clean editorial sends.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ organization.name }}",
+        "{{ organization.full_address }}",
+        "{% unsubscribe %}"
+      ],
+      "best_for_flows": [
+        "winback-sunset",
+        "active-on-site"
+      ],
+      "byte_size": 1150,
+      "file": "blocks/FTR-02.html",
+      "slots": {}
+    },
+    {
+      "id": "FTR-03",
+      "name": "Plain-Text Compliance Sign-Off Footer",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | FTR-03 — Plain-Text Compliance Footer",
+      "description": "Left-aligned minimal compliance line paired with PLAIN-01 personal founder notes.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ organization.full_address }}",
+        "{% unsubscribe %}"
+      ],
+      "best_for_flows": [
+        "plain-text-founder"
+      ],
+      "byte_size": 943,
+      "file": "blocks/FTR-03.html",
+      "slots": {}
+    },
+    {
+      "id": "SUP-01",
+      "name": "Customer Care / Concierge Block",
+      "category": "Support & FAQ",
+      "klaviyo_name": "EDS | SUP-01 — Customer Care Concierge",
+      "description": "Friendly human-support block encouraging replies for shade matching, sizing, or order help.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "post-purchase",
+        "abandon-checkout",
+        "quiz-routine-finder"
+      ],
+      "byte_size": 1708,
+      "file": "blocks/SUP-01.html",
+      "slots": {
+        "headline": {
+          "max_words": 6,
+          "default": "Need help choosing your routine?"
+        },
+        "body": {
+          "max_words": 20,
+          "default": "Reply directly to this email and our studio specialists will build a personalized recommendation within 2 hours."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "Ask A Specialist"
+        }
+      }
+    },
+    {
+      "id": "SUP-02",
+      "name": "Compact FAQ Q&A Block",
+      "category": "Support & FAQ",
+      "klaviyo_name": "EDS | SUP-02 — Compact FAQ Block",
+      "description": "Three crisp Q&A items answering top purchase objections (shipping, sensitive skin, returns).",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "best_for_flows": [
+        "campaign",
+        "abandon-cart",
+        "welcome"
+      ],
+      "byte_size": 2062,
+      "file": "blocks/SUP-02.html",
+      "slots": {
+        "headline": {
+          "max_words": 5,
+          "default": "Common Questions, Answered"
+        },
+        "q1": {
+          "max_words": 8,
+          "default": "Is it safe for sensitive skin?"
+        },
+        "a1": {
+          "max_words": 18,
+          "default": "Yes — every formula is dermatologist-tested, fragrance-free, and non-comedogenic."
+        },
+        "q2": {
+          "max_words": 8,
+          "default": "How fast does my order ship?"
+        },
+        "a2": {
+          "max_words": 18,
+          "default": "Orders placed before 2pm EST ship the same business day with tracked delivery."
+        },
+        "q3": {
+          "max_words": 8,
+          "default": "What if it is not right for me?"
+        },
+        "a3": {
+          "max_words": 18,
+          "default": "Every order is backed by our 30-day love-it guarantee with free returns."
+        }
+      }
+    }
+  ]
+}

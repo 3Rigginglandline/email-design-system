@@ -1,0 +1,39 @@
+{
+  "id": "welcome-01",
+  "name": "Pre-Purchase Welcome #1",
+  "stage": "Pre-Purchase",
+  "email_title": "Welcome to Atelier Studio — 15% off inside",
+  "preheader": "Your 15% welcome code is ready + meet our best sellers.",
+  "blocks": [
+    {
+      "id": "BAN-01"
+    },
+    {
+      "id": "HDR-01"
+    },
+    {
+      "id": "HERO-01",
+      "overrides": {
+        "eyebrow": "WELCOME TO THE STUDIO",
+        "headline": "Thoughtful essentials, made for real mornings.",
+        "body": "Thank you for joining us. Start with 15% off your first order and explore the formulas our community repurchases most.",
+        "cta_label": "Claim 15% Off"
+      }
+    },
+    {
+      "id": "CPN-01"
+    },
+    {
+      "id": "PROD-03"
+    },
+    {
+      "id": "BRND-02"
+    },
+    {
+      "id": "BRND-01"
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "back-in-stock",
+  "name": "Back-in-Stock Flow",
+  "stage": "Lifecycle & Alerts",
+  "email_title": "It is back in stock — claim yours first",
+  "preheader": "Our fresh small-batch restock just arrived.",
+  "blocks": [
+    {
+      "id": "BAN-02"
+    },
+    {
+      "id": "HDR-01"
+    },
+    {
+      "id": "HERO-05"
+    },
+    {
+      "id": "DYN-03",
+      "overrides": {
+        "badge": "JUST RESTOCKED",
+        "cta_label": "Shop Before It Sells Out"
+      }
+    },
+    {
+      "id": "REV-04"
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

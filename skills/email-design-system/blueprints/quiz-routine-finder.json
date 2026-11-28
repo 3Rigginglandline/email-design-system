@@ -1,0 +1,36 @@
+{
+  "id": "quiz-routine-finder",
+  "name": "Quiz / Routine Finder Flow",
+  "stage": "Post-Purchase & LTV",
+  "email_title": "Build your 3-step routine in one click",
+  "preheader": "Tap your #1 skin goal below for tailored picks.",
+  "blocks": [
+    {
+      "id": "HDR-01"
+    },
+    {
+      "id": "HERO-02",
+      "overrides": {
+        "eyebrow": "PERSONALIZED ROUTINE",
+        "headline": "Tell us your goal. We will handle the rest.",
+        "body": "Skip the guesswork — pick your top focus below and we will tune your recommendations instantly.",
+        "cta_label": "Take The 60s Quiz"
+      }
+    },
+    {
+      "id": "RET-06"
+    },
+    {
+      "id": "TEXT-03"
+    },
+    {
+      "id": "PROD-02"
+    },
+    {
+      "id": "SUP-01"
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

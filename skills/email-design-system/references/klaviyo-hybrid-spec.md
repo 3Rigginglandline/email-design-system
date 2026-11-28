@@ -1,0 +1,80 @@
+# Klaviyo Hybrid (`USER_DRAGGABLE`) & Universal Content Spec
+
+This guide documents the exact technical patterns used across `flowcandy/email-design-system` so every generated email opens cleanly inside **Klaviyo's drag-and-drop editor** without breaking Outlook or dark mode.
+
+---
+
+## 1. How Klaviyo Hybrid Templates Work
+
+Klaviyo supports three template `editor_type` values in its Templates API (`POST /api/templates/`):
+- `CODE` — Pure custom HTML (marketers cannot drag-and-drop or visually edit).
+- `SYSTEM_DRAGGABLE` — Klaviyo's closed internal JSON format (not publicly documented for third-party generation).
+- **`USER_DRAGGABLE` (Hybrid)** — Custom email-safe HTML structure containing designated **drag-and-drop regions** (`data-klaviyo-region="true"`) and **editable blocks** (`klaviyo-block`). **This is our canonical output format.**
+
+### Required Region Markup
+Every editable section must sit directly on a `<td>` inside a `<tr>` with an explicit pixel width matching its container:
+
+```html
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr>
+    <td align="center" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="padding: 24px 32px;">
+      <div class="klaviyo-block klaviyo-text-block">
+        <h2 style="margin: 0 0 12px 0; font-family: Georgia, serif; font-size: 26px; line-height: 1.2; color: #141414;">
+          Editable Headline
+        </h2>
+        <p style="margin: 0; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #4a4a4a;">
+          Marketers can click right here in Klaviyo to edit copy without touching HTML.
+        </p>
+      </div>
+    </td>
+  </tr>
+</table>
+```
+
+### Supported Editable Block Wrappers
+- **Text Block:** `<div class="klaviyo-block klaviyo-text-block">...</div>`
+- **Image Block:** `<div class="klaviyo-block klaviyo-image-block">...</div>`
+- **Drop-Zone Region:** Any `<td data-klaviyo-region="true" data-klaviyo-region-width-pixels="600">` also lets marketers drag native Klaviyo blocks (Buttons, Spacers, Product Feeds, Universal Content) directly above or below inside the region.
+
+---
+
+## 2. Universal Content Blocks (1:1 Naming Convention)
+
+Each individual block (`HDR-01.html`, `HERO-01.html`, `PROD-02.html`, `FTR-01.html`, etc.) can be exported and uploaded to Klaviyo's **Universal Content** library (`POST /api/universal-content/`).
+
+- **1:1 Naming Rule:** Repo block ID `PROD-02` → Klaviyo Universal Content name `EDS | PROD-02 — 2-Column Product Grid`.
+- Marketers can drag any saved Universal Content block straight into any `data-klaviyo-region` zone, or reference a saved block programmatically via `<div data-klaviyo-universal-block="BLOCK_ID">&nbsp;</div>`.
+
+---
+
+## 3. Surviving Real Email Clients (Outlook, Gmail, Dark Mode)
+
+### Outlook Windows (Microsoft Word Engine)
+- **Layout:** Nested `<table>` with `role="presentation" cellpadding="0" cellspacing="0" border="0"`. Never use `display: flex` or `display: grid`.
+- **Multi-column grids:** Wrap 2-col (`300px` / `268px`) and 3-col (`180px`) columns inside `<!--[if mso]><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="50%" valign="top"><![endif]-->` ghost tables so Outlook aligns columns side-by-side while mobile clients stack `.stack-col { display: block !important; width: 100% !important; }`.
+- **Buttons:** Use table-cell background + explicit `border` padding (or MSO padding) so CTA buttons stay crisp and full-sized in Outlook without fragile VML clipping bugs.
+- **No CSS `background-image` dependencies:** Avoid relying on CSS background images behind live text unless wrapped in VML; prefer clean solid/tinted section bands + foreground images so Hybrid blocks render identically everywhere.
+
+### Dark Mode Defense (Apple Mail, Gmail iOS, Outlook)
+1. Declare `<meta name="color-scheme" content="light dark">` and `<meta name="supported-color-schemes" content="light dark">` in `<head>`.
+2. Always set explicit `bgcolor` attributes AND inline `background-color` on outer wrapper and section tables so Hybrid wrappers and Klaviyo `.klaviyo-block` interiors don't invert inconsistently.
+3. Include both `@media (prefers-color-scheme: dark)` and `[data-ogsc]` / `[data-ogsb]` (Outlook dark mode selectors) utility classes `.dm-bg`, `.dm-surface`, `.dm-text`, `.dm-muted`.
+4. Never ship a dark transparent PNG logo without either a dark-mode swap (`ATOM-LOGO`) or a light badge/stroke.
+
+### Klaviyo Inline-Style Overwrite Defense
+When marketers edit copy inside a `klaviyo-text-block`, Klaviyo may rewrite inline `<p>` / `<span>` attributes. Keep typography defaults clean, standard, and directly inlined on headings/paragraphs rather than relying on deeply nested descendant CSS selectors.
+
+---
+
+## 4. Common Klaviyo Dynamic Variables Used in Blocks
+
+| Use Case | Klaviyo Syntax |
+| :--- | :--- |
+| First Name Fallback | `{{ first_name\|default:'there' }}` |
+| Dynamic Unique Coupon | `{% coupon_code 'WELCOME15' %}` |
+| Abandoned Cart / Checkout Loop | `{% for item in event.extra.line_items %}...{% endfor %}` |
+| Browse Abandonment Product | `{{ event.Name }}`, `{{ event.Price }}`, `{{ event.ImageURL }}`, `{{ event.URL }}` |
+| Back-in-Stock / Price Drop | `{{ event.ProductName }}`, `{{ event.Price }}`, `{{ event.ImageURL }}`, `{{ event.URL }}` |
+| Loyalty / Store Credit | `{{ person\|lookup:'loyalty_points'\|default:'0' }}` / `{{ person\|lookup:'store_credit'\|default:'$0' }}` |
+| 1-Click Zero-Party Poll | `{% update_property_link 'skin_goal' 'hydration' 'https://yourstore.com/collections/hydration' %}` |
+| Required Footer Compliance | `{% unsubscribe 'Unsubscribe' %}`, `{% manage_preferences 'Manage Preferences' %}`, `{{ organization.name }}`, `{{ organization.full_address }}` |

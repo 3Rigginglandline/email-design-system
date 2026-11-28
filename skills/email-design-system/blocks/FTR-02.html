@@ -1,0 +1,13 @@
+<!-- EDS | FTR-02 — Minimal Editorial Footer -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted dm-border mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_muted}}; padding: 28px 32px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <p class="dm-sub" style="margin: 0 0 8px 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; line-height: 1.5; color: {{tokens.colors.text_secondary}};">{{ organization.name }} &middot; {{ organization.full_address }}</p>
+      <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_secondary}};">
+        <a href="{% manage_preferences_link %}" class="dm-text" style="color: {{tokens.colors.text_primary}}; text-decoration: underline;">Update Preferences</a> &nbsp;&middot;&nbsp;
+        <a href="{% unsubscribe_link %}" class="dm-text" style="color: {{tokens.colors.text_primary}}; text-decoration: underline;">{% unsubscribe 'Unsubscribe' %}</a>
+      </p>
+    </div>
+  </td>
+</tr>

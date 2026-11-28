@@ -1,0 +1,33 @@
+{
+  "id": "replenishment",
+  "name": "Replenishment Flow",
+  "stage": "Post-Purchase & LTV",
+  "email_title": "Running low on your Daily Barrier Serum?",
+  "preheader": "Restock before you run out — or subscribe and save 20%.",
+  "blocks": [
+    {
+      "id": "HDR-03",
+      "overrides": {
+        "utility_label": "Quick Reorder →"
+      }
+    },
+    {
+      "id": "HERO-02",
+      "overrides": {
+        "eyebrow": "TIME TO RESTOCK",
+        "headline": "Almost at the bottom of your bottle?",
+        "body": "Most customers reorder around day 45 so they never skip a morning. Grab a fresh bottle or save 20% with auto-delivery.",
+        "cta_label": "Reorder In 1 Click"
+      }
+    },
+    {
+      "id": "PROD-01"
+    },
+    {
+      "id": "RET-05"
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

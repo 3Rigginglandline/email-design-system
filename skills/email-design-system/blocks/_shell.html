@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
+  <title>{{email_title}}</title>
+  {{google_fonts_link}}
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:AllowPNG/>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style type="text/css">
+    html, body {
+      margin: 0 auto !important;
+      padding: 0 !important;
+      height: 100% !important;
+      width: 100% !important;
+      background-color: {{tokens.colors.bg_canvas}};
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+    table, td {
+      mso-table-lspace: 0pt !important;
+      mso-table-rspace: 0pt !important;
+      border-collapse: collapse !important;
+    }
+    img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+      -ms-interpolation-mode: bicubic;
+      display: block;
+    }
+    a {
+      color: inherit;
+    }
+    a[x-apple-data-detectors], .unstyle-auto-detected-links a, #MessageViewBody a {
+      border-bottom: 0 !important;
+      cursor: default !important;
+      color: inherit !important;
+      text-decoration: none !important;
+      font-size: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+    }
+    .email-container {
+      width: 100%;
+      max-width: {{tokens.layout.container_width}}px;
+      margin: 0 auto;
+    }
+    .dark-only { display: none !important; max-height: 0 !important; overflow: hidden !important; mso-hide: all !important; }
+    @media only screen and (max-width: 600px) {
+      .email-container { width: 100% !important; max-width: 100% !important; }
+      .stack-col { display: block !important; width: 100% !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }
+      .stack-gap { padding-bottom: 20px !important; }
+      .mobile-pad { padding-left: 20px !important; padding-right: 20px !important; }
+      .mobile-center { text-align: center !important; }
+      .mobile-full { width: 100% !important; height: auto !important; }
+      .mobile-h1 { font-size: 28px !important; line-height: 1.18 !important; }
+      .mobile-hide { display: none !important; max-height: 0 !important; overflow: hidden !important; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .dm-canvas { background-color: #0E0E0D !important; }
+      .dm-surface { background-color: #181816 !important; }
+      .dm-muted { background-color: #22221F !important; }
+      .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
+      .dm-border { border-color: #34332F !important; }
+      .dm-text { color: #F5F4F0 !important; }
+      .dm-sub { color: #C2BFB7 !important; }
+      .dm-btn { background-color: #F5F4F0 !important; color: #141413 !important; border-color: #F5F4F0 !important; }
+      .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
+      .light-only { display: none !important; max-height: 0 !important; overflow: hidden !important; }
+      .dark-only { display: block !important; max-height: none !important; overflow: visible !important; }
+    }
+    [data-ogsc] .dm-canvas { background-color: #0E0E0D !important; }
+    [data-ogsc] .dm-surface { background-color: #181816 !important; }
+    [data-ogsc] .dm-muted { background-color: #22221F !important; }
+    [data-ogsc] .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
+    [data-ogsc] .dm-text { color: #F5F4F0 !important; }
+    [data-ogsc] .dm-sub { color: #C2BFB7 !important; }
+    [data-ogsc] .dm-btn { background-color: #F5F4F0 !important; color: #141413 !important; border-color: #F5F4F0 !important; }
+  </style>
+</head>
+<body width="100%" bgcolor="{{tokens.colors.bg_canvas}}" class="dm-canvas" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: {{tokens.colors.bg_canvas}};">
+  <!-- Hidden Preheader + Zero-Width Whitespace Padding (ATOM-PREHEADER) -->
+  <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">
+    {{preheader}}&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;
+  </div>
+  <center role="article" aria-roledescription="email" lang="en" style="width: 100%; background-color: {{tokens.colors.bg_canvas}};" class="dm-canvas">
+    <!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="{{tokens.colors.bg_canvas}}">
+    <tr><td align="center">
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="{{tokens.layout.container_width}}" align="center">
+    <tr><td>
+    <![endif]-->
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" align="center" class="email-container dm-surface" bgcolor="{{tokens.colors.bg_surface}}" style="max-width: {{tokens.layout.container_width}}px; margin: 0 auto; background-color: {{tokens.colors.bg_surface}};">
+{{blocks_html}}
+    </table>
+    <!--[if mso | IE]>
+    </td></tr></table>
+    </td></tr></table>
+    <![endif]-->
+  </center>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "id": "subscription-upsell",
+  "name": "Subscription Upsell Flow",
+  "stage": "Post-Purchase & LTV",
+  "email_title": "Save 20% on every future delivery",
+  "preheader": "Skip, pause, or cancel in two clicks — plus free shipping.",
+  "blocks": [
+    {
+      "id": "BAN-01"
+    },
+    {
+      "id": "HDR-01"
+    },
+    {
+      "id": "HERO-04"
+    },
+    {
+      "id": "RET-05"
+    },
+    {
+      "id": "BRND-02"
+    },
+    {
+      "id": "CTA-01",
+      "overrides": {
+        "headline": "Switch in under 30 seconds",
+        "cta_label": "Activate Subscribe & Save"
+      }
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

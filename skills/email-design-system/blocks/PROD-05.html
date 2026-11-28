@@ -1,0 +1,34 @@
+<!-- EDS | PROD-05 — Bundle & Save Tiered Card -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_muted}}; padding: 32px 32px;">
+
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+      <tr>
+        <td align="center" style="padding: 28px 28px 20px 28px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <p style="margin: 0 0 10px 0;"><span style="display: inline-block; padding: 5px 12px; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{tokens.colors.accent_highlight}}; background-color: {{tokens.colors.bg_accent_soft}}; border-radius: {{tokens.layout.radius_badge}};">{{badge}}</span></p>
+            <h2 class="dm-text" style="margin: 0 0 8px 0; font-family: {{tokens.typography.font_display}}; font-size: 26px; font-weight: 400; color: {{tokens.colors.text_primary}};">{{headline}}</h2>
+            <p style="margin: 0 0 18px 0; font-family: {{tokens.typography.font_body}}; font-size: 16px; color: {{tokens.colors.text_primary}};" class="dm-text">
+              <strong>{{bundle_price}}</strong>&nbsp;&nbsp;<span style="text-decoration: line-through; color: {{tokens.colors.text_muted}};" class="dm-sub">{{compare_price}}</span>
+            </p>
+          </div>
+          <div class="klaviyo-block klaviyo-image-block">
+            <a href="{{cta_url}}" target="_blank"><img src="{{bundle_img}}" alt="{{headline}}" width="480" class="mobile-full" style="width: 100%; max-width: 480px; height: auto; border-radius: {{tokens.layout.radius_card}}; background-color: {{tokens.colors.bg_accent_soft}};" /></a>
+          </div>
+          <div class="klaviyo-block klaviyo-text-block" style="padding-top: 18px; text-align: center;">
+            <p class="dm-sub" style="margin: 0 0 22px 0; font-family: {{tokens.typography.font_body}}; font-size: 15px; line-height: 1.55; color: {{tokens.colors.text_secondary}};">{{bundle_desc}}</p>
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+  <tr>
+    <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+      <a href="{{cta_url}}" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: {{tokens.typography.font_body}}; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+        <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:21pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+      </a>
+    </td>
+  </tr>
+</table>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>

@@ -1,0 +1,23 @@
+{
+  "name": "flowcandy-email-design-system",
+  "owner": {
+    "name": "FlowCandy",
+    "url": "https://flowcandy.com"
+  },
+  "metadata": {
+    "description": "FlowCandy's open-source Email Design System skill for building Klaviyo drag-and-drop emails.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "email-design-system",
+      "source": "./",
+      "description": "45+ modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks, 14 DTC retention flow blueprints, Brand DNA hooks, and inbox QA linting.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FlowCandy",
+        "url": "https://flowcandy.com"
+      }
+    }
+  ]
+}

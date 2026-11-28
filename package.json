@@ -1,0 +1,37 @@
+{
+  "name": "@flowcandy/email-design-system",
+  "version": "1.0.0",
+  "description": "An open-source Email Design System & cross-agent skill that builds Klaviyo drag-and-drop (USER_DRAGGABLE) emails with 45+ modular blocks and 14 DTC retention flow blueprints.",
+  "type": "module",
+  "license": "MIT",
+  "author": "FlowCandy <hello@flowcandy.com>",
+  "homepage": "https://flowcandy.github.io/email-design-system/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flowcandy/email-design-system.git"
+  },
+  "keywords": [
+    "email-design-system",
+    "eds",
+    "klaviyo",
+    "email-marketing",
+    "dtc",
+    "ecommerce",
+    "agent-skill",
+    "claude-code",
+    "cursor",
+    "antigravity"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node skills/email-design-system/scripts/build-email.mjs",
+    "build:all": "node skills/email-design-system/scripts/build-gallery.mjs",
+    "lint": "node skills/email-design-system/scripts/lint-email.mjs",
+    "lint:all": "node skills/email-design-system/scripts/lint-all.mjs",
+    "preview": "node skills/email-design-system/scripts/render-preview.mjs",
+    "push:klaviyo": "node skills/email-design-system/scripts/push-klaviyo.mjs",
+    "test": "npm run build:all && npm run lint:all"
+  }
+}

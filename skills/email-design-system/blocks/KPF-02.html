@@ -1,0 +1,38 @@
+<!-- EDS | KPF-02 — 3-Col Klaviyo Catalog Feed -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_muted}}; padding: 32px 28px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center; padding-bottom: 20px;">
+      <h2 class="dm-text" style="margin: 0; font-family: {{tokens.typography.font_display}}; font-size: 22px; font-weight: 400; color: {{tokens.colors.text_primary}};">{{section_title}}</h2>
+    </div>
+    <!--[if mso]><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="33%" valign="top"><![endif]-->
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td width="33.33%" valign="top" align="center" class="stack-col stack-gap" style="padding: 0 6px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <img src="{{ feeds.Recommended_Products.0.image_full_url|default:'./assets/placeholders/product-1.png' }}" alt="Catalog item 1" width="164" class="mobile-full" style="width: 100%; max-width: 164px; height: auto; border-radius: {{tokens.layout.radius_card}};" />
+            <p class="dm-text" style="margin: 10px 0 2px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ feeds.Recommended_Products.0.title|default:'Barrier Serum' }}</p>
+            <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">&#36;{{ feeds.Recommended_Products.0.price|default:'48.00' }}</p>
+          </div>
+        </td>
+        <!--[if mso]></td><td width="33%" valign="top"><![endif]-->
+        <td width="33.33%" valign="top" align="center" class="stack-col stack-gap" style="padding: 0 6px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <img src="{{ feeds.Recommended_Products.1.image_full_url|default:'./assets/placeholders/product-2.png' }}" alt="Catalog item 2" width="164" class="mobile-full" style="width: 100%; max-width: 164px; height: auto; border-radius: {{tokens.layout.radius_card}};" />
+            <p class="dm-text" style="margin: 10px 0 2px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ feeds.Recommended_Products.1.title|default:'Velvet Cream' }}</p>
+            <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">&#36;{{ feeds.Recommended_Products.1.price|default:'54.00' }}</p>
+          </div>
+        </td>
+        <!--[if mso]></td><td width="33%" valign="top"><![endif]-->
+        <td width="33.33%" valign="top" align="center" class="stack-col" style="padding: 0 6px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <img src="{{ feeds.Recommended_Products.2.image_full_url|default:'./assets/placeholders/product-3.png' }}" alt="Catalog item 3" width="164" class="mobile-full" style="width: 100%; max-width: 164px; height: auto; border-radius: {{tokens.layout.radius_card}};" />
+            <p class="dm-text" style="margin: 10px 0 2px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ feeds.Recommended_Products.2.title|default:'Daily Cleanser' }}</p>
+            <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">&#36;{{ feeds.Recommended_Products.2.price|default:'34.00' }}</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+  </td>
+</tr>

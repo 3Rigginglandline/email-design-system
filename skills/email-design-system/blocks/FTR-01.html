@@ -1,0 +1,26 @@
+<!-- EDS | FTR-01 — Full DTC Footer -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_dark}}" class=" mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_dark}}; padding: 36px 32px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <p style="margin: 0 0 16px 0; font-family: {{tokens.typography.font_display}}; font-size: 18px; letter-spacing: 0.16em; text-transform: uppercase; color: {{tokens.colors.text_inverse}};">{{tokens.brand.name}}</p>
+      <p style="margin: 0 0 16px 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{tokens.colors.text_inverse_muted}};">
+        <a href="{{tokens.brand.url}}/shop" style="text-decoration: none; color: {{tokens.colors.text_inverse_muted}}; padding: 0 8px;">Shop</a> &middot;
+        <a href="{{tokens.brand.url}}/best-sellers" style="text-decoration: none; color: {{tokens.colors.text_inverse_muted}}; padding: 0 8px;">Best Sellers</a> &middot;
+        <a href="{{tokens.brand.url}}/about" style="text-decoration: none; color: {{tokens.colors.text_inverse_muted}}; padding: 0 8px;">About</a> &middot;
+        <a href="{{tokens.brand.url}}/help" style="text-decoration: none; color: {{tokens.colors.text_inverse_muted}}; padding: 0 8px;">Help</a>
+      </p>
+      <p style="margin: 0 0 18px 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_inverse_muted}};">
+        <a href="https://instagram.com" style="text-decoration: underline; color: {{tokens.colors.text_inverse_muted}}; padding: 0 8px;">Instagram</a>
+        <a href="https://tiktok.com" style="text-decoration: underline; color: {{tokens.colors.text_inverse_muted}}; padding: 0 8px;">TikTok</a>
+        <a href="https://youtube.com" style="text-decoration: underline; color: {{tokens.colors.text_inverse_muted}}; padding: 0 8px;">YouTube</a>
+      </p>
+      <p style="margin: 0 0 8px 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; line-height: 1.5; color: {{tokens.colors.text_inverse_muted}};">{{reason_text}}</p>
+      <p style="margin: 0 0 12px 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; line-height: 1.5; color: {{tokens.colors.text_inverse_muted}};">{{ organization.name }} &middot; {{ organization.full_address }}</p>
+      <p style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_inverse_muted}};">
+        <a href="{% manage_preferences_link %}" style="color: {{tokens.colors.text_inverse}}; text-decoration: underline;">Manage Preferences</a> &nbsp;&middot;&nbsp;
+        <a href="{% unsubscribe_link %}" style="color: {{tokens.colors.text_inverse}}; text-decoration: underline;">{% unsubscribe 'Unsubscribe' %}</a>
+      </p>
+    </div>
+  </td>
+</tr>

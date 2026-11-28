@@ -1,0 +1,39 @@
+{
+  "id": "winback-sunset",
+  "name": "Winback & Sunset Re-engagement Flow",
+  "stage": "Lifecycle & Reactivation",
+  "email_title": "Should we keep sending you notes?",
+  "preheader": "Take 20% off to come back — or adjust your preferences in one click.",
+  "blocks": [
+    {
+      "id": "HDR-01"
+    },
+    {
+      "id": "HERO-03",
+      "overrides": {
+        "eyebrow": "WE MISS YOU",
+        "headline": "Still want to hear from us, {{ first_name|default:'friend' }}?",
+        "body": "It has been a while since you opened one of our notes. Come back with 20% off — or let us know if you prefer fewer emails.",
+        "cta_label": "Claim 20% Off"
+      }
+    },
+    {
+      "id": "CPN-01",
+      "overrides": {
+        "eyebrow": "COME BACK OFFER",
+        "offer_headline": "20% off your next order",
+        "coupon_code": "{% coupon_code 'COMEBACK20' %}",
+        "cta_label": "Redeem 20% Off"
+      }
+    },
+    {
+      "id": "RET-06"
+    },
+    {
+      "id": "CTA-02"
+    },
+    {
+      "id": "FTR-02"
+    }
+  ]
+}

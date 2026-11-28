@@ -1,0 +1,15 @@
+{
+  "name": "flowcandy",
+  "owner": {
+    "name": "FlowCandy",
+    "url": "https://flowcandy.com"
+  },
+  "plugins": [
+    {
+      "name": "email-design-system",
+      "source": "./",
+      "description": "Open-source Email Design System & Klaviyo Hybrid drag-and-drop block catalog.",
+      "version": "1.0.0"
+    }
+  ]
+}

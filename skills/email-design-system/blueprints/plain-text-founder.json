@@ -1,0 +1,15 @@
+{
+  "id": "plain-text-founder",
+  "name": "Plain-Text Personal Founder Note",
+  "stage": "Personal & VIP",
+  "email_title": "Quick question from Elena (Founder)",
+  "preheader": "Hit reply if you want a personal recommendation.",
+  "blocks": [
+    {
+      "id": "PLAIN-01"
+    },
+    {
+      "id": "FTR-03"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "abandon-checkout",
+  "name": "Abandoned Checkout Flow",
+  "stage": "Purchase Recovery",
+  "email_title": "Complete your order before your cart expires",
+  "preheader": "A quick reminder + 10% off if you need a nudge.",
+  "blocks": [
+    {
+      "id": "BAN-02",
+      "overrides": {
+        "banner_text": "Your checkout is saved — inventory is limited in this batch"
+      }
+    },
+    {
+      "id": "HDR-03"
+    },
+    {
+      "id": "DYN-01",
+      "overrides": {
+        "section_title": "Ready To Ship Today",
+        "cta_label": "Finish Checkout"
+      }
+    },
+    {
+      "id": "CPN-01",
+      "overrides": {
+        "eyebrow": "FINISH YOUR ORDER",
+        "offer_headline": "Take 10% off to seal the deal",
+        "coupon_code": "{% coupon_code 'CART10' %}",
+        "cta_label": "Apply 10% Off"
+      }
+    },
+    {
+      "id": "BRND-01"
+    },
+    {
+      "id": "CTA-03"
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

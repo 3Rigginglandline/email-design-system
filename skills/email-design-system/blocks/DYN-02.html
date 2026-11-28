@@ -1,0 +1,33 @@
+<!-- EDS | DYN-02 — Browse Abandon Viewed Item -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_muted}}; padding: 32px 32px;">
+
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+      <tr>
+        <td align="center" style="padding: 32px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <p style="margin: 0 0 10px 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{tokens.colors.accent_highlight}};">{{eyebrow}}</p>
+            <h2 class="dm-text" style="margin: 0 0 18px 0; font-family: {{tokens.typography.font_display}}; font-size: 26px; font-weight: 400; color: {{tokens.colors.text_primary}};">{{ event.Name|default:'Cloud Velvet Barrier Cream' }}</h2>
+          </div>
+          <div class="klaviyo-block klaviyo-image-block">
+            <a href="{{ event.URL|default:tokens.brand.url }}" target="_blank">
+              <img src="{{ event.ImageURL|default:'./assets/placeholders/product-2.png' }}" alt="{{ event.Name|default:'Cloud Velvet Barrier Cream' }}" width="280" class="mobile-full" style="width: 100%; max-width: 280px; height: auto; margin: 0 auto; border-radius: {{tokens.layout.radius_card}}; background-color: {{tokens.colors.bg_accent_soft}};" />
+            </a>
+          </div>
+          <div class="klaviyo-block klaviyo-text-block" style="padding-top: 18px; text-align: center;">
+            <p class="dm-text" style="margin: 0 0 20px 0; font-family: {{tokens.typography.font_body}}; font-size: 18px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ event.Price|default:'$54.00' }}</p>
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+  <tr>
+    <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+      <a href="{{ event.URL|default:tokens.brand.url }}" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: {{tokens.typography.font_body}}; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+        <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:21pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+      </a>
+    </td>
+  </tr>
+</table>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
