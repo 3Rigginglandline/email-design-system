@@ -50,12 +50,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "abandon-cart",
-        "post-purchase",
-        "campaign"
-      ],
       "byte_size": 708,
       "file": "blocks/HDR-01.html",
       "slots": {
@@ -63,7 +57,8 @@
           "max_words": 4,
           "default": "Atelier Studio"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HDR-01.png"
     },
     {
       "id": "HDR-02",
@@ -74,11 +69,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign",
-        "cross-sell",
-        "active-on-site"
-      ],
       "byte_size": 1834,
       "file": "blocks/HDR-02.html",
       "slots": {
@@ -98,7 +88,8 @@
           "max_words": 2,
           "default": "Our Story"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HDR-02.png"
     },
     {
       "id": "HDR-03",
@@ -109,11 +100,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "abandon-cart",
-        "abandon-checkout",
-        "replenishment"
-      ],
       "byte_size": 1800,
       "file": "blocks/HDR-03.html",
       "slots": {
@@ -125,7 +111,8 @@
           "max_words": 1,
           "default": "{{tokens.brand.url}}/cart"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HDR-03.png"
     },
     {
       "id": "BAN-01",
@@ -136,11 +123,6 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "abandon-cart",
-        "campaign"
-      ],
       "byte_size": 591,
       "file": "blocks/BAN-01.html",
       "slots": {
@@ -148,7 +130,8 @@
           "max_words": 10,
           "default": "Complimentary shipping on orders $65+ · 30-day guarantee"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BAN-01.png"
     },
     {
       "id": "BAN-02",
@@ -159,12 +142,6 @@
       "surface": "accent_highlight",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "price-drop",
-        "back-in-stock",
-        "abandon-checkout",
-        "campaign"
-      ],
       "byte_size": 585,
       "file": "blocks/BAN-02.html",
       "slots": {
@@ -172,7 +149,8 @@
           "max_words": 11,
           "default": "Limited Restock: Back in small batches — ships within 24 hours"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BAN-02.png"
     },
     {
       "id": "BAN-03",
@@ -186,10 +164,6 @@
         "{{ first_name|default:'Friend' }}",
         "{{ person|lookup:'store_credit'|default:'$15' }}"
       ],
-      "best_for_flows": [
-        "loyalty-credits-referral",
-        "winback-sunset"
-      ],
       "byte_size": 672,
       "file": "blocks/BAN-03.html",
       "slots": {
@@ -197,7 +171,8 @@
           "max_words": 12,
           "default": "{{ first_name|default:'Friend' }}, you have {{ person|lookup:'store_credit'|default:'$15' }} in store credit waiting →"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BAN-03.png"
     },
     {
       "id": "HERO-01",
@@ -208,10 +183,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "campaign"
-      ],
       "byte_size": 3049,
       "file": "blocks/HERO-01.html",
       "slots": {
@@ -244,7 +215,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/shop"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HERO-01.png"
     },
     {
       "id": "HERO-02",
@@ -255,11 +227,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "cross-sell",
-        "replenishment",
-        "quiz-routine-finder"
-      ],
       "byte_size": 2850,
       "file": "blocks/HERO-02.html",
       "slots": {
@@ -292,7 +259,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/shop"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HERO-02.png"
     },
     {
       "id": "HERO-03",
@@ -304,12 +272,6 @@
       "supports_dynamic_data": true,
       "dynamic_vars": [
         "{{ first_name|default:'friend' }}"
-      ],
-      "best_for_flows": [
-        "abandon-cart",
-        "post-purchase",
-        "active-on-site",
-        "winback-sunset"
       ],
       "byte_size": 2128,
       "file": "blocks/HERO-03.html",
@@ -334,7 +296,8 @@
           "type": "url",
           "default": "{{ event.extra.checkout_url|default:tokens.brand.url }}"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HERO-03.png"
     },
     {
       "id": "HERO-04",
@@ -345,10 +308,6 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "subscription-upsell",
-        "campaign"
-      ],
       "byte_size": 1811,
       "file": "blocks/HERO-04.html",
       "slots": {
@@ -372,7 +331,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/subscribe"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HERO-04.png"
     },
     {
       "id": "HERO-05",
@@ -384,9 +344,6 @@
       "supports_dynamic_data": true,
       "dynamic_vars": [
         "{{ event.ProductName|default:'Our #1 Best Seller' }}"
-      ],
-      "best_for_flows": [
-        "back-in-stock"
       ],
       "byte_size": 2282,
       "file": "blocks/HERO-05.html",
@@ -411,7 +368,8 @@
           "type": "url",
           "default": "{{ event.URL|default:tokens.brand.url }}"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HERO-05.png"
     },
     {
       "id": "TEXT-01",
@@ -422,11 +380,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "post-purchase",
-        "campaign"
-      ],
       "byte_size": 1362,
       "file": "blocks/TEXT-01.html",
       "slots": {
@@ -450,7 +403,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/about"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-01.png"
     },
     {
       "id": "TEXT-02",
@@ -462,11 +416,6 @@
       "supports_dynamic_data": true,
       "dynamic_vars": [
         "{{ first_name|default:'friend' }}"
-      ],
-      "best_for_flows": [
-        "welcome",
-        "post-purchase",
-        "winback-sunset"
       ],
       "byte_size": 1784,
       "file": "blocks/TEXT-02.html",
@@ -491,7 +440,8 @@
           "max_words": 5,
           "default": "Elena Vance, Founder"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-02.png"
     },
     {
       "id": "TEXT-03",
@@ -502,11 +452,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "post-purchase",
-        "quiz-routine-finder",
-        "welcome"
-      ],
       "byte_size": 2939,
       "file": "blocks/TEXT-03.html",
       "slots": {
@@ -538,7 +483,8 @@
           "max_words": 16,
           "default": "Seal with our barrier cream morning and night for 24-hour hydration."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-03.png"
     },
     {
       "id": "TEXT-04",
@@ -549,11 +495,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign",
-        "welcome",
-        "browse-abandon"
-      ],
       "byte_size": 5690,
       "file": "blocks/TEXT-04.html",
       "slots": {
@@ -597,7 +538,8 @@
           "max_words": 12,
           "default": "Cushions reactive skin from environmental stress."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-04.png"
     },
     {
       "id": "PROD-01",
@@ -608,11 +550,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "replenishment",
-        "campaign",
-        "welcome"
-      ],
       "byte_size": 3509,
       "file": "blocks/PROD-01.html",
       "slots": {
@@ -645,7 +582,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/products/barrier-serum"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-01.png"
     },
     {
       "id": "PROD-02",
@@ -656,11 +594,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "quiz-routine-finder",
-        "loyalty-credits-referral",
-        "campaign"
-      ],
       "byte_size": 4824,
       "file": "blocks/PROD-02.html",
       "slots": {
@@ -702,7 +635,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/products/velvet-cream"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-02.png"
     },
     {
       "id": "PROD-03",
@@ -713,10 +647,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "campaign"
-      ],
       "byte_size": 6662,
       "file": "blocks/PROD-03.html",
       "slots": {
@@ -763,7 +693,8 @@
           "max_words": 2,
           "default": "$34"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-03.png"
     },
     {
       "id": "PROD-04",
@@ -774,10 +705,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign",
-        "welcome"
-      ],
       "byte_size": 3900,
       "file": "blocks/PROD-04.html",
       "slots": {
@@ -807,7 +734,8 @@
           "max_words": 18,
           "default": "Rich ceramide balm that cushions dry skin while you sleep."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-04.png"
     },
     {
       "id": "PROD-05",
@@ -818,11 +746,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "cross-sell",
-        "campaign",
-        "abandon-cart"
-      ],
       "byte_size": 3454,
       "file": "blocks/PROD-05.html",
       "slots": {
@@ -859,7 +782,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/bundles/complete-kit"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-05.png"
     },
     {
       "id": "DYN-01",
@@ -874,10 +798,6 @@
         "{{ item.product.title }}",
         "{{ item.line_price }}",
         "{{ event.extra.checkout_url }}"
-      ],
-      "best_for_flows": [
-        "abandon-cart",
-        "abandon-checkout"
       ],
       "byte_size": 3177,
       "file": "blocks/DYN-01.html",
@@ -895,7 +815,8 @@
           "aspect": "120x120",
           "default": "./assets/placeholders/product-1.png"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/DYN-01.png"
     },
     {
       "id": "DYN-02",
@@ -911,9 +832,6 @@
         "{{ event.ImageURL }}",
         "{{ event.URL }}"
       ],
-      "best_for_flows": [
-        "browse-abandon"
-      ],
       "byte_size": 3173,
       "file": "blocks/DYN-02.html",
       "slots": {
@@ -925,7 +843,8 @@
           "max_words": 4,
           "default": "Take Another Look"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/DYN-02.png"
     },
     {
       "id": "DYN-03",
@@ -942,10 +861,6 @@
         "{{ event.ImageURL }}",
         "{{ event.URL }}"
       ],
-      "best_for_flows": [
-        "price-drop",
-        "back-in-stock"
-      ],
       "byte_size": 3556,
       "file": "blocks/DYN-03.html",
       "slots": {
@@ -957,7 +872,8 @@
           "max_words": 3,
           "default": "Shop It Now"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/DYN-03.png"
     },
     {
       "id": "KPF-01",
@@ -972,11 +888,6 @@
         "{{ item.title }}",
         "{{ item.price }}"
       ],
-      "best_for_flows": [
-        "cross-sell",
-        "post-purchase",
-        "browse-abandon"
-      ],
       "byte_size": 4991,
       "file": "blocks/KPF-01.html",
       "slots": {
@@ -984,7 +895,8 @@
           "max_words": 5,
           "default": "Recommended For You"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/KPF-01.png"
     },
     {
       "id": "KPF-02",
@@ -997,11 +909,6 @@
       "dynamic_vars": [
         "feeds.Recommended_Products.0..2"
       ],
-      "best_for_flows": [
-        "price-drop",
-        "campaign",
-        "active-on-site"
-      ],
       "byte_size": 3948,
       "file": "blocks/KPF-02.html",
       "slots": {
@@ -1009,7 +916,8 @@
           "max_words": 5,
           "default": "You Might Also Like"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/KPF-02.png"
     },
     {
       "id": "CAT-01",
@@ -1020,11 +928,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "active-on-site",
-        "welcome",
-        "campaign"
-      ],
       "byte_size": 4914,
       "file": "blocks/CAT-01.html",
       "slots": {
@@ -1048,7 +951,8 @@
           "max_words": 2,
           "default": "Value Sets"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CAT-01.png"
     },
     {
       "id": "CAT-02",
@@ -1059,10 +963,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "campaign"
-      ],
       "byte_size": 2747,
       "file": "blocks/CAT-02.html",
       "slots": {
@@ -1078,7 +978,8 @@
           "max_words": 2,
           "default": "Glow Sets"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CAT-02.png"
     },
     {
       "id": "CAT-03",
@@ -1089,10 +990,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "active-on-site",
-        "winback-sunset"
-      ],
       "byte_size": 2259,
       "file": "blocks/CAT-03.html",
       "slots": {
@@ -1100,7 +997,8 @@
           "max_words": 5,
           "default": "Explore Our Top Collections"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CAT-03.png"
     },
     {
       "id": "CPN-01",
@@ -1112,11 +1010,6 @@
       "supports_dynamic_data": true,
       "dynamic_vars": [
         "{% coupon_code 'WELCOME15' %}"
-      ],
-      "best_for_flows": [
-        "welcome",
-        "abandon-checkout",
-        "winback-sunset"
       ],
       "byte_size": 2797,
       "file": "blocks/CPN-01.html",
@@ -1145,7 +1038,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/discount/WELCOME15"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CPN-01.png"
     },
     {
       "id": "CPN-02",
@@ -1156,9 +1050,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign"
-      ],
       "byte_size": 3569,
       "file": "blocks/CPN-02.html",
       "slots": {
@@ -1190,7 +1081,8 @@
           "max_words": 3,
           "default": "Orders $175+"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CPN-02.png"
     },
     {
       "id": "CPN-03",
@@ -1201,10 +1093,6 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign",
-        "welcome"
-      ],
       "byte_size": 1440,
       "file": "blocks/CPN-03.html",
       "slots": {
@@ -1220,7 +1108,8 @@
           "max_words": 3,
           "default": "Unlock Gift"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CPN-03.png"
     },
     {
       "id": "CTA-01",
@@ -1231,11 +1120,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "active-on-site",
-        "replenishment",
-        "subscription-upsell"
-      ],
       "byte_size": 1773,
       "file": "blocks/CTA-01.html",
       "slots": {
@@ -1255,7 +1139,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/best-sellers"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CTA-01.png"
     },
     {
       "id": "CTA-02",
@@ -1268,9 +1153,6 @@
       "dynamic_vars": [
         "{% unsubscribe_link %}",
         "{% manage_preferences_link %}"
-      ],
-      "best_for_flows": [
-        "winback-sunset"
       ],
       "byte_size": 2575,
       "file": "blocks/CTA-02.html",
@@ -1291,7 +1173,8 @@
           "max_words": 4,
           "default": "Send Fewer Emails"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CTA-02.png"
     },
     {
       "id": "CTA-03",
@@ -1302,11 +1185,6 @@
       "surface": "bg_accent_soft",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "abandon-cart",
-        "abandon-checkout",
-        "browse-abandon"
-      ],
       "byte_size": 1189,
       "file": "blocks/CTA-03.html",
       "slots": {
@@ -1322,7 +1200,8 @@
           "max_words": 10,
           "default": "Questions? Reply directly or email {{tokens.brand.support_email}}"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CTA-03.png"
     },
     {
       "id": "BRND-01",
@@ -1333,11 +1212,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "abandon-checkout",
-        "campaign"
-      ],
       "byte_size": 3251,
       "file": "blocks/BRND-01.html",
       "slots": {
@@ -1365,7 +1239,8 @@
           "max_words": 8,
           "default": "Full refund if you do not love it."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BRND-01.png"
     },
     {
       "id": "BRND-02",
@@ -1376,11 +1251,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "browse-abandon",
-        "subscription-upsell"
-      ],
       "byte_size": 5080,
       "file": "blocks/BRND-02.html",
       "slots": {
@@ -1408,7 +1278,8 @@
           "max_words": 5,
           "default": "30-day open-bottle returns"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BRND-02.png"
     },
     {
       "id": "BRND-03",
@@ -1419,10 +1290,6 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "campaign"
-      ],
       "byte_size": 791,
       "file": "blocks/BRND-03.html",
       "slots": {
@@ -1434,7 +1301,8 @@
           "max_words": 22,
           "default": "“We believe everyday objects should earn their place on your counter — through honest materials and quiet performance.”"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BRND-03.png"
     },
     {
       "id": "REV-01",
@@ -1445,12 +1313,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "abandon-cart",
-        "active-on-site",
-        "cross-sell",
-        "price-drop"
-      ],
       "byte_size": 1436,
       "file": "blocks/REV-01.html",
       "slots": {
@@ -1466,7 +1328,8 @@
           "max_words": 4,
           "default": "Daily Barrier Serum"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/REV-01.png"
     },
     {
       "id": "REV-02",
@@ -1477,11 +1340,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "browse-abandon",
-        "welcome",
-        "campaign"
-      ],
       "byte_size": 2977,
       "file": "blocks/REV-02.html",
       "slots": {
@@ -1505,7 +1363,8 @@
           "max_words": 4,
           "default": "Jordan T. · Verified"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/REV-02.png"
     },
     {
       "id": "REV-03",
@@ -1516,11 +1375,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign",
-        "welcome",
-        "browse-abandon"
-      ],
       "byte_size": 2711,
       "file": "blocks/REV-03.html",
       "slots": {
@@ -1546,7 +1400,8 @@
           "max_words": 20,
           "default": "Unretouched results after 14 days of twice-daily use. Individual results may vary."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/REV-03.png"
     },
     {
       "id": "REV-04",
@@ -1557,11 +1412,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "back-in-stock",
-        "post-purchase",
-        "welcome"
-      ],
       "byte_size": 2286,
       "file": "blocks/REV-04.html",
       "slots": {
@@ -1573,7 +1423,8 @@
           "max_words": 4,
           "default": "Tag @atelierstudio to be featured"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/REV-04.png"
     },
     {
       "id": "RET-01",
@@ -1584,10 +1435,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign",
-        "welcome"
-      ],
       "byte_size": 1147,
       "file": "blocks/RET-01.html",
       "slots": {
@@ -1611,7 +1458,8 @@
           "max_words": 2,
           "default": "FAST COMPANY"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-01.png"
     },
     {
       "id": "RET-02",
@@ -1622,11 +1470,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "welcome",
-        "browse-abandon",
-        "campaign"
-      ],
       "byte_size": 2320,
       "file": "blocks/RET-02.html",
       "slots": {
@@ -1654,7 +1497,8 @@
           "max_words": 6,
           "default": "fragrance-free & vegan"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-02.png"
     },
     {
       "id": "RET-03",
@@ -1665,10 +1509,6 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "post-purchase",
-        "welcome"
-      ],
       "byte_size": 1726,
       "file": "blocks/RET-03.html",
       "slots": {
@@ -1688,7 +1528,8 @@
           "max_words": 4,
           "default": "Join VIP Texts"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-03.png"
     },
     {
       "id": "RET-04",
@@ -1699,10 +1540,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "post-purchase",
-        "loyalty-credits-referral"
-      ],
       "byte_size": 2755,
       "file": "blocks/RET-04.html",
       "slots": {
@@ -1726,7 +1563,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/refer"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-04.png"
     },
     {
       "id": "RET-05",
@@ -1737,10 +1575,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "subscription-upsell",
-        "replenishment"
-      ],
       "byte_size": 2849,
       "file": "blocks/RET-05.html",
       "slots": {
@@ -1768,7 +1602,8 @@
           "max_words": 4,
           "default": "Switch To Subscribe"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-05.png"
     },
     {
       "id": "RET-05B",
@@ -1782,9 +1617,6 @@
         "{{ first_name|default:'Member' }}",
         "{{ person|lookup:'store_credit'|default:'$15.00' }}",
         "{{ person|lookup:'loyalty_points'|default:'300' }}"
-      ],
-      "best_for_flows": [
-        "loyalty-credits-referral"
       ],
       "byte_size": 2575,
       "file": "blocks/RET-05B.html",
@@ -1805,7 +1637,8 @@
           "max_words": 4,
           "default": "Redeem My Credit"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-05B.png"
     },
     {
       "id": "RET-06",
@@ -1817,11 +1650,6 @@
       "supports_dynamic_data": true,
       "dynamic_vars": [
         "{% update_property_link 'primary_goal' 'hydration' ... %}"
-      ],
-      "best_for_flows": [
-        "quiz-routine-finder",
-        "welcome",
-        "winback-sunset"
       ],
       "byte_size": 2587,
       "file": "blocks/RET-06.html",
@@ -1846,7 +1674,8 @@
           "max_words": 4,
           "default": "Smoothing Fine Texture"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-06.png"
     },
     {
       "id": "RET-07",
@@ -1857,11 +1686,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "post-purchase",
-        "campaign",
-        "welcome"
-      ],
       "byte_size": 1269,
       "file": "blocks/RET-07.html",
       "slots": {
@@ -1882,7 +1706,8 @@
           "type": "url",
           "default": "{{tokens.brand.url}}/how-to"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-07.png"
     },
     {
       "id": "RET-08",
@@ -1893,9 +1718,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "post-purchase"
-      ],
       "byte_size": 1458,
       "file": "blocks/RET-08.html",
       "slots": {
@@ -1911,7 +1733,8 @@
           "max_words": 2,
           "default": "Arriving Soon"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-08.png"
     },
     {
       "id": "PLAIN-01",
@@ -1923,11 +1746,6 @@
       "supports_dynamic_data": true,
       "dynamic_vars": [
         "{{ first_name|default:'there' }}"
-      ],
-      "best_for_flows": [
-        "plain-text-founder",
-        "welcome",
-        "winback-sunset"
       ],
       "byte_size": 1328,
       "file": "blocks/PLAIN-01.html",
@@ -1952,7 +1770,8 @@
           "max_words": 6,
           "default": "Elena · Founder, {{tokens.brand.name}}"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PLAIN-01.png"
     },
     {
       "id": "FTR-01",
@@ -1968,12 +1787,6 @@
         "{% manage_preferences %}",
         "{% unsubscribe %}"
       ],
-      "best_for_flows": [
-        "welcome",
-        "abandon-cart",
-        "post-purchase",
-        "campaign"
-      ],
       "byte_size": 2920,
       "file": "blocks/FTR-01.html",
       "slots": {
@@ -1981,7 +1794,8 @@
           "max_words": 18,
           "default": "You are receiving this email because you subscribed at {{ organization.name }}."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/FTR-01.png"
     },
     {
       "id": "FTR-02",
@@ -1996,13 +1810,10 @@
         "{{ organization.full_address }}",
         "{% unsubscribe %}"
       ],
-      "best_for_flows": [
-        "winback-sunset",
-        "active-on-site"
-      ],
       "byte_size": 1150,
       "file": "blocks/FTR-02.html",
-      "slots": {}
+      "slots": {},
+      "preview_image": "docs/assets/blocks/FTR-02.png"
     },
     {
       "id": "FTR-03",
@@ -2016,12 +1827,10 @@
         "{{ organization.full_address }}",
         "{% unsubscribe %}"
       ],
-      "best_for_flows": [
-        "plain-text-founder"
-      ],
       "byte_size": 943,
       "file": "blocks/FTR-03.html",
-      "slots": {}
+      "slots": {},
+      "preview_image": "docs/assets/blocks/FTR-03.png"
     },
     {
       "id": "SUP-01",
@@ -2032,11 +1841,6 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "post-purchase",
-        "abandon-checkout",
-        "quiz-routine-finder"
-      ],
       "byte_size": 1708,
       "file": "blocks/SUP-01.html",
       "slots": {
@@ -2052,7 +1856,8 @@
           "max_words": 4,
           "default": "Ask A Specialist"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/SUP-01.png"
     },
     {
       "id": "SUP-02",
@@ -2063,11 +1868,6 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "best_for_flows": [
-        "campaign",
-        "abandon-cart",
-        "welcome"
-      ],
       "byte_size": 2062,
       "file": "blocks/SUP-02.html",
       "slots": {
@@ -2099,7 +1899,8 @@
           "max_words": 18,
           "default": "Every order is backed by our 30-day love-it guarantee with free returns."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/SUP-02.png"
     }
   ]
 }

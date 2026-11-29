@@ -1,9 +1,9 @@
 {
   "brand": {
-    "name": "Atelier Studio",
-    "tagline": "Modern essentials, designed to last.",
-    "url": "https://atelierstudio.example",
-    "support_email": "care@atelierstudio.example",
+    "name": "YOUR BRAND",
+    "tagline": "Modular email blocks built for your brand.",
+    "url": "https://yourstore.example",
+    "support_email": "hello@yourstore.example",
     "logo_light_url": "",
     "logo_dark_url": "",
     "logo_width": 150,
@@ -11,24 +11,24 @@
     "sms_keyword": "VIP"
   },
   "colors": {
-    "bg_canvas": "#F4F3EF",
+    "bg_canvas": "#F2F2F2",
     "bg_surface": "#FFFFFF",
-    "bg_muted": "#F8F7F4",
-    "bg_accent_soft": "#EFECE6",
-    "bg_dark": "#161614",
-    "text_primary": "#161614",
-    "text_secondary": "#55534E",
-    "text_muted": "#6B6862",
-    "text_inverse": "#FAFAF8",
-    "text_inverse_muted": "#C8C5BD",
-    "accent_primary": "#161614",
+    "bg_muted": "#F7F7F7",
+    "bg_accent_soft": "#EBEBEB",
+    "bg_dark": "#111111",
+    "text_primary": "#111111",
+    "text_secondary": "#4A4A4A",
+    "text_muted": "#666666",
+    "text_inverse": "#FFFFFF",
+    "text_inverse_muted": "#CCCCCC",
+    "accent_primary": "#111111",
     "accent_text": "#FFFFFF",
-    "accent_highlight": "#9A3412",
-    "border_subtle": "#E6E3DC",
-    "border_dark": "#2E2D29",
-    "star_color": "#B45309",
-    "success_color": "#166534",
-    "danger_color": "#991B1B"
+    "accent_highlight": "#111111",
+    "border_subtle": "#E2E2E2",
+    "border_dark": "#2C2C2C",
+    "star_color": "#111111",
+    "success_color": "#111111",
+    "danger_color": "#555555"
   },
   "typography": {
     "font_display": "Georgia, 'Times New Roman', serif",
@@ -50,17 +50,17 @@
     "container_width": 600,
     "padding_x": "32px",
     "padding_y": "32px",
-    "radius_card": "8px",
-    "radius_button": "6px",
+    "radius_card": "6px",
+    "radius_button": "4px",
     "radius_badge": "999px"
   },
   "footer": {
     "reason_text": "You are receiving this email because you subscribed at {{ organization.name }}.",
     "nav_links": [
-      { "label": "Shop All", "url": "https://atelierstudio.example/shop" },
-      { "label": "Best Sellers", "url": "https://atelierstudio.example/best-sellers" },
-      { "label": "Our Story", "url": "https://atelierstudio.example/about" },
-      { "label": "Help Center", "url": "https://atelierstudio.example/help" }
+      { "label": "Shop All", "url": "https://yourstore.example/shop" },
+      { "label": "Best Sellers", "url": "https://yourstore.example/best-sellers" },
+      { "label": "Our Story", "url": "https://yourstore.example/about" },
+      { "label": "Help Center", "url": "https://yourstore.example/help" }
     ],
     "social_links": [
       { "label": "Instagram", "url": "https://instagram.com" },

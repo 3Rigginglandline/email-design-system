@@ -1,7 +1,7 @@
 {
   "name": "email-design-system",
   "version": "1.0.0",
-  "description": "Open-source Email Design System for building Klaviyo drag-and-drop (USER_DRAGGABLE) emails with 45+ modular blocks and 14 DTC retention flows.",
+  "description": "Open-source Email Design System for building Klaviyo drag-and-drop (USER_DRAGGABLE) emails with 56 modular email blocks.",
   "author": {
     "name": "FlowCandy",
     "url": "https://flowcandy.com"

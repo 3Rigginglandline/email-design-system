@@ -3,16 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Email Design System — Live Block &amp; Flow Gallery (by FlowCandy)</title>
+  <title>Email Design System — 56 Modular Klaviyo Blocks (by FlowCandy)</title>
   <style>
     :root {
-      --bg: #f6f5f1;
+      --bg: #f4f4f4;
       --surface: #ffffff;
-      --ink: #161614;
-      --muted: #5f5c56;
-      --border: #e3dfd6;
-      --accent: #9a3412;
-      --dark: #161614;
+      --ink: #111111;
+      --muted: #555555;
+      --border: #e2e2e2;
       --radius: 10px;
     }
     * { box-sizing: border-box; }
@@ -26,7 +24,7 @@
     header {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 20px 28px;
+      padding: 18px 28px;
       position: sticky;
       top: 0;
       z-index: 20;
@@ -38,19 +36,14 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 12px;
-    }
+    .brand { display: flex; align-items: baseline; gap: 12px; }
     .brand h1 {
       margin: 0;
       font-family: Georgia, "Times New Roman", serif;
       font-size: 22px;
       font-weight: 400;
-      letter-spacing: -0.01em;
     }
     .brand span {
       font-size: 12px;
@@ -59,12 +52,7 @@
       text-transform: uppercase;
       color: var(--muted);
     }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
     .segmented {
       display: inline-flex;
       background: var(--bg);
@@ -82,32 +70,26 @@
       border-radius: 6px;
       cursor: pointer;
     }
-    .segmented button.active {
-      background: var(--ink);
-      color: #fff;
-    }
+    .segmented button.active { background: var(--ink); color: #fff; }
     .install-pill {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 12px;
       background: var(--ink);
-      color: #fafaf8;
+      color: #fff;
       padding: 8px 12px;
       border-radius: 8px;
       border: 0;
       cursor: pointer;
     }
-    .install-pill:hover { opacity: 0.9; }
     main {
       max-width: 1380px;
       margin: 0 auto;
       padding: 24px 28px 60px;
       display: grid;
-      grid-template-columns: 270px 1fr;
+      grid-template-columns: 280px 1fr;
       gap: 24px;
     }
-    @media (max-width: 900px) {
-      main { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
     aside {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -117,7 +99,7 @@
       max-height: calc(100vh - 110px);
       overflow-y: auto;
       position: sticky;
-      top: 86px;
+      top: 84px;
     }
     .search-box {
       width: 100%;
@@ -151,15 +133,11 @@
       color: var(--ink);
     }
     .item-btn:hover { background: var(--bg); }
-    .item-btn.active {
-      background: #efeae1;
-      border-color: #d6cec0;
-      font-weight: 700;
-    }
+    .item-btn.active { background: #ebebeb; border-color: #d4d4d4; font-weight: 700; }
     .item-id {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11px;
-      color: var(--accent);
+      color: var(--ink);
       flex-shrink: 0;
     }
     .stage {
@@ -183,17 +161,8 @@
       font-size: 22px;
       font-weight: 400;
     }
-    .stage-meta {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0;
-    }
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 8px;
-    }
+    .stage-meta { font-size: 13px; color: var(--muted); margin: 0; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .badge {
       font-size: 11px;
       font-weight: 700;
@@ -203,12 +172,8 @@
       border: 1px solid var(--border);
       color: var(--ink);
     }
-    .badge.klaviyo { background: #161614; color: #fff; border-color: #161614; }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .badge.klaviyo { background: #111111; color: #fff; border-color: #111111; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
     .btn {
       padding: 9px 14px;
       border-radius: 8px;
@@ -219,38 +184,28 @@
       background: var(--ink);
       color: #fff;
     }
-    .btn.secondary {
-      background: #fff;
-      color: var(--ink);
-      border-color: var(--border);
-    }
+    .btn.secondary { background: #fff; color: var(--ink); border-color: var(--border); }
     .canvas-wrap {
       padding: 28px 20px;
-      background: #eae7df;
+      background: #e8e8e8;
       display: flex;
       justify-content: center;
-      min-height: 520px;
-      transition: background 0.2s ease;
+      min-height: 460px;
     }
-    .canvas-wrap.dark-preview {
-      background: #0b0b0a;
-    }
+    .canvas-wrap.dark-preview { background: #0a0a0a; }
     iframe#previewFrame {
       border: 1px solid rgba(0,0,0,0.12);
       border-radius: 8px;
       background: #fff;
       width: 640px;
-      min-height: 620px;
+      min-height: 420px;
       transition: width 0.2s ease;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
     }
-    iframe#previewFrame.mobile {
-      width: 375px;
-    }
+    iframe#previewFrame.mobile { width: 375px; }
     .details-bar {
       padding: 18px 22px;
       border-top: 1px solid var(--border);
-      background: #faf9f6;
+      background: #fafafa;
       font-size: 13px;
     }
     .details-bar h3 {
@@ -260,12 +215,7 @@
       text-transform: uppercase;
       color: var(--muted);
     }
-    .slot-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
+    .slot-list { display: flex; flex-wrap: wrap; gap: 8px; }
     .slot-chip {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11px;
@@ -278,8 +228,8 @@
       display: none;
       margin: 12px 0 0;
       padding: 14px;
-      background: #161614;
-      color: #f4f3ef;
+      background: #111111;
+      color: #f4f4f4;
       border-radius: 8px;
       font-size: 12px;
       overflow-x: auto;
@@ -293,13 +243,9 @@
     <div class="header-inner">
       <div class="brand">
         <h1>Email Design System</h1>
-        <span id="statsLabel">by FlowCandy · Open Source (MIT)</span>
+        <span id="statsLabel">by FlowCandy · Modular Blocks · MIT</span>
       </div>
       <div class="controls">
-        <div class="segmented" role="group" aria-label="View Mode">
-          <button id="tabFlows" class="active">16 Flow Blueprints</button>
-          <button id="tabBlocks">Modular Blocks</button>
-        </div>
         <div class="segmented" role="group" aria-label="Viewport">
           <button id="vpDesktop" class="active">Desktop 600px</button>
           <button id="vpMobile">Mobile 375px</button>
@@ -308,14 +254,14 @@
           <button id="modeLight" class="active">Light</button>
           <button id="modeDark">Dark</button>
         </div>
-        <button class="install-pill" id="copyInstall" title="Copy skills CLI install command">npx skills add flowcandy/email-design-system</button>
+        <button class="install-pill" id="copyInstall">npx skills add flowcandy/email-design-system</button>
       </div>
     </div>
   </header>
 
   <main>
     <aside>
-      <input class="search-box" id="searchInput" type="search" placeholder="Filter blocks or flows..." />
+      <input class="search-box" id="searchInput" type="search" placeholder="Search 56 modular blocks..." />
       <div id="navList"></div>
     </aside>
 
@@ -333,11 +279,11 @@
       </div>
 
       <div class="canvas-wrap" id="canvasWrap">
-        <iframe id="previewFrame" title="Email preview"></iframe>
+        <iframe id="previewFrame" title="Block preview"></iframe>
       </div>
 
       <div class="details-bar">
-        <h3 id="anatomyHeading">Anatomy &amp; Slot Contracts</h3>
+        <h3>Editable Slots &amp; Klaviyo Variables</h3>
         <div class="slot-list" id="slotList"></div>
         <pre class="code-box" id="codeBox"></pre>
       </div>
@@ -347,21 +293,21 @@
   <script src="./gallery-data.js"></script>
   <script>
     const DATA = window.EDS_GALLERY_DATA;
-    let currentTab = 'flows';
-    let currentId = DATA.flows[0].id;
+    let currentId = DATA.blocks[0].id;
     let viewport = 'desktop';
     let theme = 'light';
     let query = '';
 
     document.getElementById('statsLabel').textContent =
-      `by FlowCandy · ${DATA.block_count} Blocks · ${DATA.flow_count} Flows · MIT`;
-    document.getElementById('tabBlocks').textContent = `${DATA.block_count} Modular Blocks`;
-    document.getElementById('tabFlows').textContent = `${DATA.flow_count} Flow Blueprints`;
+      `by FlowCandy · ${DATA.block_count} Modular Blocks · Klaviyo Drag-and-Drop · MIT`;
+
+    const hashId = location.hash.replace('#', '').trim();
+    if (hashId && DATA.blocks.some((b) => b.id === hashId)) {
+      currentId = hashId;
+    }
 
     function getCurrentItem() {
-      return currentTab === 'flows'
-        ? DATA.flows.find((f) => f.id === currentId) || DATA.flows[0]
-        : DATA.blocks.find((b) => b.id === currentId) || DATA.blocks[0];
+      return DATA.blocks.find((b) => b.id === currentId) || DATA.blocks[0];
     }
 
     function renderNav() {
@@ -369,42 +315,21 @@
       container.innerHTML = '';
       const q = query.trim().toLowerCase();
 
-      if (currentTab === 'flows') {
-        const stages = [...new Set(DATA.flows.map((f) => f.stage))];
-        for (const stage of stages) {
-          const items = DATA.flows.filter((f) =>
-            f.stage === stage && (!q || f.name.toLowerCase().includes(q) || f.id.toLowerCase().includes(q))
-          );
-          if (!items.length) continue;
-          const lbl = document.createElement('div');
-          lbl.className = 'cat-label';
-          lbl.textContent = stage;
-          container.appendChild(lbl);
-          for (const f of items) {
-            const btn = document.createElement('button');
-            btn.className = 'item-btn' + (f.id === currentId ? ' active' : '');
-            btn.innerHTML = `<span>${f.name}</span><span class="item-id">${f.kb}KB</span>`;
-            btn.onclick = () => { currentId = f.id; renderAll(); };
-            container.appendChild(btn);
-          }
-        }
-      } else {
-        for (const cat of DATA.categories) {
-          const items = DATA.blocks.filter((b) =>
-            b.category === cat && (!q || b.name.toLowerCase().includes(q) || b.id.toLowerCase().includes(q) || b.description.toLowerCase().includes(q))
-          );
-          if (!items.length) continue;
-          const lbl = document.createElement('div');
-          lbl.className = 'cat-label';
-          lbl.textContent = cat;
-          container.appendChild(lbl);
-          for (const b of items) {
-            const btn = document.createElement('button');
-            btn.className = 'item-btn' + (b.id === currentId ? ' active' : '');
-            btn.innerHTML = `<span>${b.name}</span><span class="item-id">${b.id}</span>`;
-            btn.onclick = () => { currentId = b.id; renderAll(); };
-            container.appendChild(btn);
-          }
+      for (const cat of DATA.categories) {
+        const items = DATA.blocks.filter((b) =>
+          b.category === cat && (!q || b.name.toLowerCase().includes(q) || b.id.toLowerCase().includes(q) || b.description.toLowerCase().includes(q))
+        );
+        if (!items.length) continue;
+        const lbl = document.createElement('div');
+        lbl.className = 'cat-label';
+        lbl.textContent = `${cat} (${items.length})`;
+        container.appendChild(lbl);
+        for (const b of items) {
+          const btn = document.createElement('button');
+          btn.className = 'item-btn' + (b.id === currentId ? ' active' : '');
+          btn.innerHTML = `<span>${b.name}</span><span class="item-id">${b.id}</span>`;
+          btn.onclick = () => { currentId = b.id; location.hash = b.id; renderAll(); };
+          container.appendChild(btn);
         }
       }
     }
@@ -412,15 +337,15 @@
     function injectDarkPreview(html) {
       if (theme !== 'dark') return html;
       const darkOverride = `<style>
-        html, body, .dm-canvas { background-color: #0E0E0D !important; }
-        .dm-surface { background-color: #181816 !important; }
-        .dm-muted { background-color: #22221F !important; }
-        .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
-        .dm-border { border-color: #34332F !important; }
-        .dm-text { color: #F5F4F0 !important; }
-        .dm-sub { color: #C2BFB7 !important; }
-        .dm-btn { background-color: #F5F4F0 !important; color: #141413 !important; border-color: #F5F4F0 !important; }
-        .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
+        html, body, .dm-canvas { background-color: #0E0E0E !important; }
+        .dm-surface { background-color: #171717 !important; }
+        .dm-muted { background-color: #212121 !important; }
+        .dm-card { background-color: #242424 !important; border-color: #383838 !important; }
+        .dm-border { border-color: #333333 !important; }
+        .dm-text { color: #FFFFFF !important; }
+        .dm-sub { color: #C4C4C4 !important; }
+        .dm-btn { background-color: #FFFFFF !important; color: #111111 !important; border-color: #FFFFFF !important; }
+        .dm-btn-outline { background-color: transparent !important; color: #FFFFFF !important; border-color: #FFFFFF !important; }
       </style>`;
       return html.replace('</head>', darkOverride + '</head>');
     }
@@ -428,78 +353,39 @@
     function renderStage() {
       const item = getCurrentItem();
       document.getElementById('itemTitle').textContent = item.name;
-      document.getElementById('itemDesc').textContent = currentTab === 'flows'
-        ? `Subject: "${item.email_title}" · Preheader: "${item.preheader}"`
-        : `${item.klaviyo_name} — ${item.description}`;
-
-      const badges = document.getElementById('itemBadges');
-      if (currentTab === 'flows') {
-        badges.innerHTML = `
-          <span class="badge klaviyo">Klaviyo USER_DRAGGABLE</span>
-          <span class="badge">${item.block_ids.length} Modular Blocks</span>
-          <span class="badge">${item.kb} KB / 80 KB Budget</span>
-          <span class="badge">${item.stage}</span>
-        `;
-      } else {
-        badges.innerHTML = `
-          <span class="badge klaviyo">${item.id}</span>
-          <span class="badge">${item.category}</span>
-          <span class="badge">${(item.byte_size / 1024).toFixed(1)} KB</span>
-          ${item.supports_dynamic_data ? '<span class="badge">Dynamic Klaviyo Tags</span>' : ''}
-        `;
-      }
+      document.getElementById('itemDesc').textContent = `${item.klaviyo_name} — ${item.description}`;
+      document.getElementById('itemBadges').innerHTML = `
+        <span class="badge klaviyo">${item.id}</span>
+        <span class="badge">${item.category}</span>
+        <span class="badge">${(item.byte_size / 1024).toFixed(1)} KB</span>
+        <span class="badge">Klaviyo USER_DRAGGABLE</span>
+        ${item.supports_dynamic_data ? '<span class="badge">Dynamic Klaviyo Tags</span>' : ''}
+      `;
 
       const frame = document.getElementById('previewFrame');
       frame.className = viewport === 'mobile' ? 'mobile' : '';
       document.getElementById('canvasWrap').className = 'canvas-wrap' + (theme === 'dark' ? ' dark-preview' : '');
-
-      const previewDoc = injectDarkPreview(item.preview_html);
-      frame.srcdoc = previewDoc;
+      frame.srcdoc = injectDarkPreview(item.preview_html);
       frame.onload = () => {
         try {
           const h = frame.contentDocument.documentElement.scrollHeight;
-          frame.style.height = Math.max(420, Math.min(h + 24, 3400)) + 'px';
+          frame.style.height = Math.max(240, Math.min(h + 24, 1800)) + 'px';
         } catch (_) {}
       };
 
-      const slotList = document.getElementById('slotList');
-      if (currentTab === 'flows') {
-        document.getElementById('anatomyHeading').textContent = 'Ordered Lego-Brick Block Stack';
-        slotList.innerHTML = item.block_ids.map((id) => `<span class="slot-chip">${id}</span>`).join('');
-      } else {
-        document.getElementById('anatomyHeading').textContent = 'Editable Slot Contracts & Dynamic Variables';
-        const chips = Object.entries(item.slots || {}).map(([k, v]) => {
-          const limit = v.max_words ? `max ${v.max_words}w` : (v.aspect || v.type || 'slot');
-          return `<span class="slot-chip">${k} (${limit})</span>`;
-        });
-        for (const v of (item.dynamic_vars || [])) {
-          chips.push(`<span class="slot-chip">${v}</span>`);
-        }
-        slotList.innerHTML = chips.length ? chips.join('') : '<span class="slot-chip">Token-driven layout</span>';
+      const chips = Object.entries(item.slots || {}).map(([k, v]) => {
+        const limit = v.max_words ? `max ${v.max_words}w` : (v.aspect || v.type || 'slot');
+        return `<span class="slot-chip">${k} (${limit})</span>`;
+      });
+      for (const v of (item.dynamic_vars || [])) {
+        chips.push(`<span class="slot-chip">${v}</span>`);
       }
-
+      document.getElementById('slotList').innerHTML = chips.length ? chips.join('') : '<span class="slot-chip">Token-driven block</span>';
       document.getElementById('codeBox').textContent = item.klaviyo_html;
     }
 
-    function renderAll() {
-      renderNav();
-      renderStage();
-    }
+    function renderAll() { renderNav(); renderStage(); }
 
-    document.getElementById('tabFlows').onclick = () => {
-      currentTab = 'flows';
-      currentId = DATA.flows[0].id;
-      document.getElementById('tabFlows').classList.add('active');
-      document.getElementById('tabBlocks').classList.remove('active');
-      renderAll();
-    };
-    document.getElementById('tabBlocks').onclick = () => {
-      currentTab = 'blocks';
-      currentId = DATA.blocks[0].id;
-      document.getElementById('tabBlocks').classList.add('active');
-      document.getElementById('tabFlows').classList.remove('active');
-      renderAll();
-    };
     document.getElementById('vpDesktop').onclick = () => {
       viewport = 'desktop';
       document.getElementById('vpDesktop').classList.add('active');
@@ -524,13 +410,8 @@
       document.getElementById('modeLight').classList.remove('active');
       renderStage();
     };
-    document.getElementById('searchInput').oninput = (e) => {
-      query = e.target.value;
-      renderNav();
-    };
-    document.getElementById('toggleCodeBtn').onclick = () => {
-      document.getElementById('codeBox').classList.toggle('open');
-    };
+    document.getElementById('searchInput').oninput = (e) => { query = e.target.value; renderNav(); };
+    document.getElementById('toggleCodeBtn').onclick = () => { document.getElementById('codeBox').classList.toggle('open'); };
     document.getElementById('copyHtmlBtn').onclick = async () => {
       const btn = document.getElementById('copyHtmlBtn');
       await navigator.clipboard.writeText(getCurrentItem().klaviyo_html);

@@ -12,7 +12,7 @@
     {
       "name": "email-design-system",
       "source": "./",
-      "description": "45+ modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks, 14 DTC retention flow blueprints, Brand DNA hooks, and inbox QA linting.",
+      "description": "56 modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks, Brand DNA onboarding, and 1:1 Universal Content export.",
       "version": "1.0.0",
       "author": {
         "name": "FlowCandy",

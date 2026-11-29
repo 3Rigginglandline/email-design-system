@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 /**
  * build-email.mjs
- * Compiles a blueprint JSON + tokens JSON + canonical EDS blocks into:
+ * Compiles any list of modular EDS blocks (--blocks HDR-01,HERO-01,... or --config email.json)
+ * + tokens JSON into:
  *   1. Production Klaviyo Hybrid (USER_DRAGGABLE) HTML
- *   2. Optional local preview HTML (resolving Klaviyo |default:'...' tags cleanly)
- *   3. Optional standalone Universal Content block files (1:1 named)
+ *   2. Optional local preview HTML (--preview)
+ *   3. Optional standalone 1:1 Universal Content block files (--universal-dir)
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,14 +33,9 @@ export function getByPath(obj, dotted) {
   return dotted.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), obj);
 }
 
-/**
- * Replaces {{tokens.*}} and {{slot_name}} placeholders while preserving Klaviyo
- * Django tags (those containing spaces, pipes, {% ... %}, organization.*, event.*, etc.)
- */
 export function renderTemplate(html, tokens, slotValues = {}, options = {}) {
   const { previewMode = false, assetPrefix = '' } = options;
 
-  // First pass: resolve slot values (may themselves reference {{tokens.*}})
   let out = html.replace(/\{\{([a-zA-Z0-9_]+)\}\}/g, (match, key) => {
     if (Object.prototype.hasOwnProperty.call(slotValues, key)) {
       return String(slotValues[key]);
@@ -47,24 +43,20 @@ export function renderTemplate(html, tokens, slotValues = {}, options = {}) {
     return match;
   });
 
-  // Second pass: resolve {{tokens.a.b}}
   out = out.replace(/\{\{tokens\.([a-zA-Z0-9_.]+)\}\}/g, (match, dotted) => {
     const val = getByPath(tokens, dotted);
     return val !== undefined ? String(val) : match;
   });
 
-  // Third pass: handle tokens.brand.url inside Klaviyo default filters e.g. |default:tokens.brand.url
   out = out.replace(/\|default:tokens\.([a-zA-Z0-9_.]+)/g, (match, dotted) => {
     const val = getByPath(tokens, dotted);
     return val !== undefined ? `|default:'${val}'` : match;
   });
 
-  // Rewrite relative placeholder paths when assetPrefix is given
   if (assetPrefix) {
     out = out.replace(/\.\/assets\/placeholders\//g, assetPrefix);
   }
 
-  // Optional local preview mode: resolve Klaviyo {{ expr|default:'Fallback' }} & compliance tags for clean visual screenshots
   if (previewMode) {
     out = out
       .replace(/\{\{\s*[^}]*?\|default:'([^']*)'\s*\}\}/g, '$1')
@@ -73,7 +65,7 @@ export function renderTemplate(html, tokens, slotValues = {}, options = {}) {
       .replace(/\{\%\s*unsubscribe_link\s*\%\}/g, '#unsubscribe')
       .replace(/\{\%\s*manage_preferences_link\s*\%\}/g, '#preferences')
       .replace(/\{\%\s*update_property_link\s+'[^']+'\s+'[^']+'\s+'([^']+)'\s*\%\}/g, '$1')
-      .replace(/\{\{\s*organization\.name\s*\}\}/g, tokens.brand?.name || 'Atelier Studio')
+      .replace(/\{\{\s*organization\.name\s*\}\}/g, tokens.brand?.name || 'YOUR BRAND')
       .replace(/\{\{\s*organization\.full_address\s*\}\}/g, '415 Howard St, Suite 200, San Francisco, CA 94105');
   }
 
@@ -99,13 +91,13 @@ export function compileBlock(blockId, tokens, overrides = {}, options = {}) {
   return { meta, html: rendered };
 }
 
-export function compileBlueprint(blueprint, tokensOverride = {}, options = {}) {
+export function compileEmail(config, tokensOverride = {}, options = {}) {
   const defaultTokens = JSON.parse(fs.readFileSync(DEFAULT_TOKENS_PATH, 'utf8'));
   const tokens = deepMerge(defaultTokens, tokensOverride);
   const shellRaw = fs.readFileSync(path.join(BLOCKS_DIR, '_shell.html'), 'utf8');
 
   const compiledBlocks = [];
-  for (const entry of blueprint.blocks || []) {
+  for (const entry of config.blocks || []) {
     const id = typeof entry === 'string' ? entry : entry.id;
     const overrides = typeof entry === 'string' ? {} : (entry.overrides || {});
     compiledBlocks.push(compileBlock(id, tokens, overrides, options));
@@ -119,8 +111,8 @@ export function compileBlueprint(blueprint, tokensOverride = {}, options = {}) {
     shellRaw,
     tokens,
     {
-      email_title: blueprint.email_title || blueprint.name || tokens.brand.name,
-      preheader: blueprint.preheader || tokens.brand.tagline,
+      email_title: config.email_title || config.name || tokens.brand.name,
+      preheader: config.preheader || tokens.brand.tagline,
       google_fonts_link: googleFontsLink,
       blocks_html: compiledBlocks.map((b) => b.html).join('\n')
     },
@@ -150,13 +142,22 @@ function parseArgs(argv) {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = parseArgs(process.argv.slice(2));
-  if (!args.blueprint) {
-    console.error('Usage: node build-email.mjs --blueprint <file.json> [--tokens <tokens.json>] [--out <file.html>] [--universal-dir <dir>] [--preview]');
+  if (!args.blocks && !args.config) {
+    console.error('Usage: node build-email.mjs --blocks HDR-01,HERO-01,PROD-03,FTR-01 [--title "..."] [--preheader "..."] [--tokens tokens.json] [--out email.html] [--universal-dir dir] [--preview]');
+    console.error('   or: node build-email.mjs --config email.json [--tokens tokens.json] [--out email.html]');
     process.exit(1);
   }
-  const blueprint = JSON.parse(fs.readFileSync(path.resolve(args.blueprint), 'utf8'));
+
+  const config = args.config
+    ? JSON.parse(fs.readFileSync(path.resolve(args.config), 'utf8'))
+    : {
+        email_title: args.title || 'Email Design System Preview',
+        preheader: args.preheader || '',
+        blocks: args.blocks.split(',').map((s) => s.trim()).filter(Boolean)
+      };
+
   const tokensOverride = args.tokens ? JSON.parse(fs.readFileSync(path.resolve(args.tokens), 'utf8')) : {};
-  const { fullHtml, compiledBlocks } = compileBlueprint(blueprint, tokensOverride, {
+  const { fullHtml, compiledBlocks } = compileEmail(config, tokensOverride, {
     previewMode: Boolean(args.preview),
     assetPrefix: args['asset-prefix'] || ''
   });

@@ -3,21 +3,20 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
-    <img alt="Email Design System — Klaviyo drag-and-drop emails your designer won't hate." src="docs/assets/hero-light.png" width="900">
+    <img alt="email-design-system — Klaviyo drag-and-drop emails your designer won't hate." src="docs/assets/hero-light.png" width="900">
   </picture>
 </h1>
 
-**An open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate.<br>56 modular blocks. 16 retention flow blueprints. Zero raw-HTML lock-in.**
+**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 56 modular email blocks.**
 
-[![GitHub stars](https://img.shields.io/github/stars/flowcandy/email-design-system?style=flat-square&color=161614)](https://github.com/flowcandy/email-design-system/stargazers)
-[![skills.sh installs](https://img.shields.io/badge/skills.sh-flowcandy%2Femail--design--system-9a3412?style=flat-square)](https://skills.sh)
-[![CI](https://img.shields.io/github/actions/workflow/status/flowcandy/email-design-system/ci.yml?branch=main&style=flat-square&label=CI)](.github/workflows/ci.yml)
-[![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-161614?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
+[![GitHub stars](https://img.shields.io/github/stars/flowcandy/email-design-system?style=flat-square&color=111111)](https://github.com/flowcandy/email-design-system/stargazers)
+[![skills.sh](https://img.shields.io/badge/skills.sh-flowcandy%2Femail--design--system-111111?style=flat-square)](https://skills.sh)
+[![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-111111?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
 [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)
 
 **[Live Block Gallery](https://flowcandy.github.io/email-design-system/) · [FlowCandy Systems Library](https://flowcandy.com/systems-library) · [Changelog](CHANGELOG.md)**
 
-[Install](#install) · [Visual Preview](#visual-preview--what-it-makes) · [How a Build Runs](#how-a-build-runs) · [Block Catalog](#block-catalog) · [Retention Flows](#retention-flow-blueprints) · [Bring Your Brand](#bring-your-own-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export) · [Quality Gates](#quality-gates)
+[Install](#install) · [Why I Built It](#why-i-built-it) · [What It Makes](#what-it-makes) · [Make It Look Like Your Brand](#how-to-make-it-look-like-your-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export)
 
 <br>
 
@@ -25,209 +24,500 @@
 
 <br><br>
 
-<img src="docs/assets/workflow-strip.png" alt="Plain-English prompt becomes linted desktop/mobile email blocks editable directly in Klaviyo's drag-and-drop editor" width="900" />
+An agent skill that creates email designs directly for **Klaviyo's drag-and-drop editor** using **56 modular email blocks**.
+
+<br>
+
+<img src="docs/assets/workflow-strip.png" alt="Start with 56 clean black-and-white blocks, layer your Brand DNA, and edit natively inside Klaviyo's drag-and-drop editor" width="900" />
 
 </div>
 
 <br>
 
-Ask your agent in plain words:
+## Ask your agent in plain words
 
-- *"Build Email #1 of our Welcome Flow using our `brand-dna.md` — hero, 15% coupon box, 3-column best sellers, Us vs. Them comparison, and footer."*
+- *"Make me a promotional email with this product, this product, and this product."*
 - *"Create an Abandoned Cart email with Klaviyo dynamic cart line items, a 5-star customer review card, and a 30-day guarantee strip."*
-- *"Give me a Back-in-Stock alert email for our Hero Serum and push it to Klaviyo as a Hybrid drag-and-drop template."*
-- *"Audit `./campaign.html` against the Email Design System QC checklist and verify Gmail 102KB clipping, dark mode, and mobile stacking."*
-
-The agent picks exact Lego-brick block IDs, respects strict word-count slot contracts, lints the output for inbox safety, and exports a **Klaviyo `USER_DRAGGABLE` template + Universal Content blocks** your team can edit visually in seconds.
+- *"Build Email #1 of our Welcome Flow using our `brand-dna.md` — hero, 15% coupon box, 3-column best sellers, Us vs. Them comparison, and footer."*
+- *"Onboard email-design-system to https://yoursite.com"*
 
 ---
 
-## Why an Email Design System (Not Another AI Prompt)?
+## Why an Email Design System?
 
 Most AI-generated emails fail in production for the same five reasons:
 
 1. **They lock you into raw HTML.** Changing one headline or swapping a product photo means going back to AI or calling a developer.
 2. **They look like AI slop.** Walls of text inside 3-column cards, four competing CTAs, no visual pacing, and generic stock vibes.
 3. **They break in real inboxes.** Outlook Word-engine table collapse, vanished transparent logos in dark mode, and Gmail clipping your unsubscribe footer past 102KB.
-4. **They invent fake assets.** Broken placeholder URLs and hardcoded cart items that break in Klaviyo flows.
-5. **Every email is a one-off.** Zero component reuse across Welcome, Cart, Post-Purchase, and Campaigns.
+4. **They break across devices and clients.** Designs might look fine on mobile, only to break on desktop or render inconsistently across Gmail, Apple Mail, and Outlook.
+5. **Nothing saves as reusable blocks.** Every email is a one-off instead of saving into reusable blocks you can mix and match across your entire account.
 
-**Email Design System** gives your AI agent the exact modular architecture FlowCandy has built for hundreds of DTC brands: **battle-tested Lego-brick blocks**, **clean Brand DNA token hooks**, **automated inbox linting**, and **Klaviyo drag-and-drop editability out of the box**.
-
----
-
-## Visual Preview — What It Makes
-
-<table>
-  <tr>
-    <td width="20%" valign="top"><a href="docs/index.html"><img src="docs/assets/previews/welcome-01.png" alt="Welcome #1 email preview" /></a></td>
-    <td width="20%" valign="top"><a href="docs/index.html"><img src="docs/assets/previews/abandon-cart.png" alt="Abandoned Cart dynamic email preview" /></a></td>
-    <td width="20%" valign="top"><a href="docs/index.html"><img src="docs/assets/previews/campaign-launch.png" alt="Product Launch Campaign preview" /></a></td>
-    <td width="20%" valign="top"><a href="docs/index.html"><img src="docs/assets/previews/post-purchase.png" alt="Post-Purchase & Referral preview" /></a></td>
-    <td width="20%" valign="top"><a href="docs/index.html"><img src="docs/assets/previews/plain-text-founder.png" alt="Plain-Text Personal Founder Note preview" /></a></td>
-  </tr>
-  <tr>
-    <td><b>Welcome #1</b><br/><sub>Hero, Coupon, Best Sellers &amp; Us vs. Them</sub></td>
-    <td><b>Abandoned Cart</b><br/><sub>Dynamic Cart Loop, Reviews &amp; Guarantee</sub></td>
-    <td><b>Product Launch</b><br/><sub>Editorial Hero, Press, Bundle &amp; FAQ</sub></td>
-    <td><b>Post-Purchase</b><br/><sub>Order Progress, Routine, SMS &amp; Referral</sub></td>
-    <td><b>Founder Note</b><br/><sub>1:1 Plain-Text · High Deliverability</sub></td>
-  </tr>
-</table>
-
-Browse all **56 blocks** and **16 flow blueprints** live with Desktop (600px) / Mobile (375px) + Light / Dark toggles and one-click **Copy Klaviyo HTML** in the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)** (or open [`docs/index.html`](docs/index.html) locally).
+**Email Design System** gives your AI agent the exact modular architecture my agency **[FlowCandy](https://flowcandy.com)** has built for hundreds of DTC brands: battle-tested Lego-brick blocks, clean Brand DNA token hooks, automated inbox checks, and **Klaviyo drag-and-drop editability** out of the box.
 
 ---
 
 ## Install
 
-Works with any host that reads [Agent Skills](https://skills.sh) — including **Antigravity**, **Claude Code**, **Cursor**, **Codex**, **Gemini CLI**, **GitHub Copilot**, **Windsurf**, and **Cline**:
+Works with any agent host that supports [Agent Skills](https://skills.sh) — including **Antigravity**, **Claude Code**, **Codex**, **Gemini**, **Cursor**, **Grok**, **Windsurf**, and **GitHub Copilot**:
 
 ```bash
 npx skills add flowcandy/email-design-system
 ```
 
-| Harness | Install / Invoke |
+| Harness | How to use |
 | :--- | :--- |
 | **Universal (`skills.sh`)** | `npx skills add flowcandy/email-design-system` |
 | **Claude Code Plugin** | `/plugin marketplace add flowcandy/email-design-system` → `/plugin install email-design-system@flowcandy-email-design-system` |
-| **Local CLI / CI** | `git clone https://github.com/flowcandy/email-design-system` → `npm test` |
-| **No CLI / Marketers** | Open the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)** and click **Copy Klaviyo HTML** on any block or flow |
+| **No CLI / Marketers** | Open the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)** (or [`docs/index.html`](docs/index.html)) and click **Copy Klaviyo HTML** on any block |
 
 ---
 
-## How a Build Runs
+## Why I Built It
 
-1. **Pre-Flight (Brand + Real Assets):** Reads `brand-dna.md` / `tokens.json` (colors, font stack, fallbacks, button radius, logo, footer legal). Uses your real product URLs — or emits clean, swappable `klaviyo-image-block` placeholders. Never invents broken URLs.
-2. **Block Selection (Lego-Brick Assembly):** Picks exact block IDs from [`blocks/manifest.json`](skills/email-design-system/blocks/manifest.json) and enforces each block's copy-length contract so headlines and multi-column cards never overflow.
-3. **Klaviyo Hybrid Compilation:** Wraps editable regions in `data-klaviyo-region="true"` with `.klaviyo-text-block` / `.klaviyo-image-block` slots and exports matching **Universal Content** snippets using a 1:1 naming convention.
-4. **Automated Quality Gates:** Runs `node skills/email-design-system/scripts/lint-email.mjs` (80KB Gmail clip budget, Outlook ghost tables, dark-mode contrast, Klaviyo tags, alt text) plus optional Desktop/Mobile/Dark Chromium visual inspection.
+Design has been the hardest thing for my agency to replicate, and I've seen a lot of AI slop out there. Part of the problem is that there's been no open-source skill with deep foundational context on what it actually takes to build modular, inbox-safe emails at scale — **before** you even move into adding your brand DNA.
 
-```bash
-# Compile any blueprint with your brand tokens + export Universal Content blocks
-node skills/email-design-system/scripts/build-email.mjs \
-  --blueprint skills/email-design-system/blueprints/welcome-01.json \
-  --tokens ./tokens.json \
-  --out ./output/welcome-01.html \
-  --universal-dir ./output/universal-blocks/
-
-# Verify Floor / Reflex / Finish quality gates
-node skills/email-design-system/scripts/lint-email.mjs ./output/welcome-01.html
-
-# Render Desktop (600px), Mobile (375px), and Dark Mode PNG previews
-node skills/email-design-system/scripts/render-preview.mjs ./output/welcome-01.html --mobile --dark
-```
+So we open-sourced the foundational Lego-brick system we use across eCommerce brands at FlowCandy. Start with clean, black-and-white modular blocks, layer your brand style on top, and drop the result straight into Klaviyo's drag-and-drop editor so your team can edit everything visually.
 
 ---
 
-## Block Catalog
+## What It Makes
 
-Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, includes Outlook `<!--[if mso]>` ghost tables and dark-mode `[data-ogsc]` guards, and lives as a standalone file in [`skills/email-design-system/blocks/`](skills/email-design-system/blocks/).
+**56 modular blocks** commonly used across email design for eCommerce brands (plus 5 atomic primitives: preheader hack, bulletproof button, eyebrow pill, Outlook spacer, and dark-mode-safe logo).
 
-### Atomic Primitives (5)
-[`ATOM-PREHEADER`](skills/email-design-system/blocks/atoms/ATOM-PREHEADER.html) (hidden preview + `&zwnj;&nbsp;` padding) · [`ATOM-BTN`](skills/email-design-system/blocks/atoms/ATOM-BTN.html) (bulletproof CTA, ≥44px tap target) · [`ATOM-BADGE`](skills/email-design-system/blocks/atoms/ATOM-BADGE.html) (eyebrow pills) · [`ATOM-SPACER`](skills/email-design-system/blocks/atoms/ATOM-SPACER.html) (Outlook-safe spacing) · [`ATOM-LOGO`](skills/email-design-system/blocks/atoms/ATOM-LOGO.html) (dark-mode-safe logo)
+Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, ships in clean black-and-white out of the box, and renders cleanly across Desktop (600px), Mobile (375px), Dark Mode, Gmail, Apple Mail, and Outlook.
 
-### Modular Blocks (56 Blocks Across 15 Categories)
+Click any category below to preview every single block (or browse all 56 interactively with Desktop/Mobile and Light/Dark toggles in the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)**):
 
-| Category | Block IDs | Included Variants |
-| :--- | :--- | :--- |
-| **Headers** | `HDR-01` – `HDR-03` | Minimal centered logo · Logo + nav links · Split logo + utility CTA |
-| **Banners** | `BAN-01` – `BAN-03` | Free shipping strip · Urgency promo bar · VIP / store credit alert |
-| **Heroes** | `HERO-01` – `HERO-05` | Full-bleed image + live text · Split 50/50 editorial · Typography-first (no-image-safe) · Dark launch hero · Back-in-stock alert hero |
-| **Text & Editorial** | `TEXT-01` – `TEXT-04` | Single-column editorial · Founder letter card · Numbered 3-step routine · Ingredient / material anatomy breakdown |
-| **Product Blocks** | `PROD-01` – `PROD-05` | Single spotlight · 2-column grid · 3-column best sellers · Alternating Z-pattern feature · Bundle & Save tiered card |
-| **Dynamic Products** | `DYN-01` – `DYN-03` | Abandoned Cart / Checkout line-items loop · Browse Abandonment viewed item · Back-in-Stock / Price Drop dynamic card |
-| **Klaviyo Feeds** | `KPF-01` – `KPF-02` | 2-column & 3-column Klaviyo catalog recommendation feeds |
-| **Categories** | `CAT-01` – `CAT-03` | 2×2 visual category grid · Horizontal 3-tile strip · Category pill/button nav |
-| **Coupons & Offers** | `CPN-01` – `CPN-03` | Dynamic `{% coupon_code %}` dashed box · Tiered savings breakdown · Secondary dark promo banner |
-| **CTA & Conversion** | `CTA-01` – `CTA-03` | High-contrast centered CTA · Dual-path Stay vs. Opt-Down · Risk-reversal 30-day guarantee seal |
-| **Brand & Comparison** | `BRND-01` – `BRND-03` | 3-column USP bar · **Us vs. Them** comparison table · Brand manifesto callout |
-| **Reviews & UGC** | `REV-01` – `REV-04` | 5-star featured quote · 2-column verified reviews · Before & After visual proof · UGC 3-photo strip |
-| **Social Proof & Retention** | `RET-01` – `RET-08` (`+RET-05B`) | "As Seen In" press bar · 3-metric proof-stat bar · **SMS tap-to-text (`sms://`)** · **Give \$20 / Get \$20 Referral** · **Subscribe & Save perks** · **Loyalty / Store Credit balance** · **1-Click Zero-Party Poll** (`{% update_property_link %}`) · Video thumbnail + play overlay · Order milestone progress bar |
-| **Support & FAQ** | `SUP-01` – `SUP-02` | Customer care concierge · Compact FAQ Q&A block |
-| **Footers & Plain-Text** | `PLAIN-01`, `FTR-01` – `FTR-03` | 1:1 plain-text founder note · Full DTC footer · Minimal editorial footer · Plain-text compliance sign-off (all with `{% unsubscribe %}` & `{{ organization.full_address }}`) |
+<details open>
+<summary><b>Headers</b> (3 blocks — <code>HDR-01</code>, <code>HDR-02</code>, <code>HDR-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-01"><img src="docs/assets/blocks/HDR-01.png" alt="HDR-01 — Minimal Centered Logo Header" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-02"><img src="docs/assets/blocks/HDR-02.png" alt="HDR-02 — Logo + Navigation Links Header" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-03"><img src="docs/assets/blocks/HDR-03.png" alt="HDR-03 — Split Logo + Utility CTA Header" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>HDR-01</code> <b>Minimal Centered Logo Header</b><br/><sub>Clean centered brand wordmark/logo with bottom hairline rule. Ideal for welcome, cart, and editorial emails.</sub></td>
+    <td width="33.33%" valign="top"><code>HDR-02</code> <b>Logo + Navigation Links Header</b><br/><sub>Centered brand wordmark paired with 4 scannable category links. Great for campaigns and cross-sell flows.</sub></td>
+    <td width="33.33%" valign="top"><code>HDR-03</code> <b>Split Logo + Utility CTA Header</b><br/><sub>Left-aligned logo with right-aligned compact utility link (Account, Shop, or Cart). Stacks cleanly on mobile.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Banners</b> (3 blocks — <code>BAN-01</code>, <code>BAN-02</code>, <code>BAN-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-01"><img src="docs/assets/blocks/BAN-01.png" alt="BAN-01 — Free Shipping Threshold Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-02"><img src="docs/assets/blocks/BAN-02.png" alt="BAN-02 — Urgency Promo Notification Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-03"><img src="docs/assets/blocks/BAN-03.png" alt="BAN-03 — VIP / Store Credit Alert Bar" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>BAN-01</code> <b>Free Shipping Threshold Strip</b><br/><sub>High-contrast top utility bar communicating free shipping threshold or core store perk.</sub></td>
+    <td width="33.33%" valign="top"><code>BAN-02</code> <b>Urgency Promo Notification Bar</b><br/><sub>Accent-colored announcement strip for limited drops, price drops, restocks, and expiring offers.</sub></td>
+    <td width="33.33%" valign="top"><code>BAN-03</code> <b>VIP / Store Credit Alert Bar</b><br/><sub>Personalized top bar surfacing dynamic Klaviyo loyalty points or expiring store credit balance.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details open>
+<summary><b>Heroes</b> (5 blocks — <code>HERO-01</code>, <code>HERO-02</code>, <code>HERO-03</code>, <code>HERO-04</code>, <code>HERO-05</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-01"><img src="docs/assets/blocks/HERO-01.png" alt="HERO-01 — Full-Bleed Image + Live-Text Hero" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-02"><img src="docs/assets/blocks/HERO-02.png" alt="HERO-02 — Split 50/50 Editorial Hero" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-03"><img src="docs/assets/blocks/HERO-03.png" alt="HERO-03 — Typography-First Hero (Image-Blocked Safe)" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>HERO-01</code> <b>Full-Bleed Image + Live-Text Hero</b><br/><sub>Flagship DTC hero: edge-to-edge swappable image above live editable eyebrow, serif headline, subhead, and bulletproof CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>HERO-02</code> <b>Split 50/50 Editorial Hero</b><br/><sub>Two-column asymmetric hero (image left, live copy + CTA right) with Outlook ghost table and crisp mobile stack.</sub></td>
+    <td width="33.33%" valign="top"><code>HERO-03</code> <b>Typography-First Hero (Image-Blocked Safe)</b><br/><sub>High-deliverability editorial hero with zero hero image dependency. Ideal for Cart, Post-Purchase, Active on Site, and Winback.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-04"><img src="docs/assets/blocks/HERO-04.png" alt="HERO-04 — Dark Accent Launch Hero" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-05"><img src="docs/assets/blocks/HERO-05.png" alt="HERO-05 — Back-in-Stock Restock Alert Hero" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>HERO-04</code> <b>Dark Accent Launch Hero</b><br/><sub>Dramatic dark-band hero for VIP launches, subscription upgrades, and seasonal drops with crisp inverse typography.</sub></td>
+    <td width="33.33%" valign="top"><code>HERO-05</code> <b>Back-in-Stock Restock Alert Hero</b><br/><sub>High-urgency restock header with pill badge, punchy headline, and direct PDP CTA.</sub></td>
+    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Text & Editorial</b> (4 blocks — <code>TEXT-01</code>, <code>TEXT-02</code>, <code>TEXT-03</code>, <code>TEXT-04</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-01"><img src="docs/assets/blocks/TEXT-01.png" alt="TEXT-01 — Single-Column Editorial Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-02"><img src="docs/assets/blocks/TEXT-02.png" alt="TEXT-02 — Founder Letter / Brand Note Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-03"><img src="docs/assets/blocks/TEXT-03.png" alt="TEXT-03 — Numbered 3-Step "How It Works"" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>TEXT-01</code> <b>Single-Column Editorial Block</b><br/><sub>Clean, centered editorial section for brand story, education, or newsletter essays.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-02</code> <b>Founder Letter / Brand Note Card</b><br/><sub>Warm paper-tinted founder note with editorial border, personal greeting, and signature block.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-03</code> <b>Numbered 3-Step "How It Works"</b><br/><sub>Three crisp numbered steps for post-purchase onboarding, usage education, or quiz routine breakdowns.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-04"><img src="docs/assets/blocks/TEXT-04.png" alt="TEXT-04 — Ingredient / Material Anatomy Breakdown" width="280" /></a></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>TEXT-04</code> <b>Ingredient / Material Anatomy Breakdown</b><br/><sub>2×2 clean specification grid highlighting active ingredients, fabrics, or craft details.</sub></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
+
+<details open>
+<summary><b>Product Blocks</b> (5 blocks — <code>PROD-01</code>, <code>PROD-02</code>, <code>PROD-03</code>, <code>PROD-04</code>, <code>PROD-05</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-01"><img src="docs/assets/blocks/PROD-01.png" alt="PROD-01 — Single Product Spotlight" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-02"><img src="docs/assets/blocks/PROD-02.png" alt="PROD-02 — 2-Column Product Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-03"><img src="docs/assets/blocks/PROD-03.png" alt="PROD-03 — 3-Column Best Sellers Grid" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>PROD-01</code> <b>Single Product Spotlight</b><br/><sub>High-focus 50/50 product card with badge, title, price, 1-line benefit, and single CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-02</code> <b>2-Column Product Grid</b><br/><sub>Clean 2-column showcase with image, concise title, price, 1-line subtitle, and compact CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-03</code> <b>3-Column Best Sellers Grid</b><br/><sub>High-converting 3-SKU showcase with tight 4-word title ceiling, price, and MSO ghost table.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-04"><img src="docs/assets/blocks/PROD-04.png" alt="PROD-04 — Alternating Z-Pattern Feature Rows" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-05"><img src="docs/assets/blocks/PROD-05.png" alt="PROD-05 — Bundle & Save Tiered Card (AOV Booster)" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>PROD-04</code> <b>Alternating Z-Pattern Feature Rows</b><br/><sub>Two alternating image+copy rows (left then right) for storytelling around product features.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-05</code> <b>Bundle & Save Tiered Card (AOV Booster)</b><br/><sub>High-AOV bundle block showing crossed-out value price, savings badge, included items, and single bundle CTA.</sub></td>
+    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Dynamic Product Blocks</b> (3 blocks — <code>DYN-01</code>, <code>DYN-02</code>, <code>DYN-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-01"><img src="docs/assets/blocks/DYN-01.png" alt="DYN-01 — Dynamic Abandoned Cart / Checkout Line Items" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-02"><img src="docs/assets/blocks/DYN-02.png" alt="DYN-02 — Dynamic Browse Abandonment Viewed Item" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-03"><img src="docs/assets/blocks/DYN-03.png" alt="DYN-03 — Dynamic Back-in-Stock / Price Drop Card" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>DYN-01</code> <b>Dynamic Abandoned Cart / Checkout Line Items</b><br/><sub>Klaviyo Django loop iterating over event.extra.line_items with product photo, title, qty, price, and checkout resume CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>DYN-02</code> <b>Dynamic Browse Abandonment Viewed Item</b><br/><sub>Highlights the exact SKU a subscriber viewed via Klaviyo Viewed Product event variables.</sub></td>
+    <td width="33.33%" valign="top"><code>DYN-03</code> <b>Dynamic Back-in-Stock / Price Drop Card</b><br/><sub>Dynamic alert card for Price Drop or Back-in-Stock triggers showing item image, updated price, and direct buy CTA.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Klaviyo Product Feeds</b> (2 blocks — <code>KPF-01</code>, <code>KPF-02</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#KPF-01"><img src="docs/assets/blocks/KPF-01.png" alt="KPF-01 — 2-Column Klaviyo Catalog Feed" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#KPF-02"><img src="docs/assets/blocks/KPF-02.png" alt="KPF-02 — 3-Column Klaviyo Catalog Feed" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>KPF-01</code> <b>2-Column Klaviyo Catalog Feed</b><br/><sub>Personalized 2-column recommendation block structured for Klaviyo catalog feeds (feeds.Recommended_Products).</sub></td>
+    <td width="33.33%" valign="top"><code>KPF-02</code> <b>3-Column Klaviyo Catalog Feed</b><br/><sub>Compact 3-column dynamic catalog feed for cross-sell, price-drop, and newsletter discovery.</sub></td>
+    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Category Blocks</b> (3 blocks — <code>CAT-01</code>, <code>CAT-02</code>, <code>CAT-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-01"><img src="docs/assets/blocks/CAT-01.png" alt="CAT-01 — 2×2 Visual Category Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-02"><img src="docs/assets/blocks/CAT-02.png" alt="CAT-02 — Horizontal 3-Tile Category Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-03"><img src="docs/assets/blocks/CAT-03.png" alt="CAT-03 — Category Pill / Button Nav Row" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>CAT-01</code> <b>2×2 Visual Category Grid</b><br/><sub>Four clickable collection cards guiding browsers to their preferred category.</sub></td>
+    <td width="33.33%" valign="top"><code>CAT-02</code> <b>Horizontal 3-Tile Category Strip</b><br/><sub>Compact 3-column category row for footer-adjacent discovery or quick navigation.</sub></td>
+    <td width="33.33%" valign="top"><code>CAT-03</code> <b>Category Pill / Button Nav Row</b><br/><sub>Clean full-width stacked or inline category links for high-click-rate mobile browsing.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Coupon & Offer Blocks</b> (3 blocks — <code>CPN-01</code>, <code>CPN-02</code>, <code>CPN-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-01"><img src="docs/assets/blocks/CPN-01.png" alt="CPN-01 — Dynamic Klaviyo Coupon Dashed Box" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-02"><img src="docs/assets/blocks/CPN-02.png" alt="CPN-02 — Tiered Savings Breakdown" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-03"><img src="docs/assets/blocks/CPN-03.png" alt="CPN-03 — Secondary Dark Promo Banner" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>CPN-01</code> <b>Dynamic Klaviyo Coupon Dashed Box</b><br/><sub>High-clarity offer callout featuring Klaviyo unique coupon code tag, monospace code display, expiry note, and CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>CPN-02</code> <b>Tiered Savings Breakdown</b><br/><sub>3-tier Buy More Save More strip ideal for seasonal sales, BFCM, and AOV lift campaigns.</sub></td>
+    <td width="33.33%" valign="top"><code>CPN-03</code> <b>Secondary Dark Promo Banner</b><br/><sub>Compact high-contrast mid-email promo callout for secondary perks or free gift with purchase.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>CTA & Conversion</b> (3 blocks — <code>CTA-01</code>, <code>CTA-02</code>, <code>CTA-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-01"><img src="docs/assets/blocks/CTA-01.png" alt="CTA-01 — High-Contrast Centered CTA Band" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-02"><img src="docs/assets/blocks/CTA-02.png" alt="CTA-02 — Dual-Path Split CTA (Stay vs. Opt-Down)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-03"><img src="docs/assets/blocks/CTA-03.png" alt="CTA-03 — Risk-Reversal 30-Day Guarantee Seal" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>CTA-01</code> <b>High-Contrast Centered CTA Band</b><br/><sub>Clean closing conversion band with short nudge and single bulletproof CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-02</code> <b>Dual-Path Split CTA (Stay vs. Opt-Down)</b><br/><sub>Two clean actions (Primary Keep Me In + Secondary Unsubscribe/Less Often) ideal for Sunset & Winback flows.</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-03</code> <b>Risk-Reversal 30-Day Guarantee Seal</b><br/><sub>High-trust guarantee & concierge block placed near cart/checkout CTAs to eliminate purchase anxiety.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Brand & Comparison</b> (3 blocks — <code>BRND-01</code>, <code>BRND-02</code>, <code>BRND-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-01"><img src="docs/assets/blocks/BRND-01.png" alt="BRND-01 — 3-Column USP Value Prop Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-02"><img src="docs/assets/blocks/BRND-02.png" alt="BRND-02 — "Us vs. Them" Comparison Table" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-03"><img src="docs/assets/blocks/BRND-03.png" alt="BRND-03 — Brand Mission / Values Manifesto Callout" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>BRND-01</code> <b>3-Column USP Value Prop Bar</b><br/><sub>Three crisp trust pillars with clean typographic icons (no broken icon PNGs) and concise 2-line captions.</sub></td>
+    <td width="33.33%" valign="top"><code>BRND-02</code> <b>"Us vs. Them" Comparison Table</b><br/><sub>High-converting DTC objection-buster contrasting your brand against conventional alternatives.</sub></td>
+    <td width="33.33%" valign="top"><code>BRND-03</code> <b>Brand Mission / Values Manifesto Callout</b><br/><sub>Editorial dark-accent manifesto block anchoring brand identity in Welcome & Storytelling sends.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Testimonials & Reviews</b> (4 blocks — <code>REV-01</code>, <code>REV-02</code>, <code>REV-03</code>, <code>REV-04</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-01"><img src="docs/assets/blocks/REV-01.png" alt="REV-01 — 5-Star Featured Quote Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-02"><img src="docs/assets/blocks/REV-02.png" alt="REV-02 — 2-Column Verified Customer Reviews" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-03"><img src="docs/assets/blocks/REV-03.png" alt="REV-03 — Before & After Visual Proof Block" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>REV-01</code> <b>5-Star Featured Quote Card</b><br/><sub>High-impact verified customer review with 5-star rating, pull-quote, and reviewer attribution.</sub></td>
+    <td width="33.33%" valign="top"><code>REV-02</code> <b>2-Column Verified Customer Reviews</b><br/><sub>Side-by-side customer reviews stacking cleanly on mobile for social proof density.</sub></td>
+    <td width="33.33%" valign="top"><code>REV-03</code> <b>Before & After Visual Proof Block</b><br/><sub>Side-by-side transformation card with timeframe labels and honest clinical/customer caption.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-04"><img src="docs/assets/blocks/REV-04.png" alt="REV-04 — UGC 3-Photo Community Strip" width="280" /></a></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>REV-04</code> <b>UGC 3-Photo Community Strip</b><br/><sub>Three square lifestyle/UGC tiles with social handle CTA for community warmth.</sub></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Social Proof & Retention</b> (9 blocks — <code>RET-01</code>, <code>RET-02</code>, <code>RET-03</code>, <code>RET-04</code>, <code>RET-05</code>, <code>RET-05B</code>, <code>RET-06</code>, <code>RET-07</code>, <code>RET-08</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-01"><img src="docs/assets/blocks/RET-01.png" alt="RET-01 — "As Seen In" Press Logo Bar + Pull Quote" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-02"><img src="docs/assets/blocks/RET-02.png" alt="RET-02 — Proof-Stat 3-Metric Counter Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-03"><img src="docs/assets/blocks/RET-03.png" alt="RET-03 — SMS Cross-Promotion Block (Tap-to-Text)" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>RET-01</code> <b>"As Seen In" Press Logo Bar + Pull Quote</b><br/><sub>Editorial third-party press validation strip with clean live-text typographic mastheads + featured quote.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-02</code> <b>Proof-Stat 3-Metric Counter Bar</b><br/><sub>Three bold clinical or customer metrics arranged horizontally for instant visual credibility.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-03</code> <b>SMS Cross-Promotion Block (Tap-to-Text)</b><br/><sub>Migrates email subscribers onto owned SMS using mobile sms:// tap-to-text CTA for VIP drops & instant credit.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-04"><img src="docs/assets/blocks/RET-04.png" alt="RET-04 — Referral Block ("Give $20, Get $20")" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-05"><img src="docs/assets/blocks/RET-05.png" alt="RET-05 — Subscribe & Save Auto-Delivery Perks" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-05B"><img src="docs/assets/blocks/RET-05B.png" alt="RET-05B — Loyalty Points & Store Credit Balance Card" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>RET-04</code> <b>Referral Block ("Give $20, Get $20")</b><br/><sub>High-LTV post-purchase referral block with 3-step breakdown and referral link CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-05</code> <b>Subscribe & Save Auto-Delivery Perks</b><br/><sub>Converts repeat buyers onto recurring subscriptions (Recharge / Skio / Stay AI) with flexibility callouts.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-05B</code> <b>Loyalty Points & Store Credit Balance Card</b><br/><sub>Dynamic rewards & expiring store credit card for Rise.ai, Yotpo, or Smile.io Klaviyo flows.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-06"><img src="docs/assets/blocks/RET-06.png" alt="RET-06 — 1-Click Zero-Party Data Poll (Klaviyo Property Link)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-07"><img src="docs/assets/blocks/RET-07.png" alt="RET-07 — Video Thumbnail Block with Play Overlay" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-08"><img src="docs/assets/blocks/RET-08.png" alt="RET-08 — Order / Shipping Milestone Progress Bar" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>RET-06</code> <b>1-Click Zero-Party Data Poll (Klaviyo Property Link)</b><br/><sub>Works in EVERY inbox without AMP: clicking any option updates a Klaviyo profile property via {% update_property_link %}.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-07</code> <b>Video Thumbnail Block with Play Overlay</b><br/><sub>Inbox-safe clickable video poster linking to product demos, founder clips, or how-to tutorials.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-08</code> <b>Order / Shipping Milestone Progress Bar</b><br/><sub>Clean 3-step visual tracker (Ordered → Packed → On The Way) for Post-Purchase onboarding emails.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Footers & Plain-Text</b> (4 blocks — <code>PLAIN-01</code>, <code>FTR-01</code>, <code>FTR-02</code>, <code>FTR-03</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PLAIN-01"><img src="docs/assets/blocks/PLAIN-01.png" alt="PLAIN-01 — 1:1 Plain-Text Personal Founder Email" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-01"><img src="docs/assets/blocks/FTR-01.png" alt="FTR-01 — Full DTC Footer (Nav, Social & Klaviyo Compliance)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-02"><img src="docs/assets/blocks/FTR-02.png" alt="FTR-02 — Minimal Editorial Footer" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>PLAIN-01</code> <b>1:1 Plain-Text Personal Founder Email</b><br/><sub>Zero-chrome personal email layout for ultra-high deliverability, reply rates, and VIP/Welcome #3/Winback.</sub></td>
+    <td width="33.33%" valign="top"><code>FTR-01</code> <b>Full DTC Footer (Nav, Social & Klaviyo Compliance)</b><br/><sub>Complete dark-band DTC footer with nav links, social links, reason-for-receiving, org address, and required Klaviyo unsubscribe tags.</sub></td>
+    <td width="33.33%" valign="top"><code>FTR-02</code> <b>Minimal Editorial Footer</b><br/><sub>Lightweight surface-tinted footer for newsletters, sunset flows, and clean editorial sends.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-03"><img src="docs/assets/blocks/FTR-03.png" alt="FTR-03 — Plain-Text Compliance Sign-Off Footer" width="280" /></a></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>FTR-03</code> <b>Plain-Text Compliance Sign-Off Footer</b><br/><sub>Left-aligned minimal compliance line paired with PLAIN-01 personal founder notes.</sub></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Support & FAQ</b> (2 blocks — <code>SUP-01</code>, <code>SUP-02</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUP-01"><img src="docs/assets/blocks/SUP-01.png" alt="SUP-01 — Customer Care / Concierge Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUP-02"><img src="docs/assets/blocks/SUP-02.png" alt="SUP-02 — Compact FAQ Q&A Block" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>SUP-01</code> <b>Customer Care / Concierge Block</b><br/><sub>Friendly human-support block encouraging replies for shade matching, sizing, or order help.</sub></td>
+    <td width="33.33%" valign="top"><code>SUP-02</code> <b>Compact FAQ Q&A Block</b><br/><sub>Three crisp Q&A items answering top purchase objections (shipping, sensitive skin, returns).</sub></td>
+    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
-## Retention Flow Blueprints
+## How to Make It Look Like Your Brand
 
-All **16 ready-to-compile blueprints** live in [`skills/email-design-system/blueprints/`](skills/email-design-system/blueprints/) (documented in [`references/flow-blueprints.md`](skills/email-design-system/references/flow-blueprints.md)):
+The whole point is to take these modular blocks and design them around **your** brand. Out of the box, they're intentionally just **black and white** so they never look like someone else's template.
 
-- **Pre-Purchase:** `welcome-01` · `active-on-site` · `browse-abandon` · `abandon-cart` · `abandon-checkout`
-- **Post-Purchase & LTV:** `post-purchase` · `cross-sell` · `replenishment` · `subscription-upsell` · `quiz-routine-finder`
-- **Lifecycle & Campaigns:** `price-drop` · `back-in-stock` · `loyalty-credits-referral` · `winback-sunset` · `campaign-launch` · `plain-text-founder`
+### The Flow
 
----
+> **You:** *"Onboard email-design-system to https://yoursite.com"*
+>
+> **Agent:**
+> 1. Fetches your homepage (and key product / about pages)
+> 2. Extracts your color palette, typography + email-safe fallback fonts, button radius, logo, and voice
+> 3. Saves your reusable `brand-dna.md` and `tokens.json` — every block you generate after that inherits your brand automatically
 
-## Bring Your Own Brand
+See the full 2-minute guide in [`references/brand-rules-and-dna.md`](skills/email-design-system/references/brand-rules-and-dna.md) and the starter template in [`tokens/brand-dna.template.md`](skills/email-design-system/tokens/brand-dna.template.md).
 
-This repo ships a **neutral, high-craft base system** — not 50 generic themes — so your emails look like *your* brand.
+### Other Pro Tips
 
-Follow the 2-minute **[Bring Your Own Brand SOP](skills/email-design-system/references/brand-rules-and-dna.md)** (mapped to FlowCandy's **8 Brand Rules**: Web vs. Custom Fonts, Fallbacks, Text Hierarchy, Layout/Mobile/Dark Mode, Buttons/CTAs, Logo, Color, and Footer):
-
-1. Copy [`tokens/brand-dna.template.md`](skills/email-design-system/tokens/brand-dna.template.md) and [`tokens/default-tokens.json`](skills/email-design-system/tokens/default-tokens.json).
-2. Point your AI agent at your store URL, brand book/Figma, Brand DNA card, or favorite ad/email screenshots.
-3. Compile any block or flow with `--tokens ./tokens.json`.
-
-*(For deeper creative direction playbooks, moodboarding SOPs, and Klaviyo growth trainings, explore the free [FlowCandy Systems Library](https://flowcandy.com/systems-library).)*
+Want even closer brand fidelity? Feed your agent any of these alongside your site URL:
+- **Share your ad URLs** — drop in Meta Ad Library links or screenshots of your top-performing static ads so the agent mirrors your winning creative hierarchy and hooks.
+- **Pull previous emails via MCP** — connect your Klaviyo account or email archive via MCP so the agent learns from your best-performing past sends.
+- **Link your Figma boards** — point the agent at your brand book, moodboard, or existing email frames via Figma MCP to pull exact spacing, type scales, and hex values.
 
 ---
 
 ## Klaviyo Drag-and-Drop Export
 
-Every generated email is built to be **edited visually inside Klaviyo** without returning to AI:
+Every generated email is built to be edited visually inside **Klaviyo** without going back to AI:
 
-- **Hybrid Email Templates (`editor_type: USER_DRAGGABLE`):** Uses `data-klaviyo-region="true"` drop zones and `.klaviyo-text-block` / `.klaviyo-image-block` slots so marketers click-edit text, swap photos, and drag in saved blocks directly in Klaviyo.
-- **Universal Content Blocks:** Export individual 1:1 named blocks (`HDR-01.html`, `PROD-02.html`, `FTR-01.html`) to populate your Klaviyo Universal Content library.
-- **Zero-setup import:** Upload any compiled `.html` file via *Klaviyo → Content → Templates → Import*.
-- **Optional API push:** Set `KLAVIYO_API_KEY` (or test with `--dry-run`) and run:
+- **Hybrid Drag-and-Drop Templates (`USER_DRAGGABLE`):** Uses `data-klaviyo-region="true"` drop zones and `.klaviyo-text-block` / `.klaviyo-image-block` wrappers so anyone on your team can click-edit headlines, copy, CTAs, and swap product photos right inside Klaviyo.
+- **1:1 Universal Content Blocks:** Export each block individually (`HDR-01.html`, `HERO-01.html`, `PROD-03.html`) so your saved blocks inside Klaviyo stay organized and reusable.
+
+### Compose & Export Locally
 
 ```bash
-node skills/email-design-system/scripts/push-klaviyo.mjs ./output/welcome-01.html --mode hybrid --name "Welcome #1"
-node skills/email-design-system/scripts/push-klaviyo.mjs ./output/universal-blocks/ --mode universal
+# Build any combination of blocks into a Klaviyo Hybrid template + Universal Content blocks
+node skills/email-design-system/scripts/build-email.mjs \
+  --blocks BAN-01,HDR-01,HERO-01,PROD-03,REV-01,FTR-01 \
+  --title "Your Email Subject" \
+  --tokens ./tokens.json \
+  --out ./output/email.html \
+  --universal-dir ./output/universal-blocks/
+
+# Optional: push directly to Klaviyo via API (add --dry-run to preview first)
+KLAVIYO_API_KEY=pk_... node skills/email-design-system/scripts/push-klaviyo.mjs ./output/email.html --mode hybrid --name "Promo Email"
+KLAVIYO_API_KEY=pk_... node skills/email-design-system/scripts/push-klaviyo.mjs ./output/universal-blocks/ --mode universal
 ```
 
-*(Core tokens and blocks are CRM-agnostic under the hood — Klaviyo is first-class in v1, with adapter hooks ready for Omnisend, Mailchimp, and HubSpot.)*
-
----
-
-## Quality Gates
-
-Inspired by [Hallmark](https://github.com/nutlope/hallmark)'s tiered gates and FlowCandy's **Design Quality Control Checklist** ([`references/visual-hierarchy-and-qc.md`](skills/email-design-system/references/visual-hierarchy-and-qc.md)):
-
-- **Floor (Hard Fail — Never Ships):** Invalid `data-klaviyo-region` nesting · Missing `{% unsubscribe %}` · HTML > 95KB (Gmail clips at 102KB; warns at 80KB) · Forbidden flexbox/grid/`<script>` · Broken or hallucinated image URLs · Missing `alt` or `role="presentation"` · Token contrast < 4.5:1.
-- **Reflex (AI-Slop & Deliverability Warnings):** HTML > 80KB · Low live-text ratio (< 40 words) · Multi-column block missing `<!--[if mso]>` ghost table · Missing dark-mode `color-scheme` / `[data-ogsc]` guards.
-- **Finish (Craft Advisories):** Zero-width preheader padding (`&zwnj;&nbsp;`) · Unswapped placeholder image slot reminder.
-
----
-
-## It's Working If…
-
-- `npm test` compiles all 16 flow blueprints and passes all 56 blocks + 16 flows with **0 Floor errors** and largest email **~30 KB** (well under the 80 KB target).
-- Importing any compiled `.html` into Klaviyo opens cleanly in the **drag-and-drop editor** where headlines, body copy, buttons, and images are clickable and editable.
-- Opening `docs/index.html` lets you toggle Desktop (600px) / Mobile (375px) and Light / Dark mode across every block and flow and copy valid Klaviyo HTML in one click.
-
-## When *Not* to Use This Skill
-
-- **Pure 1:1 personal outreach with zero layout chrome** → use `PLAIN-01` or Klaviyo's native text-only editor.
-- **Heavy interactive AMP / CSS-checkbox carousels** → most inboxes strip them; use our universal 1-click poll block (`RET-06`) powered by `{% update_property_link %}` instead.
-- **Non-Klaviyo native drag-and-drop editors (Omnisend, HubSpot)** → compiled HTML works anywhere as custom HTML; native adapters for other CRMs are slated for v2 / community PRs.
+Or upload `./output/email.html` directly in **Klaviyo → Content → Templates → Import**.
 
 ---
 
 ## Contributing & License
 
-Contributions are welcome — new blocks, CRM export adapters (Omnisend, Mailchimp, HubSpot), linter checks, and flow blueprints. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome — new modular blocks, CRM adapters (Omnisend, Mailchimp, HubSpot), and rendering improvements. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**MIT License** — use it, fork it, ship it for your own brand or your agency's clients.
+**MIT License** — use it, fork it, ship it for your brand or your clients.
 
 ---
 
 ## About
 
-Maintained by **[FlowCandy](https://flowcandy.com)** — we've built hundreds of Email Design Systems and retention programs for DTC brands.
+Built by **Will Evans** and the team at **[FlowCandy](https://flowcandy.com)** — we've built hundreds of Email Design Systems and retention programs for eCommerce brands.
 
 - Explore our free SOPs, playbooks, and trainings in the **[FlowCandy Systems Library](https://flowcandy.com/systems-library)**
-- Inspired by the open-source Agent Skill craftsmanship of **[diagram-design](https://github.com/cathrynlavery/diagram-design)** (Cathryn Lavery) and **[Hallmark](https://github.com/nutlope/hallmark)** (Together AI / Nutlope)
 
 If this saves your team hours every week, **star the repo** so other brands and marketers can find it.

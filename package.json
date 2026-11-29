@@ -1,7 +1,7 @@
 {
   "name": "@flowcandy/email-design-system",
   "version": "1.0.0",
-  "description": "An open-source Email Design System & cross-agent skill that builds Klaviyo drag-and-drop (USER_DRAGGABLE) emails with 45+ modular blocks and 14 DTC retention flow blueprints.",
+  "description": "An open-source Email Design System & cross-agent skill with 56 modular Klaviyo drag-and-drop (USER_DRAGGABLE) email blocks and clean Brand DNA styling hooks.",
   "type": "module",
   "license": "MIT",
   "author": "FlowCandy <hello@flowcandy.com>",

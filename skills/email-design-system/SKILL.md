@@ -1,83 +1,59 @@
 ---
 name: email-design-system
-description: Build production-ready, Klaviyo drag-and-drop (USER_DRAGGABLE) DTC ecommerce and newsletter emails using FlowCandy's open-source modular Email Design System (45+ blocks, 14 retention flow blueprints, Brand DNA token hooks, and automated inbox/Klaviyo QA linting). Use when creating marketing emails, retention flows, Klaviyo templates, Universal Content blocks, or auditing email HTML.
+description: Build modular, Klaviyo drag-and-drop (USER_DRAGGABLE) eCommerce emails using FlowCandy's open-source Email Design System — 56 black-and-white foundational email blocks you layer your Brand DNA onto, with 1:1 Klaviyo Universal Content export.
 ---
 
 # Email Design System (by FlowCandy)
 
-Build modular, inbox-safe, **Klaviyo drag-and-drop (`USER_DRAGGABLE`)** emails that marketers can edit visually without returning to AI.
+Build modular, inbox-safe emails in **Klaviyo's drag-and-drop editor** using **56 modular email blocks**. Out of the box, the blocks are intentionally clean black-and-white foundations — layer your brand on top and export editable `USER_DRAGGABLE` templates + 1:1 Universal Content blocks.
 
 ## Core Principles
 
-1. **Lego-Brick Composition:** Never write raw email layouts from scratch when a battle-tested block exists in `blocks/manifest.json`. Pick exact block IDs (`HDR-01`, `HERO-01`, `PROD-02`, `COMP-01`, `FTR-01`) and assemble them cleanly.
-2. **Klaviyo Drag-and-Drop Native:** Every output MUST preserve valid `data-klaviyo-region="true"` drop zones and `.klaviyo-block` (`klaviyo-text-block`, `klaviyo-image-block`) editable wrappers so end users can click-edit headlines, body copy, CTAs, and swap photos inside Klaviyo.
-3. **Design-First, Copy-Fits-Layout:** Respect every block's slot word-count contract in `blocks/manifest.json`. Never stuff paragraphs into 2- or 3-column cards.
-4. **Zero Invented Assets:** Use real user-supplied product URLs and images. When real URLs aren't provided, emit clean, aspect-ratio-locked swappable `klaviyo-image-block` placeholders — NEVER invent fake CDN URLs or hallucinated product links.
-5. **Hard Quality Floor:** Every compiled email MUST pass `scripts/lint-email.mjs` with **0 Floor errors** and stay under **80KB** (hard fail at **95KB** so Klaviyo's tracking overhead never triggers Gmail's 102KB clip limit).
+1. **Modular Lego-Brick Blocks:** Always pick exact block IDs from `blocks/manifest.json` (`HDR-01`, `HERO-01`, `PROD-03`, `BRND-02`, `FTR-01`) rather than inventing ad-hoc email tables.
+2. **Klaviyo Drag-and-Drop Editable:** Every block preserves `data-klaviyo-region="true"` drop zones and `.klaviyo-block` (`klaviyo-text-block`, `klaviyo-image-block`) wrappers so marketers can click-edit copy, swap photos, and drag blocks inside Klaviyo without returning to AI.
+3. **Layer On Your Brand:** Start from the neutral black-and-white base (`tokens/default-tokens.json`), then onboard the user's brand into `tokens.json` + `brand-dna.md`.
+4. **Real Assets Only:** Use real product URLs and hosted images provided by the user. Otherwise keep clean swappable `klaviyo-image-block` placeholders so the user drops photos in inside Klaviyo.
 
 ---
 
-## Workflow: Building an Email
+## Workflow 1 — Onboard a Brand (`"Onboard email-design-system to https://yoursite.com"`)
 
-### Step 1 — Pre-Flight (Brand DNA & Real Material)
-Check the workspace for `brand-dna.md` or `tokens.json` (or `skills/email-design-system/tokens/default-tokens.json` if none exists).
-- If the user provides a store URL, brand book, DNA card, or reference screenshots, follow `references/brand-rules-and-dna.md` to populate `tokens.json` mapped to the **8 Brand Rules** (Web vs. Custom font, Fallback font, Text hierarchy, Layout/Mobile/Dark Mode, Button/CTA, Logo, Color, Footer).
-- Ask once (if missing and critical) for: brand name, primary offer/goal, real product URLs/images (or confirm swappable Klaviyo image slots), and target Klaviyo flow/campaign.
+When a user asks to onboard their brand:
+1. **Fetch & Inspect:** Read the user's homepage (and key product/about pages), plus any extra references they share (**ad URLs**, **previous emails via MCP**, **Figma boards**, or a **Brand DNA card**).
+2. **Extract Visual System:** Pull palette (`bg_canvas`, `bg_surface`, `bg_muted`, `bg_dark`, `accent_primary`, `accent_text`, `text_primary`), display & body fonts + email-safe fallbacks, button radius (`0px` / `4px` / `999px`), logo URLs, and voice/tone.
+3. **Save Reusable Brand Files:** Write `./tokens.json` (matching `tokens/default-tokens.json`) and `./brand-dna.md` (matching `tokens/brand-dna.template.md`). Every email built afterward automatically uses these brand files.
 
-### Step 2 — Choose Blueprint & Blocks (State Your Plan First)
-Consult `blocks/manifest.json` (and `references/flow-blueprints.md` for retention flows). Before generating code, state your brief plan:
-- **Email Goal & Flow Type** (e.g., Welcome #1, Abandoned Cart, Product Launch, Plain-Text Founder Note)
-- **Ordered Block Stack** (exact 1:1 IDs, e.g., `BAN-01 → HDR-01 → HERO-01 → PROD-03 → BRND-02 → REV-01 → CTA-03 → FTR-01`)
-- **Surface Rhythm** (alternating `bg_surface` → `bg_muted` → `bg_accent_dark` so sections breathe)
-- **Dynamic Klaviyo Tags Used** (e.g., `{{ first_name|default:'there' }}`, `{{ event.extra.line_items }}`, `{% coupon_code %}`, `{% unsubscribe %}`)
+See `references/brand-rules-and-dna.md` for full details.
 
-### Step 3 — Compile Klaviyo Hybrid HTML + Universal Content Blocks
-Use the included builder script or assemble directly from the canonical block templates in `blocks/`:
+---
+
+## Workflow 2 — Build a Modular Email for Klaviyo
+
+1. **Pick Blocks:** Consult `blocks/manifest.json` and choose the exact ordered block IDs that match the user's request, honoring each block's slot word-count limits.
+2. **Compile Klaviyo Hybrid HTML + Universal Content Blocks:**
 ```bash
 node skills/email-design-system/scripts/build-email.mjs \
-  --blueprint skills/email-design-system/blueprints/welcome-01.json \
+  --blocks BAN-01,HDR-01,HERO-01,PROD-03,REV-01,FTR-01 \
+  --title "Your Email Subject" \
+  --preheader "Short inbox preview snippet" \
   --tokens ./tokens.json \
-  --out ./output/welcome-01.html \
+  --out ./output/email.html \
   --universal-dir ./output/universal-blocks/
 ```
-You can also write a custom blueprint JSON specifying `blocks: [{ id: "HERO-01", overrides: { ... } }, ...]` and compile it with `build-email.mjs`.
-
-### Step 4 — Verify Against Quality Gates (Floor / Reflex / Finish)
-Always run the static linter after generating any email:
+*(Or pass `--config ./email.json` with per-block copy/image overrides.)*
+3. **Verify Inbox & Klaviyo Syntax:**
 ```bash
-node skills/email-design-system/scripts/lint-email.mjs ./output/welcome-01.html
+node skills/email-design-system/scripts/lint-email.mjs ./output/email.html
 ```
-- **Floor gates MUST be 0 failures** before handing off.
-- **Reflex warnings** should be resolved or explicitly justified to the user.
-- If Chromium/Playwright is available, run visual verification at Desktop (600px), Mobile (375px), and Dark Mode:
+4. **Export to Klaviyo:**
+   - Upload `./output/email.html` in *Klaviyo → Content → Templates → Import*, OR
+   - Push directly via API if `KLAVIYO_API_KEY` is set:
 ```bash
-node skills/email-design-system/scripts/render-preview.mjs ./output/welcome-01.html --dark --mobile
-```
-
-### Step 5 — Deliver & Optionally Push to Klaviyo
-Hand off:
-1. The compiled Hybrid `.html` file ready for *Klaviyo → Content → Templates → Import*
-2. Individual Universal Content block files (1:1 named `HDR-01.html`, `HERO-01.html`, etc.)
-3. The lint receipt (byte size vs. 80KB budget, Floor/Reflex/Finish summary, editable region count)
-4. If the user has `KLAVIYO_API_KEY` set and asks to push directly:
-```bash
-node skills/email-design-system/scripts/push-klaviyo.mjs ./output/welcome-01.html --mode hybrid --name "Welcome #1"
+node skills/email-design-system/scripts/push-klaviyo.mjs ./output/email.html --mode hybrid --name "My Email"
 node skills/email-design-system/scripts/push-klaviyo.mjs ./output/universal-blocks/ --mode universal
 ```
 
----
-
-## Auditing an Existing Email (`/eds audit`)
-When asked to audit an existing email HTML file:
-1. Run `node skills/email-design-system/scripts/lint-email.mjs <file> --json`
-2. Review against `references/visual-hierarchy-and-qc.md` (Floor / Reflex / Finish + FlowCandy Design QC Checklist)
-3. Report concrete, prioritized fixes (never rewrite the file unless asked to redesign/fix it).
-
----
-
-## Reference Index (Read Only What You Need)
-- `blocks/manifest.json` — Machine-readable catalog of all atomic primitives & modular blocks, slot word limits, and dynamic tags.
-- `references/brand-rules-and-dna.md` — FlowCandy's 8 Brand Rules + "Bring Your Own Brand" SOP.
-- `references/visual-hierarchy-and-qc.md` — Visual Hierarchy rules, FlowCandy QC Checklist, and Floor/Reflex/Finish anti-slop gates.
-- `references/klaviyo-hybrid-spec.md` — Exact `USER_DRAGGABLE` markup, Universal Content API, dark-mode defense, and Outlook Word-engine rules.
-- `references/flow-blueprints.md` — Guide to all 14 DTC retention flow blueprints and recommended block stacks.
+## Reference Files
+- `blocks/manifest.json` — All 56 modular blocks, 5 atomic primitives, slot limits, and preview image paths (`docs/assets/blocks/<ID>.png`).
+- `references/brand-rules-and-dna.md` — How to make it look like your brand (website onboarding, ad URLs, previous emails via MCP, Figma boards).
+- `references/klaviyo-hybrid-spec.md` — Klaviyo `USER_DRAGGABLE` regions, Universal Content export, Outlook & dark-mode guidelines.
