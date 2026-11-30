@@ -7,9 +7,10 @@
   </picture>
 </h1>
 
-**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 56 modular email blocks.**
+**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 96 modular email blocks benchmarked across 70+ top DTC brands.**
 
 [![GitHub stars](https://img.shields.io/github/stars/flowcandy/email-design-system?style=flat-square&color=111111)](https://github.com/flowcandy/email-design-system/stargazers)
+[![Modular Blocks](https://img.shields.io/badge/blocks-96%20modular%20blocks-111111?style=flat-square)](#what-it-makes)
 [![skills.sh](https://img.shields.io/badge/skills.sh-flowcandy%2Femail--design--system-111111?style=flat-square)](https://skills.sh)
 [![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-111111?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
 [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)
@@ -24,11 +25,11 @@
 
 <br><br>
 
-An agent skill that creates email designs directly for **Klaviyo's drag-and-drop editor** using **56 modular email blocks**.
+An agent skill that creates email designs directly for **Klaviyo's drag-and-drop editor** using **96 modular email blocks across 16 categories**.
 
 <br>
 
-<img src="docs/assets/workflow-strip.png" alt="Start with 56 clean black-and-white blocks, layer your Brand DNA, and edit natively inside Klaviyo's drag-and-drop editor" width="900" />
+<img src="docs/assets/workflow-strip.png" alt="Start with 96 clean black-and-white blocks, layer your Brand DNA, and edit natively inside Klaviyo's drag-and-drop editor" width="900" />
 
 </div>
 
@@ -36,9 +37,10 @@ An agent skill that creates email designs directly for **Klaviyo's drag-and-drop
 
 ## Ask your agent in plain words
 
-- *"Make me a promotional email with this product, this product, and this product."*
-- *"Create an Abandoned Cart email with Klaviyo dynamic cart line items, a 5-star customer review card, and a 30-day guarantee strip."*
-- *"Build Email #1 of our Welcome Flow using our `brand-dna.md` — hero, 15% coupon box, 3-column best sellers, Us vs. Them comparison, and footer."*
+- *"Make me a promotional email with a live countdown bar, 3-SKU comparison matrix, dual Subscribe-vs-One-Time offer, and footer."*
+- *"Create an Abandoned Cart email with Klaviyo dynamic cart line items, an HSA/FSA + 0% APR financing strip, a 5-star review card, and a 30-day guarantee."*
+- *"Build our Upcoming Subscription Refill email with 1-click Swap / Skip / Add-On actions, a Day 1 to Month 3 results timeline, and FDA compliance footer."*
+- *"Build a Post-Purchase Review Request email with a 1-click 5-star rating block, care & maintenance card, and referral callout."*
 - *"Onboard email-design-system to https://yoursite.com"*
 
 ---
@@ -53,7 +55,7 @@ Most AI-generated emails fail in production for the same five reasons:
 4. **They break across devices and clients.** Designs might look fine on mobile, only to break on desktop or render inconsistently across Gmail, Apple Mail, and Outlook.
 5. **Nothing saves as reusable blocks.** Every email is a one-off instead of saving into reusable blocks you can mix and match across your entire account.
 
-**Email Design System** gives your AI agent the exact modular architecture my agency **[FlowCandy](https://flowcandy.com)** has built for hundreds of DTC brands: battle-tested Lego-brick blocks, clean Brand DNA token hooks, automated inbox checks, and **Klaviyo drag-and-drop editability** out of the box.
+**Email Design System** gives your AI agent the exact modular architecture my agency **[FlowCandy](https://flowcandy.com)** has built for hundreds of DTC brands — benchmarked directly against **70+ category leaders** across Supplements & Longevity, Hydration & CPG Beverage, Wearables & Recovery Tech, Grooming & Telehealth, Apparel & Basics, and Carry & Drinkware.
 
 ---
 
@@ -83,14 +85,21 @@ So we open-sourced the foundational Lego-brick system we use across eCommerce br
 
 ## What It Makes
 
-**56 modular blocks** commonly used across email design for eCommerce brands (plus 5 atomic primitives: preheader hack, bulletproof button, eyebrow pill, Outlook spacer, and dark-mode-safe logo).
+**96 modular blocks across 16 categories** covering every major DTC campaign, Klaviyo lifecycle flow, transactional receipt, subscription retention touchpoint, and peak-season promo (plus 5 atomic primitives: preheader hack, bulletproof button, eyebrow pill, Outlook spacer, and dark-mode-safe logo).
+
+| Vertical / Lifecycle Need | Built-In Modular Coverage |
+| :--- | :--- |
+| **Supplements, Longevity & Hydration** | `SUB-01`, `SUB-02`, `RET-09` (90-day timeline), `REV-05` (Medical Board), `TEXT-05` (Spec/Macro panel), `TEXT-07` (AM-to-PM stack), `BRND-04` (NSF/Traceability), `FTR-04` (FDA compliance) |
+| **Apparel, Athleisure & Basics** | `CAT-04` (Story-bubble nav), `CTA-06` (Women/Men/Kids split), `PROD-10` (Fit spectrum & model stats), `PROD-06` (Colorway swatches), `BRND-06` (1-for-1 impact counter), `TEXT-08` (Wash/care) |
+| **Wearables, Hardware & Carry** | `CTA-05` (HSA/FSA + 0% APR), `RET-12` (Biometric app recap), `PROD-09` (Ecosystem compatibility), `PROD-11` (Custom engraving/monogram), `PROD-07` (Own-SKU matrix) |
+| **Peak Promo, Retention & Transactional** | `BAN-04` (Countdown), `BAN-05` (Marquee ticker), `CPN-05` (Mystery reveal), `CPN-06` (Sub vs. One-Time), `CPN-07` (Daily Deal + jump-list), `DYN-04` (Order receipt), `REV-06` (1-click star review), `CAT-05` (Shop by budget), `PROD-12` (E-Gift Card), `TEXT-09` (Shipping cutoffs) |
 
 Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, ships in clean black-and-white out of the box, and renders cleanly across Desktop (600px), Mobile (375px), Dark Mode, Gmail, Apple Mail, and Outlook.
 
-Click any category below to preview every single block (or browse all 56 interactively with Desktop/Mobile and Light/Dark toggles in the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)**):
+Click any category below to preview every single block (or browse all 96 interactively with Desktop/Mobile and Light/Dark toggles in the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)**):
 
 <details open>
-<summary><b>Headers</b> (3 blocks — <code>HDR-01</code>, <code>HDR-02</code>, <code>HDR-03</code>)</summary>
+<summary><b>Headers</b> (4 blocks — <code>HDR-01</code>, <code>HDR-02</code>, <code>HDR-03</code>, <code>HDR-04</code>)</summary>
 
 <br>
 
@@ -105,12 +114,20 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>HDR-02</code> <b>Logo + Navigation Links Header</b><br/><sub>Centered brand wordmark paired with 4 scannable category links. Great for campaigns and cross-sell flows.</sub></td>
     <td width="33.33%" valign="top"><code>HDR-03</code> <b>Split Logo + Utility CTA Header</b><br/><sub>Left-aligned logo with right-aligned compact utility link (Account, Shop, or Cart). Stacks cleanly on mobile.</sub></td>
   </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-04"><img src="docs/assets/blocks/HDR-04.png" alt="HDR-04 — Promo-Pill & Co-Branded Collab Header" width="280" /></a></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>HDR-04</code> <b>Promo-Pill & Co-Branded Collab Header</b><br/><sub>Header combining wordmark, scannable nav, and a highlighted right-aligned promo pill or co-branded limited-edition partner lockup.</sub></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
 </table>
 
 </details>
 
-<details>
-<summary><b>Banners</b> (3 blocks — <code>BAN-01</code>, <code>BAN-02</code>, <code>BAN-03</code>)</summary>
+<details open>
+<summary><b>Banners</b> (5 blocks — <code>BAN-01</code>, <code>BAN-02</code>, <code>BAN-03</code>, <code>BAN-04</code>, <code>BAN-05</code>)</summary>
 
 <br>
 
@@ -124,6 +141,16 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>BAN-01</code> <b>Free Shipping Threshold Strip</b><br/><sub>High-contrast top utility bar communicating free shipping threshold or core store perk.</sub></td>
     <td width="33.33%" valign="top"><code>BAN-02</code> <b>Urgency Promo Notification Bar</b><br/><sub>Accent-colored announcement strip for limited drops, price drops, restocks, and expiring offers.</sub></td>
     <td width="33.33%" valign="top"><code>BAN-03</code> <b>VIP / Store Credit Alert Bar</b><br/><sub>Personalized top bar surfacing dynamic Klaviyo loyalty points or expiring store credit balance.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-04"><img src="docs/assets/blocks/BAN-04.png" alt="BAN-04 — Live Countdown Timer Top Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-05"><img src="docs/assets/blocks/BAN-05.png" alt="BAN-05 — Marquee / Repeating Ticker Divider Strip" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>BAN-04</code> <b>Live Countdown Timer Top Bar</b><br/><sub>High-urgency top-of-email countdown bar with structured DD:HH:MM:SS display (swappable with Sendtric or MotionMail live timer GIFs).</sub></td>
+    <td width="33.33%" valign="top"><code>BAN-05</code> <b>Marquee / Repeating Ticker Divider Strip</b><br/><sub>High-contrast repeating typographic ribbon used as an attention-grabbing top strip or visual break between hero and product sections.</sub></td>
+    <td width="33.33%"></td>
   </tr>
 </table>
 
@@ -160,7 +187,7 @@ Click any category below to preview every single block (or browse all 56 interac
 </details>
 
 <details>
-<summary><b>Text & Editorial</b> (4 blocks — <code>TEXT-01</code>, <code>TEXT-02</code>, <code>TEXT-03</code>, <code>TEXT-04</code>)</summary>
+<summary><b>Text & Editorial</b> (9 blocks — <code>TEXT-01</code>, <code>TEXT-02</code>, <code>TEXT-03</code>, <code>TEXT-04</code>, <code>TEXT-05</code>, <code>TEXT-06</code>, <code>TEXT-07</code>, <code>TEXT-08</code>, <code>TEXT-09</code>)</summary>
 
 <br>
 
@@ -177,18 +204,30 @@ Click any category below to preview every single block (or browse all 56 interac
   </tr>
   <tr>
     <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-04"><img src="docs/assets/blocks/TEXT-04.png" alt="TEXT-04 — Ingredient / Material Anatomy Breakdown" width="280" /></a></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-05"><img src="docs/assets/blocks/TEXT-05.png" alt="TEXT-05 — Nutrition Facts / Hardware Spec Sheet Table" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-06"><img src="docs/assets/blocks/TEXT-06.png" alt="TEXT-06 — Newsletter Masthead & 3-Col Article Feed" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>TEXT-04</code> <b>Ingredient / Material Anatomy Breakdown</b><br/><sub>2×2 clean specification grid highlighting active ingredients, fabrics, or craft details.</sub></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>TEXT-05</code> <b>Nutrition Facts / Hardware Spec Sheet Table</b><br/><sub>Structured high-trust tabular readout for active supplement dosages and macros, or hardware dimensions, capacity, and device compatibility.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-06</code> <b>Newsletter Masthead & 3-Col Article Feed</b><br/><sub>Editorial issue masthead (publication title + volume/date) paired with a 3-column photo article digest for weekly content-led retention sends.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-07"><img src="docs/assets/blocks/TEXT-07.png" alt="TEXT-07 — Daily Routine / AM-to-PM Protocol & Recipe Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-08"><img src="docs/assets/blocks/TEXT-08.png" alt="TEXT-08 — Care, Wash & Product Maintenance Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-09"><img src="docs/assets/blocks/TEXT-09.png" alt="TEXT-09 — Peak-Season Shipping Cutoff Calendar" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>TEXT-07</code> <b>Daily Routine / AM-to-PM Protocol & Recipe Card</b><br/><sub>Time-of-day modular schedule mapping multi-SKU regimens (Morning, Midday, Evening) or 3-step consumable recipes into one sticky habit loop.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-08</code> <b>Care, Wash & Product Maintenance Card</b><br/><sub>Post-purchase Day 7–14 longevity and care block reducing preventable returns and support tickets across apparel, carry, and drinkware.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-09</code> <b>Peak-Season Shipping Cutoff Calendar</b><br/><sub>Clean order-by deadline table (Standard, Express, Overnight, Digital Gift Card) driving urgency before holiday and peak gifting cutoffs.</sub></td>
   </tr>
 </table>
 
 </details>
 
-<details open>
-<summary><b>Product Blocks</b> (5 blocks — <code>PROD-01</code>, <code>PROD-02</code>, <code>PROD-03</code>, <code>PROD-04</code>, <code>PROD-05</code>)</summary>
+<details>
+<summary><b>Product Blocks</b> (12 blocks — <code>PROD-01</code>, <code>PROD-02</code>, <code>PROD-03</code>, <code>PROD-04</code>, <code>PROD-05</code>, <code>PROD-06</code>, <code>PROD-07</code>, <code>PROD-08</code>, <code>PROD-09</code>, <code>PROD-10</code>, <code>PROD-11</code>, <code>PROD-12</code>)</summary>
 
 <br>
 
@@ -206,19 +245,39 @@ Click any category below to preview every single block (or browse all 56 interac
   <tr>
     <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-04"><img src="docs/assets/blocks/PROD-04.png" alt="PROD-04 — Alternating Z-Pattern Feature Rows" width="280" /></a></td>
     <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-05"><img src="docs/assets/blocks/PROD-05.png" alt="PROD-05 — Bundle & Save Tiered Card (AOV Booster)" width="280" /></a></td>
-    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-06"><img src="docs/assets/blocks/PROD-06.png" alt="PROD-06 — Flavor / Colorway Swatch Selector Strip" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>PROD-04</code> <b>Alternating Z-Pattern Feature Rows</b><br/><sub>Two alternating image+copy rows (left then right) for storytelling around product features.</sub></td>
     <td width="33.33%" valign="top"><code>PROD-05</code> <b>Bundle & Save Tiered Card (AOV Booster)</b><br/><sub>High-AOV bundle block showing crossed-out value price, savings badge, included items, and single bundle CTA.</sub></td>
-    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>PROD-06</code> <b>Flavor / Colorway Swatch Selector Strip</b><br/><sub>Compact 6-swatch horizontal palette showcasing flavor varieties or product colorways without bloating email height.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-07"><img src="docs/assets/blocks/PROD-07.png" alt="PROD-07 — Own-SKU / Use-Case Comparison Matrix" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-08"><img src="docs/assets/blocks/PROD-08.png" alt="PROD-08 — Spend-Threshold GWP / Starter Kit Unboxing" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-09"><img src="docs/assets/blocks/PROD-09.png" alt="PROD-09 — Ecosystem Compatibility / "Pairs Well With" Strip" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>PROD-07</code> <b>Own-SKU / Use-Case Comparison Matrix</b><br/><sub>3-column side-by-side comparison of your own flagship SKUs or tiers by occasion, key specs, and price with per-column shop links.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-08</code> <b>Spend-Threshold GWP / Starter Kit Unboxing</b><br/><sub>Itemized Starter Kit or Free Gift With Purchase unboxing breakdown highlighting complimentary accessories with explicit dollar values.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-09</code> <b>Ecosystem Compatibility / "Pairs Well With" Strip</b><br/><sub>Compact horizontal cross-sell rows tagged with device or system compatibility (MagSafe, Fits 20L/30L, Stack Pairing) and quick-add pricing.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-10"><img src="docs/assets/blocks/PROD-10.png" alt="PROD-10 — Apparel Fit Spectrum & Model Stats Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-11"><img src="docs/assets/blocks/PROD-11.png" alt="PROD-11 — Custom Monogram / Engraving / Formula Label Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-12"><img src="docs/assets/blocks/PROD-12.png" alt="PROD-12 — Digital E-Gift Card Block" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>PROD-10</code> <b>Apparel Fit Spectrum & Model Stats Card</b><br/><sub>Eliminates sizing anxiety with a 3-point fit spectrum (Slim / Athletic / Relaxed), model height/weight stats, and a direct Size Finder CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-11</code> <b>Custom Monogram / Engraving / Formula Label Card</b><br/><sub>Split 50/50 personalization feature highlighting laser engraving, luggage monograms, or custom-blended formula bottle labels.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-12</code> <b>Digital E-Gift Card Block</b><br/><sub>High-converting post-cutoff gifting module with a clean monochrome digital gift card graphic, denomination pills, and instant delivery messaging.</sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Dynamic Product Blocks</b> (3 blocks — <code>DYN-01</code>, <code>DYN-02</code>, <code>DYN-03</code>)</summary>
+<summary><b>Dynamic Product Blocks</b> (4 blocks — <code>DYN-01</code>, <code>DYN-02</code>, <code>DYN-03</code>, <code>DYN-04</code>)</summary>
 
 <br>
 
@@ -232,6 +291,14 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>DYN-01</code> <b>Dynamic Abandoned Cart / Checkout Line Items</b><br/><sub>Klaviyo Django loop iterating over event.extra.line_items with product photo, title, qty, price, and checkout resume CTA.</sub></td>
     <td width="33.33%" valign="top"><code>DYN-02</code> <b>Dynamic Browse Abandonment Viewed Item</b><br/><sub>Highlights the exact SKU a subscriber viewed via Klaviyo Viewed Product event variables.</sub></td>
     <td width="33.33%" valign="top"><code>DYN-03</code> <b>Dynamic Back-in-Stock / Price Drop Card</b><br/><sub>Dynamic alert card for Price Drop or Back-in-Stock triggers showing item image, updated price, and direct buy CTA.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-04"><img src="docs/assets/blocks/DYN-04.png" alt="DYN-04 — Transactional Order & Shipping Summary Card" width="280" /></a></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>DYN-04</code> <b>Transactional Order & Shipping Summary Card</b><br/><sub>Clean Klaviyo transactional receipt card showing order number, dynamic line items, subtotal, shipping address, and track-order CTA.</sub></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
   </tr>
 </table>
 
@@ -258,7 +325,7 @@ Click any category below to preview every single block (or browse all 56 interac
 </details>
 
 <details>
-<summary><b>Category Blocks</b> (3 blocks — <code>CAT-01</code>, <code>CAT-02</code>, <code>CAT-03</code>)</summary>
+<summary><b>Category Blocks</b> (5 blocks — <code>CAT-01</code>, <code>CAT-02</code>, <code>CAT-03</code>, <code>CAT-04</code>, <code>CAT-05</code>)</summary>
 
 <br>
 
@@ -273,12 +340,22 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>CAT-02</code> <b>Horizontal 3-Tile Category Strip</b><br/><sub>Compact 3-column category row for footer-adjacent discovery or quick navigation.</sub></td>
     <td width="33.33%" valign="top"><code>CAT-03</code> <b>Category Pill / Button Nav Row</b><br/><sub>Clean full-width stacked or inline category links for high-click-rate mobile browsing.</sub></td>
   </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-04"><img src="docs/assets/blocks/CAT-04.png" alt="CAT-04 — Story-Bubble Circular Category Nav Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-05"><img src="docs/assets/blocks/CAT-05.png" alt="CAT-05 — Shop-by-Price / Gift Guide Tier Grid" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>CAT-04</code> <b>Story-Bubble Circular Category Nav Strip</b><br/><sub>Instagram-Stories-style 4-column circular thumbnail navigation row placed right below the header for ultra-high mobile click-through.</sub></td>
+    <td width="33.33%" valign="top"><code>CAT-05</code> <b>Shop-by-Price / Gift Guide Tier Grid</b><br/><sub>4-tile budget tier grid (Under $25, Under $50, Under $100, Splurge) engineered for Q4, Mother’s Day, and Father’s Day gift guides.</sub></td>
+    <td width="33.33%"></td>
+  </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Coupon & Offer Blocks</b> (3 blocks — <code>CPN-01</code>, <code>CPN-02</code>, <code>CPN-03</code>)</summary>
+<summary><b>Coupon & Offer Blocks</b> (7 blocks — <code>CPN-01</code>, <code>CPN-02</code>, <code>CPN-03</code>, <code>CPN-04</code>, <code>CPN-05</code>, <code>CPN-06</code>, <code>CPN-07</code>)</summary>
 
 <br>
 
@@ -293,12 +370,30 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>CPN-02</code> <b>Tiered Savings Breakdown</b><br/><sub>3-tier Buy More Save More strip ideal for seasonal sales, BFCM, and AOV lift campaigns.</sub></td>
     <td width="33.33%" valign="top"><code>CPN-03</code> <b>Secondary Dark Promo Banner</b><br/><sub>Compact high-contrast mid-email promo callout for secondary perks or free gift with purchase.</sub></td>
   </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-04"><img src="docs/assets/blocks/CPN-04.png" alt="CPN-04 — Cost-Per-Serving / Itemized Receipt Savings Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-05"><img src="docs/assets/blocks/CPN-05.png" alt="CPN-05 — Gamified "Click to Reveal" Mystery Gift Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-06"><img src="docs/assets/blocks/CPN-06.png" alt="CPN-06 — Dual-Offer Comparison (Subscribe vs. One-Time)" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>CPN-04</code> <b>Cost-Per-Serving / Itemized Receipt Savings Card</b><br/><sub>Monospace itemized-receipt value anchor contrasting daily cost against status-quo alternatives ($1.33/day vs $6.25 coffee shop).</sub></td>
+    <td width="33.33%" valign="top"><code>CPN-05</code> <b>Gamified "Click to Reveal" Mystery Gift Block</b><br/><sub>High-CTR interactive mystery offer block presenting 3 selectable gift cards that link directly to mystery-offer landing pages.</sub></td>
+    <td width="33.33%" valign="top"><code>CPN-06</code> <b>Dual-Offer Comparison (Subscribe vs. One-Time)</b><br/><sub>Side-by-side sale offer box contrasting subscription savings (40% OFF) against one-time purchase discounts (20% OFF) to maximize LTV.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-07"><img src="docs/assets/blocks/CPN-07.png" alt="CPN-07 — Daily Deal Strip & Stacked Promo Jump-List" width="280" /></a></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>CPN-07</code> <b>Daily Deal Strip & Stacked Promo Jump-List</b><br/><sub>Featured Deal-of-the-Day spotlight strip paired with a high-contrast dark stacked promo index with right-aligned chevron links.</sub></td>
+    <td width="33.33%"></td>    <td width="33.33%"></td>
+  </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>CTA & Conversion</b> (3 blocks — <code>CTA-01</code>, <code>CTA-02</code>, <code>CTA-03</code>)</summary>
+<summary><b>CTA & Conversion</b> (6 blocks — <code>CTA-01</code>, <code>CTA-02</code>, <code>CTA-03</code>, <code>CTA-04</code>, <code>CTA-05</code>, <code>CTA-06</code>)</summary>
 
 <br>
 
@@ -313,12 +408,22 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>CTA-02</code> <b>Dual-Path Split CTA (Stay vs. Opt-Down)</b><br/><sub>Two clean actions (Primary Keep Me In + Secondary Unsubscribe/Less Often) ideal for Sunset & Winback flows.</sub></td>
     <td width="33.33%" valign="top"><code>CTA-03</code> <b>Risk-Reversal 30-Day Guarantee Seal</b><br/><sub>High-trust guarantee & concierge block placed near cart/checkout CTAs to eliminate purchase anxiety.</sub></td>
   </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-04"><img src="docs/assets/blocks/CTA-04.png" alt="CTA-04 — Quiz / Protocol Finder Entry Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-05"><img src="docs/assets/blocks/CTA-05.png" alt="CTA-05 — HSA/FSA Eligibility & 0% APR BNPL Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-06"><img src="docs/assets/blocks/CTA-06.png" alt="CTA-06 — Multi-Audience Split CTA Row & Dual-Intent CTAs" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>CTA-04</code> <b>Quiz / Protocol Finder Entry Card</b><br/><sub>Framed card-in-canvas driving undecided subscribers into a 60-second Product Quiz, Supplement Stack Builder, or Carry Finder.</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-05</code> <b>HSA/FSA Eligibility & 0% APR BNPL Strip</b><br/><sub>High-AOV purchase-friction reducer combining pre-tax HSA/FSA eligibility (Truemed) with 0% APR monthly financing (Affirm / Shop Pay).</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-06</code> <b>Multi-Audience Split CTA Row & Dual-Intent CTAs</b><br/><sub>3-button horizontal audience splitter (Shop Women / Shop Men / Shop Kids) plus dual-intent hero routing (Get Started / Learn More).</sub></td>
+  </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Brand & Comparison</b> (3 blocks — <code>BRND-01</code>, <code>BRND-02</code>, <code>BRND-03</code>)</summary>
+<summary><b>Brand & Comparison</b> (6 blocks — <code>BRND-01</code>, <code>BRND-02</code>, <code>BRND-03</code>, <code>BRND-04</code>, <code>BRND-05</code>, <code>BRND-06</code>)</summary>
 
 <br>
 
@@ -333,12 +438,22 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>BRND-02</code> <b>"Us vs. Them" Comparison Table</b><br/><sub>High-converting DTC objection-buster contrasting your brand against conventional alternatives.</sub></td>
     <td width="33.33%" valign="top"><code>BRND-03</code> <b>Brand Mission / Values Manifesto Callout</b><br/><sub>Editorial dark-accent manifesto block anchoring brand identity in Welcome & Storytelling sends.</sub></td>
   </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-04"><img src="docs/assets/blocks/BRND-04.png" alt="BRND-04 — Certifications & Ingredient Traceability Module" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-05"><img src="docs/assets/blocks/BRND-05.png" alt="BRND-05 — Omnichannel Retail & Marketplace Locator Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-06"><img src="docs/assets/blocks/BRND-06.png" alt="BRND-06 — Social Impact / 1-for-1 Give-Back Counter Block" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>BRND-04</code> <b>Certifications & Ingredient Traceability Module</b><br/><sub>Third-party testing badge strip (NSF Certified, GMP, B-Corp, Lab Tested) paired with an ingredient origin traceability table.</sub></td>
+    <td width="33.33%" valign="top"><code>BRND-05</code> <b>Omnichannel Retail & Marketplace Locator Strip</b><br/><sub>Retail credibility strip showcasing brick-and-mortar and marketplace availability (Target, Whole Foods, Amazon Prime) with a Store Locator CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>BRND-06</code> <b>Social Impact / 1-for-1 Give-Back Counter Block</b><br/><sub>Mission-driven impact milestone block (e.g., 100M+ donated) with a 3-step You Buy → We Match → Impact Grows visual breakdown.</sub></td>
+  </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Testimonials & Reviews</b> (4 blocks — <code>REV-01</code>, <code>REV-02</code>, <code>REV-03</code>, <code>REV-04</code>)</summary>
+<summary><b>Testimonials & Reviews</b> (6 blocks — <code>REV-01</code>, <code>REV-02</code>, <code>REV-03</code>, <code>REV-04</code>, <code>REV-05</code>, <code>REV-06</code>)</summary>
 
 <br>
 
@@ -355,18 +470,20 @@ Click any category below to preview every single block (or browse all 56 interac
   </tr>
   <tr>
     <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-04"><img src="docs/assets/blocks/REV-04.png" alt="REV-04 — UGC 3-Photo Community Strip" width="280" /></a></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-05"><img src="docs/assets/blocks/REV-05.png" alt="REV-05 — Expert / Medical Advisory / Author Spotlight Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-06"><img src="docs/assets/blocks/REV-06.png" alt="REV-06 — 1-Click Star Rating / Review Request & NPS Block" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>REV-04</code> <b>UGC 3-Photo Community Strip</b><br/><sub>Three square lifestyle/UGC tiles with social handle CTA for community warmth.</sub></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>REV-05</code> <b>Expert / Medical Advisory / Author Spotlight Card</b><br/><sub>Credentialed authority card featuring a circular portrait, MD/PhD/CEO/Athlete credentials, and scientific endorsement pull-quote.</sub></td>
+    <td width="33.33%" valign="top"><code>REV-06</code> <b>1-Click Star Rating / Review Request & NPS Block</b><br/><sub>Post-purchase review collection block with 5 clickable star rating tiles wired for Klaviyo Reviews, Okendo, Junip, or Yotpo.</sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Social Proof & Retention</b> (9 blocks — <code>RET-01</code>, <code>RET-02</code>, <code>RET-03</code>, <code>RET-04</code>, <code>RET-05</code>, <code>RET-05B</code>, <code>RET-06</code>, <code>RET-07</code>, <code>RET-08</code>)</summary>
+<summary><b>Social Proof & Retention</b> (14 blocks — <code>RET-01</code>, <code>RET-02</code>, <code>RET-03</code>, <code>RET-04</code>, <code>RET-05</code>, <code>RET-05B</code>, <code>RET-06</code>, <code>RET-07</code>, <code>RET-08</code>, <code>RET-09</code>, <code>RET-10</code>, <code>RET-11</code>, <code>RET-12</code>, <code>RET-13</code>)</summary>
 
 <br>
 
@@ -401,32 +518,82 @@ Click any category below to preview every single block (or browse all 56 interac
     <td width="33.33%" valign="top"><code>RET-07</code> <b>Video Thumbnail Block with Play Overlay</b><br/><sub>Inbox-safe clickable video poster linking to product demos, founder clips, or how-to tutorials.</sub></td>
     <td width="33.33%" valign="top"><code>RET-08</code> <b>Order / Shipping Milestone Progress Bar</b><br/><sub>Clean 3-step visual tracker (Ordered → Packed → On The Way) for Post-Purchase onboarding emails.</sub></td>
   </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-09"><img src="docs/assets/blocks/RET-09.png" alt="RET-09 — Results / Habit Milestone Timeline (Day 1 to Month 3)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-10"><img src="docs/assets/blocks/RET-10.png" alt="RET-10 — Interactive Visual Product Poll Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-11"><img src="docs/assets/blocks/RET-11.png" alt="RET-11 — Early-Access SMS Mockup & Mobile App Drop Card" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>RET-09</code> <b>Results / Habit Milestone Timeline (Day 1 to Month 3)</b><br/><sub>Sets realistic expectations and builds subscription retention by mapping biological or habit milestones across Day 1, Month 1, and Month 3.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-10</code> <b>Interactive Visual Product Poll Grid</b><br/><sub>3-tile visual SKU poll wired to Klaviyo {% update_property_link %} so tapping any product records subscriber buying intent automatically.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-11</code> <b>Early-Access SMS Mockup & Mobile App Drop Card</b><br/><sub>High-converting simulated phone-input SMS early-access box paired with an app-exclusive drop and raffle callout.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-12"><img src="docs/assets/blocks/RET-12.png" alt="RET-12 — Personal Data / Biometric App Recap Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-13"><img src="docs/assets/blocks/RET-13.png" alt="RET-13 — VIP Club Gate & Challenge / Giveaway Card" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>RET-12</code> <b>Personal Data / Biometric App Recap Card</b><br/><sub>Dark-surface personal KPI dashboard (Monthly Wrapped, Sleep Score, Strain, Streak) driving companion app re-engagement and retention.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-13</code> <b>VIP Club Gate & Challenge / Giveaway Card</b><br/><sub>High-contrast membership signup gate or sweepstakes/challenge entry block complete with official No Purchase Necessary fine-print bar.</sub></td>
+    <td width="33.33%"></td>
+  </tr>
 </table>
 
 </details>
 
-<details>
-<summary><b>Footers & Plain-Text</b> (4 blocks — <code>PLAIN-01</code>, <code>FTR-01</code>, <code>FTR-02</code>, <code>FTR-03</code>)</summary>
+<details open>
+<summary><b>Subscription & Billing</b> (2 blocks — <code>SUB-01</code>, <code>SUB-02</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PLAIN-01"><img src="docs/assets/blocks/PLAIN-01.png" alt="PLAIN-01 — 1:1 Plain-Text Personal Founder Email" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUB-01"><img src="docs/assets/blocks/SUB-01.png" alt="SUB-01 — Upcoming Subscription Action Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUB-02"><img src="docs/assets/blocks/SUB-02.png" alt="SUB-02 — Failed Payment / Expiring Card Dunning Card" width="280" /></a></td>
+    <td width="33.33%"></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>SUB-01</code> <b>Upcoming Subscription Action Card</b><br/><sub>Active-subscriber retention card (Recharge / Skio / Stay AI) showing next refill date, SKU, and 1-click Swap, Skip, Delay, or Add-On CTAs.</sub></td>
+    <td width="33.33%" valign="top"><code>SUB-02</code> <b>Failed Payment / Expiring Card Dunning Card</b><br/><sub>High-trust billing recovery alert for failed payments or expiring cards to prevent involuntary Recharge / Skio / Stay AI subscription churn.</sub></td>
+    <td width="33.33%"></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Footers & Plain-Text</b> (7 blocks — <code>FTR-01</code>, <code>FTR-02</code>, <code>FTR-03</code>, <code>FTR-04</code>, <code>FTR-05</code>, <code>PLAIN-01</code>, <code>PLAIN-02</code>)</summary>
+
+<br>
+
+<table>
+  <tr>
     <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-01"><img src="docs/assets/blocks/FTR-01.png" alt="FTR-01 — Full DTC Footer (Nav, Social & Klaviyo Compliance)" width="280" /></a></td>
     <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-02"><img src="docs/assets/blocks/FTR-02.png" alt="FTR-02 — Minimal Editorial Footer" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-03"><img src="docs/assets/blocks/FTR-03.png" alt="FTR-03 — Plain-Text Compliance Sign-Off Footer" width="280" /></a></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>PLAIN-01</code> <b>1:1 Plain-Text Personal Founder Email</b><br/><sub>Zero-chrome personal email layout for ultra-high deliverability, reply rates, and VIP/Welcome #3/Winback.</sub></td>
     <td width="33.33%" valign="top"><code>FTR-01</code> <b>Full DTC Footer (Nav, Social & Klaviyo Compliance)</b><br/><sub>Complete dark-band DTC footer with nav links, social links, reason-for-receiving, org address, and required Klaviyo unsubscribe tags.</sub></td>
     <td width="33.33%" valign="top"><code>FTR-02</code> <b>Minimal Editorial Footer</b><br/><sub>Lightweight surface-tinted footer for newsletters, sunset flows, and clean editorial sends.</sub></td>
+    <td width="33.33%" valign="top"><code>FTR-03</code> <b>Plain-Text Compliance Sign-Off Footer</b><br/><sub>Left-aligned minimal compliance line paired with PLAIN-01 personal founder notes.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-03"><img src="docs/assets/blocks/FTR-03.png" alt="FTR-03 — Plain-Text Compliance Sign-Off Footer" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-04"><img src="docs/assets/blocks/FTR-04.png" alt="FTR-04 — FDA & Clinical Footnote Compliance Band" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-05"><img src="docs/assets/blocks/FTR-05.png" alt="FTR-05 — Mobile-First Stacked Chevron Nav Footer" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PLAIN-01"><img src="docs/assets/blocks/PLAIN-01.png" alt="PLAIN-01 — 1:1 Plain-Text Personal Founder Email" width="280" /></a></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top"><code>FTR-04</code> <b>FDA & Clinical Footnote Compliance Band</b><br/><sub>Mandatory US supplement & wellness compliance module featuring the bordered FDA disclaimer box and numbered clinical citation footnotes.</sub></td>
+    <td width="33.33%" valign="top"><code>FTR-05</code> <b>Mobile-First Stacked Chevron Nav Footer</b><br/><sub>App-style dark footer with full-width tap-friendly stacked navigation rows, right chevrons, and required Klaviyo compliance tags.</sub></td>
+    <td width="33.33%" valign="top"><code>PLAIN-01</code> <b>1:1 Plain-Text Personal Founder Email</b><br/><sub>Zero-chrome personal email layout for ultra-high deliverability, reply rates, and VIP/Welcome #3/Winback.</sub></td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PLAIN-02"><img src="docs/assets/blocks/PLAIN-02.png" alt="PLAIN-02 — Research-TOC & Linked Directory Hybrid Letter" width="280" /></a></td>
     <td width="33.33%"></td>    <td width="33.33%"></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>FTR-03</code> <b>Plain-Text Compliance Sign-Off Footer</b><br/><sub>Left-aligned minimal compliance line paired with PLAIN-01 personal founder notes.</sub></td>
+    <td width="33.33%" valign="top"><code>PLAIN-02</code> <b>Research-TOC & Linked Directory Hybrid Letter</b><br/><sub>High-deliverability personal or research letter featuring a thin masthead, "In this email:" bulleted summary box, and direct SKU links.</sub></td>
     <td width="33.33%"></td>    <td width="33.33%"></td>
   </tr>
 </table>
@@ -484,14 +651,14 @@ Want even closer brand fidelity? Feed your agent any of these alongside your sit
 Every generated email is built to be edited visually inside **Klaviyo** without going back to AI:
 
 - **Hybrid Drag-and-Drop Templates (`USER_DRAGGABLE`):** Uses `data-klaviyo-region="true"` drop zones and `.klaviyo-text-block` / `.klaviyo-image-block` wrappers so anyone on your team can click-edit headlines, copy, CTAs, and swap product photos right inside Klaviyo.
-- **1:1 Universal Content Blocks:** Export each block individually (`HDR-01.html`, `HERO-01.html`, `PROD-03.html`) so your saved blocks inside Klaviyo stay organized and reusable.
+- **1:1 Universal Content Blocks:** Export each block individually (`HDR-01.html`, `HERO-01.html`, `SUB-01.html`) so your saved blocks inside Klaviyo stay organized and reusable.
 
 ### Compose & Export Locally
 
 ```bash
 # Build any combination of blocks into a Klaviyo Hybrid template + Universal Content blocks
 node skills/email-design-system/scripts/build-email.mjs \
-  --blocks BAN-01,HDR-01,HERO-01,PROD-03,REV-01,FTR-01 \
+  --blocks BAN-04,HDR-01,HERO-01,PROD-07,REV-05,FTR-04,FTR-01 \
   --title "Your Email Subject" \
   --tokens ./tokens.json \
   --out ./output/email.html \

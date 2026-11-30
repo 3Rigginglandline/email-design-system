@@ -1,11 +1,11 @@
 ---
 name: email-design-system
-description: Build modular, Klaviyo drag-and-drop (USER_DRAGGABLE) eCommerce emails using FlowCandy's open-source Email Design System — 56 black-and-white foundational email blocks you layer your Brand DNA onto, with 1:1 Klaviyo Universal Content export.
+description: Build modular, Klaviyo drag-and-drop (USER_DRAGGABLE) eCommerce emails using FlowCandy's open-source Email Design System — 96 black-and-white foundational email blocks you layer your Brand DNA onto, with 1:1 Klaviyo Universal Content export.
 ---
 
 # Email Design System (by FlowCandy)
 
-Build modular, inbox-safe emails in **Klaviyo's drag-and-drop editor** using **56 modular email blocks**. Out of the box, the blocks are intentionally clean black-and-white foundations — layer your brand on top and export editable `USER_DRAGGABLE` templates + 1:1 Universal Content blocks.
+Build modular, inbox-safe emails in **Klaviyo's drag-and-drop editor** using **96 modular email blocks**. Out of the box, the blocks are intentionally clean black-and-white foundations — layer your brand on top and export editable `USER_DRAGGABLE` templates + 1:1 Universal Content blocks.
 
 ## Core Principles
 
@@ -54,6 +54,6 @@ node skills/email-design-system/scripts/push-klaviyo.mjs ./output/universal-bloc
 ```
 
 ## Reference Files
-- `blocks/manifest.json` — All 56 modular blocks, 5 atomic primitives, slot limits, and preview image paths (`docs/assets/blocks/<ID>.png`).
+- `blocks/manifest.json` — All 96 modular blocks, 5 atomic primitives, slot limits, and preview image paths (`docs/assets/blocks/<ID>.png`).
 - `references/brand-rules-and-dna.md` — How to make it look like your brand (website onboarding, ad URLs, previous emails via MCP, Figma boards).
 - `references/klaviyo-hybrid-spec.md` — Klaviyo `USER_DRAGGABLE` regions, Universal Content export, Outlook & dark-mode guidelines.

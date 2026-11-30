@@ -1,6 +1,6 @@
 # How to Bring Your Own Brand
 
-This repository gives you a **clean, neutral base system** of 56 modular email blocks. Your brand's look and feel layers right on top through **two simple files**: `brand-dna.md` (your brand's voice, rules, and references) and `tokens.json` (your exact colors, fonts, spacing, and radii).
+This repository gives you a **clean, neutral base system** of 96 modular email blocks. Your brand's look and feel layers right on top through **two simple files**: `brand-dna.md` (your brand's voice, rules, and references) and `tokens.json` (your exact colors, fonts, spacing, and radii).
 
 ---
 

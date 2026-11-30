@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "generated_at": "2026-11-28T17:48:44.892Z",
+  "version": "1.1.0",
+  "generated_at": "2026-11-30T00:26:52.209Z",
   "atom_count": 5,
-  "block_count": 56,
+  "block_count": 96,
   "atoms": [
     {
       "id": "ATOM-PREHEADER",
@@ -115,6 +115,32 @@
       "preview_image": "docs/assets/blocks/HDR-03.png"
     },
     {
+      "id": "HDR-04",
+      "name": "Promo-Pill & Co-Branded Collab Header",
+      "category": "Headers",
+      "klaviyo_name": "EDS | HDR-04 — Promo-Pill & Co-Branded Collab Header",
+      "description": "Header combining wordmark, scannable nav, and a highlighted right-aligned promo pill or co-branded limited-edition partner lockup.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 1574,
+      "file": "blocks/HDR-04.html",
+      "slots": {
+        "partner_label": {
+          "max_words": 3,
+          "default": "STUDIO EDITION"
+        },
+        "promo_pill": {
+          "max_words": 3,
+          "default": "SHOP SALE"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/sale"
+        }
+      }
+    },
+    {
       "id": "BAN-01",
       "name": "Free Shipping Threshold Strip",
       "category": "Banners",
@@ -173,6 +199,58 @@
         }
       },
       "preview_image": "docs/assets/blocks/BAN-03.png"
+    },
+    {
+      "id": "BAN-04",
+      "name": "Live Countdown Timer Top Bar",
+      "category": "Banners",
+      "klaviyo_name": "EDS | BAN-04 — Live Countdown Timer Top Bar",
+      "description": "High-urgency top-of-email countdown bar with structured DD:HH:MM:SS display (swappable with Sendtric or MotionMail live timer GIFs).",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3705,
+      "file": "blocks/BAN-04.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 5,
+          "default": "LIMITED DROP ENDS IN"
+        },
+        "days": {
+          "max_words": 1,
+          "default": "01"
+        },
+        "hours": {
+          "max_words": 1,
+          "default": "14"
+        },
+        "minutes": {
+          "max_words": 1,
+          "default": "38"
+        },
+        "seconds": {
+          "max_words": 1,
+          "default": "22"
+        }
+      }
+    },
+    {
+      "id": "BAN-05",
+      "name": "Marquee / Repeating Ticker Divider Strip",
+      "category": "Banners",
+      "klaviyo_name": "EDS | BAN-05 — Marquee / Repeating Ticker Divider Strip",
+      "description": "High-contrast repeating typographic ribbon used as an attention-grabbing top strip or visual break between hero and product sections.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 719,
+      "file": "blocks/BAN-05.html",
+      "slots": {
+        "ticker_text": {
+          "max_words": 12,
+          "default": "LIMITED TIME &nbsp;&bull;&nbsp; 25% OFF SITEWIDE &nbsp;&bull;&nbsp; FREE SHIPPING $50+ &nbsp;&bull;&nbsp; 25% OFF SITEWIDE"
+        }
+      }
     },
     {
       "id": "HERO-01",
@@ -542,6 +620,140 @@
       "preview_image": "docs/assets/blocks/TEXT-04.png"
     },
     {
+      "id": "TEXT-05",
+      "name": "Nutrition Facts / Hardware Spec Sheet Table",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-05 — Nutrition Facts / Hardware Spec Sheet Table",
+      "description": "Structured high-trust tabular readout for active supplement dosages and macros, or hardware dimensions, capacity, and device compatibility.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3891,
+      "file": "blocks/TEXT-05.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "FULL DISCLOSURE SPECS"
+        },
+        "title": {
+          "max_words": 5,
+          "default": "Active Formula Breakdown"
+        },
+        "subtitle": {
+          "max_words": 6,
+          "default": "Per 1 Stick &middot; Mix with 16oz Water"
+        }
+      }
+    },
+    {
+      "id": "TEXT-06",
+      "name": "Newsletter Masthead & 3-Col Article Feed",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-06 — Newsletter Masthead & 3-Col Article Feed",
+      "description": "Editorial issue masthead (publication title + volume/date) paired with a 3-column photo article digest for weekly content-led retention sends.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3922,
+      "file": "blocks/TEXT-06.html",
+      "slots": {
+        "publication": {
+          "max_words": 3,
+          "default": "The DIGEST"
+        },
+        "issue_label": {
+          "max_words": 4,
+          "default": "VOL. 14 &middot; WEEKLY BRIEF"
+        },
+        "art1_title": {
+          "max_words": 7,
+          "default": "High-fiber morning habits that stick"
+        },
+        "art2_title": {
+          "max_words": 7,
+          "default": "Why deep sleep drives recovery"
+        },
+        "art3_title": {
+          "max_words": 7,
+          "default": "Protein targets without tracking"
+        }
+      }
+    },
+    {
+      "id": "TEXT-07",
+      "name": "Daily Routine / AM-to-PM Protocol & Recipe Card",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-07 — Daily Routine / AM-to-PM Protocol & Recipe Card",
+      "description": "Time-of-day modular schedule mapping multi-SKU regimens (Morning, Midday, Evening) or 3-step consumable recipes into one sticky habit loop.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 4975,
+      "file": "blocks/TEXT-07.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "DAILY RITUAL SCHEDULE"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Your 3-minute AM-to-PM protocol"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "SHOP THE FULL STACK"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/stack"
+        }
+      }
+    },
+    {
+      "id": "TEXT-08",
+      "name": "Care, Wash & Product Maintenance Card",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-08 — Care, Wash & Product Maintenance Card",
+      "description": "Post-purchase Day 7–14 longevity and care block reducing preventable returns and support tickets across apparel, carry, and drinkware.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 4521,
+      "file": "blocks/TEXT-08.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "BUILT TO LAST &middot; CARE GUIDE"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Keep your gear looking day-one fresh"
+        }
+      }
+    },
+    {
+      "id": "TEXT-09",
+      "name": "Peak-Season Shipping Cutoff Calendar",
+      "category": "Text & Editorial",
+      "klaviyo_name": "EDS | TEXT-09 — Peak-Season Shipping Cutoff Calendar",
+      "description": "Clean order-by deadline table (Standard, Express, Overnight, Digital Gift Card) driving urgency before holiday and peak gifting cutoffs.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3729,
+      "file": "blocks/TEXT-09.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "HOLIDAY DELIVERY SCHEDULE"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Order by these dates to arrive on time"
+        }
+      }
+    },
+    {
       "id": "PROD-01",
       "name": "Single Product Spotlight",
       "category": "Product Blocks",
@@ -786,6 +998,196 @@
       "preview_image": "docs/assets/blocks/PROD-05.png"
     },
     {
+      "id": "PROD-06",
+      "name": "Flavor / Colorway Swatch Selector Strip",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-06 — Flavor / Colorway Swatch Selector Strip",
+      "description": "Compact 6-swatch horizontal palette showcasing flavor varieties or product colorways without bloating email height.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 6196,
+      "file": "blocks/PROD-06.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "6 SIGNATURE FINISHES"
+        },
+        "headline": {
+          "max_words": 5,
+          "default": "Pick your daily colorway"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "EXPLORE ALL SHADES"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/shop"
+        }
+      }
+    },
+    {
+      "id": "PROD-07",
+      "name": "Own-SKU / Use-Case Comparison Matrix",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-07 — Own-SKU / Use-Case Comparison Matrix",
+      "description": "3-column side-by-side comparison of your own flagship SKUs or tiers by occasion, key specs, and price with per-column shop links.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 6428,
+      "file": "blocks/PROD-07.html",
+      "slots": {
+        "headline": {
+          "max_words": 6,
+          "default": "Which option fits your routine?"
+        }
+      }
+    },
+    {
+      "id": "PROD-08",
+      "name": "Spend-Threshold GWP / Starter Kit Unboxing",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-08 — Spend-Threshold GWP / Starter Kit Unboxing",
+      "description": "Itemized Starter Kit or Free Gift With Purchase unboxing breakdown highlighting complimentary accessories with explicit dollar values.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 5681,
+      "file": "blocks/PROD-08.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 5,
+          "default": "SPEND $75+ &middot; UNLOCK FREE GIFTS"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "What's inside your Starter Kit"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "CLAIM STARTER KIT"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/starter-kit"
+        }
+      }
+    },
+    {
+      "id": "PROD-09",
+      "name": "Ecosystem Compatibility / \"Pairs Well With\" Strip",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-09 — Ecosystem Compatibility / \"Pairs Well With\" Strip",
+      "description": "Compact horizontal cross-sell rows tagged with device or system compatibility (MagSafe, Fits 20L/30L, Stack Pairing) and quick-add pricing.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3908,
+      "file": "blocks/PROD-09.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "BUILT FOR YOUR SYSTEM"
+        },
+        "headline": {
+          "max_words": 5,
+          "default": "Complete your everyday setup"
+        }
+      }
+    },
+    {
+      "id": "PROD-10",
+      "name": "Apparel Fit Spectrum & Model Stats Card",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-10 — Apparel Fit Spectrum & Model Stats Card",
+      "description": "Eliminates sizing anxiety with a 3-point fit spectrum (Slim / Athletic / Relaxed), model height/weight stats, and a direct Size Finder CTA.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2714,
+      "file": "blocks/PROD-10.html",
+      "slots": {
+        "headline": {
+          "max_words": 4,
+          "default": "Dialed-in Athletic Fit"
+        },
+        "model_stats": {
+          "max_words": 14,
+          "default": "Model is 6'1&quot;, 195 lbs wearing Size L &middot; 4-Way Stretch &middot; Pre-Shrunk"
+        },
+        "size_url": {
+          "type": "url",
+          "default": "https://yourstore.example/size-guide"
+        }
+      }
+    },
+    {
+      "id": "PROD-11",
+      "name": "Custom Monogram / Engraving / Formula Label Card",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-11 — Custom Monogram / Engraving / Formula Label Card",
+      "description": "Split 50/50 personalization feature highlighting laser engraving, luggage monograms, or custom-blended formula bottle labels.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2670,
+      "file": "blocks/PROD-11.html",
+      "slots": {
+        "badge": {
+          "max_words": 3,
+          "default": "FREE CUSTOMIZATION"
+        },
+        "headline": {
+          "max_words": 5,
+          "default": "Make it unmistakably yours."
+        },
+        "body": {
+          "max_words": 18,
+          "default": "Add permanent laser-etched initials, a custom date, or your personalized formula label before it ships."
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "START CUSTOMIZING"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/customize"
+        }
+      }
+    },
+    {
+      "id": "PROD-12",
+      "name": "Digital E-Gift Card Block",
+      "category": "Product Blocks",
+      "klaviyo_name": "EDS | PROD-12 — Digital E-Gift Card Block",
+      "description": "High-converting post-cutoff gifting module with a clean monochrome digital gift card graphic, denomination pills, and instant delivery messaging.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3148,
+      "file": "blocks/PROD-12.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "INSTANT EMAIL DELIVERY"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Running late? Send a Digital Gift Card"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "SEND AN E-GIFT CARD"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/gift-cards"
+        }
+      }
+    },
+    {
       "id": "DYN-01",
       "name": "Dynamic Abandoned Cart / Checkout Line Items",
       "category": "Dynamic Product Blocks",
@@ -874,6 +1276,37 @@
         }
       },
       "preview_image": "docs/assets/blocks/DYN-03.png"
+    },
+    {
+      "id": "DYN-04",
+      "name": "Transactional Order & Shipping Summary Card",
+      "category": "Dynamic Product Blocks",
+      "klaviyo_name": "EDS | DYN-04 — Transactional Order & Shipping Summary Card",
+      "description": "Clean Klaviyo transactional receipt card showing order number, dynamic line items, subtotal, shipping address, and track-order CTA.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "event.extra.order_number",
+        "event.extra.line_items",
+        "event.extra.total_price",
+        "event.extra.tracking_url"
+      ],
+      "byte_size": 4350,
+      "file": "blocks/DYN-04.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "ORDER CONFIRMED"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Thanks for your order."
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "TRACK YOUR ORDER"
+        }
+      }
     },
     {
       "id": "KPF-01",
@@ -1001,6 +1434,58 @@
       "preview_image": "docs/assets/blocks/CAT-03.png"
     },
     {
+      "id": "CAT-04",
+      "name": "Story-Bubble Circular Category Nav Strip",
+      "category": "Category Blocks",
+      "klaviyo_name": "EDS | CAT-04 — Story-Bubble Circular Category Nav Strip",
+      "description": "Instagram-Stories-style 4-column circular thumbnail navigation row placed right below the header for ultra-high mobile click-through.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3408,
+      "file": "blocks/CAT-04.html",
+      "slots": {
+        "c1": {
+          "max_words": 2,
+          "default": "Today's Deal"
+        },
+        "c2": {
+          "max_words": 2,
+          "default": "Best Sellers"
+        },
+        "c3": {
+          "max_words": 2,
+          "default": "Bundles"
+        },
+        "c4": {
+          "max_words": 2,
+          "default": "New Drops"
+        }
+      }
+    },
+    {
+      "id": "CAT-05",
+      "name": "Shop-by-Price / Gift Guide Tier Grid",
+      "category": "Category Blocks",
+      "klaviyo_name": "EDS | CAT-05 — Shop-by-Price / Gift Guide Tier Grid",
+      "description": "4-tile budget tier grid (Under $25, Under $50, Under $100, Splurge) engineered for Q4, Mother’s Day, and Father’s Day gift guides.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 5108,
+      "file": "blocks/CAT-05.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "THE GIFT GUIDE"
+        },
+        "headline": {
+          "max_words": 5,
+          "default": "Shop gifts by budget"
+        }
+      }
+    },
+    {
       "id": "CPN-01",
       "name": "Dynamic Klaviyo Coupon Dashed Box",
       "category": "Coupon & Offer Blocks",
@@ -1112,6 +1597,118 @@
       "preview_image": "docs/assets/blocks/CPN-03.png"
     },
     {
+      "id": "CPN-04",
+      "name": "Cost-Per-Serving / Itemized Receipt Savings Card",
+      "category": "Coupon & Offer Blocks",
+      "klaviyo_name": "EDS | CPN-04 — Cost-Per-Serving / Itemized Receipt Savings Card",
+      "description": "Monospace itemized-receipt value anchor contrasting daily cost against status-quo alternatives ($1.33/day vs $6.25 coffee shop).",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3763,
+      "file": "blocks/CPN-04.html",
+      "slots": {
+        "receipt_title": {
+          "max_words": 4,
+          "default": "THE MATH IS SIMPLE"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "SWITCH & SAVE TODAY"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/starter-kit"
+        }
+      }
+    },
+    {
+      "id": "CPN-05",
+      "name": "Gamified \"Click to Reveal\" Mystery Gift Block",
+      "category": "Coupon & Offer Blocks",
+      "klaviyo_name": "EDS | CPN-05 — Gamified \"Click to Reveal\" Mystery Gift Block",
+      "description": "High-CTR interactive mystery offer block presenting 3 selectable gift cards that link directly to mystery-offer landing pages.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 4478,
+      "file": "blocks/CPN-05.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "SUBSCRIBER-ONLY MYSTERY DROP"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Pick a card to reveal your mystery gift"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "REVEAL MY MYSTERY OFFER"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/mystery"
+        }
+      }
+    },
+    {
+      "id": "CPN-06",
+      "name": "Dual-Offer Comparison (Subscribe vs. One-Time)",
+      "category": "Coupon & Offer Blocks",
+      "klaviyo_name": "EDS | CPN-06 — Dual-Offer Comparison (Subscribe vs. One-Time)",
+      "description": "Side-by-side sale offer box contrasting subscription savings (40% OFF) against one-time purchase discounts (20% OFF) to maximize LTV.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 5060,
+      "file": "blocks/CPN-06.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 5,
+          "default": "CHOOSE HOW YOU SAVE &middot; CODE: SAVE"
+        },
+        "sub_offer": {
+          "max_words": 2,
+          "default": "40% OFF"
+        },
+        "otp_offer": {
+          "max_words": 2,
+          "default": "20% OFF"
+        },
+        "sub_url": {
+          "type": "url",
+          "default": "https://yourstore.example/subscribe"
+        },
+        "otp_url": {
+          "type": "url",
+          "default": "https://yourstore.example/shop"
+        }
+      }
+    },
+    {
+      "id": "CPN-07",
+      "name": "Daily Deal Strip & Stacked Promo Jump-List",
+      "category": "Coupon & Offer Blocks",
+      "klaviyo_name": "EDS | CPN-07 — Daily Deal Strip & Stacked Promo Jump-List",
+      "description": "Featured Deal-of-the-Day spotlight strip paired with a high-contrast dark stacked promo index with right-aligned chevron links.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3105,
+      "file": "blocks/CPN-07.html",
+      "slots": {
+        "day_badge": {
+          "max_words": 3,
+          "default": "DAY 4 OF 5"
+        },
+        "daily_deal": {
+          "max_words": 7,
+          "default": "$50 Off Recovery Mini &middot; Code: DEAL4"
+        }
+      }
+    },
+    {
       "id": "CTA-01",
       "name": "High-Contrast Centered CTA Band",
       "category": "CTA & Conversion",
@@ -1202,6 +1799,92 @@
         }
       },
       "preview_image": "docs/assets/blocks/CTA-03.png"
+    },
+    {
+      "id": "CTA-04",
+      "name": "Quiz / Protocol Finder Entry Card",
+      "category": "CTA & Conversion",
+      "klaviyo_name": "EDS | CTA-04 — Quiz / Protocol Finder Entry Card",
+      "description": "Framed card-in-canvas driving undecided subscribers into a 60-second Product Quiz, Supplement Stack Builder, or Carry Finder.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2568,
+      "file": "blocks/CTA-04.html",
+      "slots": {
+        "badge": {
+          "max_words": 3,
+          "default": "60-SECOND ASSESSMENT"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Not sure where to start?"
+        },
+        "body": {
+          "max_words": 16,
+          "default": "Answer 4 quick questions and we'll match you to your personalized daily routine."
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "TAKE THE QUIZ"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/quiz"
+        }
+      }
+    },
+    {
+      "id": "CTA-05",
+      "name": "HSA/FSA Eligibility & 0% APR BNPL Strip",
+      "category": "CTA & Conversion",
+      "klaviyo_name": "EDS | CTA-05 — HSA/FSA Eligibility & 0% APR BNPL Strip",
+      "description": "High-AOV purchase-friction reducer combining pre-tax HSA/FSA eligibility (Truemed) with 0% APR monthly financing (Affirm / Shop Pay).",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2588,
+      "file": "blocks/CTA-05.html",
+      "slots": {
+        "hsa_copy": {
+          "max_words": 10,
+          "default": "Save ~30% with pre-tax HSA/FSA funds via Truemed."
+        },
+        "bnpl_copy": {
+          "max_words": 10,
+          "default": "Starting at $29/mo at 0% APR with Affirm or Shop Pay."
+        }
+      }
+    },
+    {
+      "id": "CTA-06",
+      "name": "Multi-Audience Split CTA Row & Dual-Intent CTAs",
+      "category": "CTA & Conversion",
+      "klaviyo_name": "EDS | CTA-06 — Multi-Audience Split CTA Row & Dual-Intent CTAs",
+      "description": "3-button horizontal audience splitter (Shop Women / Shop Men / Shop Kids) plus dual-intent hero routing (Get Started / Learn More).",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2353,
+      "file": "blocks/CTA-06.html",
+      "slots": {
+        "headline": {
+          "max_words": 6,
+          "default": "25% off essentials for everyone"
+        },
+        "b1": {
+          "max_words": 2,
+          "default": "SHOP WOMEN"
+        },
+        "b2": {
+          "max_words": 2,
+          "default": "SHOP MEN"
+        },
+        "b3": {
+          "max_words": 2,
+          "default": "SHOP KIDS"
+        }
+      }
     },
     {
       "id": "BRND-01",
@@ -1303,6 +1986,84 @@
         }
       },
       "preview_image": "docs/assets/blocks/BRND-03.png"
+    },
+    {
+      "id": "BRND-04",
+      "name": "Certifications & Ingredient Traceability Module",
+      "category": "Brand & Comparison",
+      "klaviyo_name": "EDS | BRND-04 — Certifications & Ingredient Traceability Module",
+      "description": "Third-party testing badge strip (NSF Certified, GMP, B-Corp, Lab Tested) paired with an ingredient origin traceability table.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 4251,
+      "file": "blocks/BRND-04.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "MADE TRACEABLE &middot; VERIFIED"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Every batch third-party tested"
+        }
+      }
+    },
+    {
+      "id": "BRND-05",
+      "name": "Omnichannel Retail & Marketplace Locator Strip",
+      "category": "Brand & Comparison",
+      "klaviyo_name": "EDS | BRND-05 — Omnichannel Retail & Marketplace Locator Strip",
+      "description": "Retail credibility strip showcasing brick-and-mortar and marketplace availability (Target, Whole Foods, Amazon Prime) with a Store Locator CTA.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 3450,
+      "file": "blocks/BRND-05.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "NEED IT TODAY?"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Find us on shelves near you"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "FIND A STORE"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/stores"
+        }
+      }
+    },
+    {
+      "id": "BRND-06",
+      "name": "Social Impact / 1-for-1 Give-Back Counter Block",
+      "category": "Brand & Comparison",
+      "klaviyo_name": "EDS | BRND-06 — Social Impact / 1-for-1 Give-Back Counter Block",
+      "description": "Mission-driven impact milestone block (e.g., 100M+ donated) with a 3-step You Buy → We Match → Impact Grows visual breakdown.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2570,
+      "file": "blocks/BRND-06.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 5,
+          "default": "ONE PURCHASED = ONE DONATED"
+        },
+        "big_number": {
+          "max_words": 2,
+          "default": "100,000,000+"
+        },
+        "caption": {
+          "max_words": 12,
+          "default": "essential items donated to community shelters nationwide."
+        }
+      }
     },
     {
       "id": "REV-01",
@@ -1425,6 +2186,65 @@
         }
       },
       "preview_image": "docs/assets/blocks/REV-04.png"
+    },
+    {
+      "id": "REV-05",
+      "name": "Expert / Medical Advisory / Author Spotlight Card",
+      "category": "Testimonials & Reviews",
+      "klaviyo_name": "EDS | REV-05 — Expert / Medical Advisory / Author Spotlight Card",
+      "description": "Credentialed authority card featuring a circular portrait, MD/PhD/CEO/Athlete credentials, and scientific endorsement pull-quote.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 1724,
+      "file": "blocks/REV-05.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "SCIENTIFIC ADVISORY BOARD"
+        },
+        "quote": {
+          "max_words": 24,
+          "default": "&ldquo;Formulated around clinically studied dosages &mdash; zero proprietary blends, third-party verified every batch.&rdquo;"
+        },
+        "author_name": {
+          "max_words": 5,
+          "default": "Dr. Elena Vance, MD, PhD"
+        },
+        "author_role": {
+          "max_words": 7,
+          "default": "Director of Clinical Nutrition &middot; Chief Advisor"
+        }
+      }
+    },
+    {
+      "id": "REV-06",
+      "name": "1-Click Star Rating / Review Request & NPS Block",
+      "category": "Testimonials & Reviews",
+      "klaviyo_name": "EDS | REV-06 — 1-Click Star Rating / Review Request & NPS Block",
+      "description": "Post-purchase review collection block with 5 clickable star rating tiles wired for Klaviyo Reviews, Okendo, Junip, or Yotpo.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "event.extra.product_name",
+        "event.extra.review_url"
+      ],
+      "byte_size": 3461,
+      "file": "blocks/REV-06.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "QUICK 10-SECOND FAVOR"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "How are you liking your order?"
+        },
+        "subcopy": {
+          "max_words": 12,
+          "default": "Tap a star below to share your honest feedback."
+        }
+      }
     },
     {
       "id": "RET-01",
@@ -1737,41 +2557,207 @@
       "preview_image": "docs/assets/blocks/RET-08.png"
     },
     {
-      "id": "PLAIN-01",
-      "name": "1:1 Plain-Text Personal Founder Email",
-      "category": "Footers & Plain-Text",
-      "klaviyo_name": "EDS | PLAIN-01 — Plain-Text Founder Note",
-      "description": "Zero-chrome personal email layout for ultra-high deliverability, reply rates, and VIP/Welcome #3/Winback.",
+      "id": "RET-09",
+      "name": "Results / Habit Milestone Timeline (Day 1 to Month 3)",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-09 — Results / Habit Milestone Timeline (Day 1 to Month 3)",
+      "description": "Sets realistic expectations and builds subscription retention by mapping biological or habit milestones across Day 1, Month 1, and Month 3.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 4260,
+      "file": "blocks/RET-09.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "WHAT TO EXPECT"
+        },
+        "headline": {
+          "max_words": 6,
+          "default": "Your 90-day baseline shift"
+        }
+      }
+    },
+    {
+      "id": "RET-10",
+      "name": "Interactive Visual Product Poll Grid",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-10 — Interactive Visual Product Poll Grid",
+      "description": "3-tile visual SKU poll wired to Klaviyo {% update_property_link %} so tapping any product records subscriber buying intent automatically.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "update_property_link"
+      ],
+      "byte_size": 4164,
+      "file": "blocks/RET-10.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "1-CLICK VISUAL VOTE"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "What's on your wishlist? Tap one"
+        }
+      }
+    },
+    {
+      "id": "RET-11",
+      "name": "Early-Access SMS Mockup & Mobile App Drop Card",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-11 — Early-Access SMS Mockup & Mobile App Drop Card",
+      "description": "High-converting simulated phone-input SMS early-access box paired with an app-exclusive drop and raffle callout.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2310,
+      "file": "blocks/RET-11.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "VIP EARLY ACCESS"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Get drop alerts before everyone else"
+        },
+        "sms_url": {
+          "type": "url",
+          "default": "https://yourstore.example/sms"
+        },
+        "app_url": {
+          "type": "url",
+          "default": "https://yourstore.example/app"
+        }
+      }
+    },
+    {
+      "id": "RET-12",
+      "name": "Personal Data / Biometric App Recap Card",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-12 — Personal Data / Biometric App Recap Card",
+      "description": "Dark-surface personal KPI dashboard (Monthly Wrapped, Sleep Score, Strain, Streak) driving companion app re-engagement and retention.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "person.monthly_score",
+        "person.hrv",
+        "person.streak_days"
+      ],
+      "byte_size": 4304,
+      "file": "blocks/RET-12.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "MONTHLY RECAP &middot; NOVEMBER"
+        },
+        "score_label": {
+          "max_words": 3,
+          "default": "SLEEP PERFORMANCE"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "VIEW FULL REPORT"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/app"
+        }
+      }
+    },
+    {
+      "id": "RET-13",
+      "name": "VIP Club Gate & Challenge / Giveaway Card",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-13 — VIP Club Gate & Challenge / Giveaway Card",
+      "description": "High-contrast membership signup gate or sweepstakes/challenge entry block complete with official No Purchase Necessary fine-print bar.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2658,
+      "file": "blocks/RET-13.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "MEMBERS CLUB &middot; FREE TO JOIN"
+        },
+        "headline": {
+          "max_words": 5,
+          "default": "Not a member yet?"
+        },
+        "body": {
+          "max_words": 15,
+          "default": "Sign up free for early drop access, free shipping, and bonus challenge giveaway entries."
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "JOIN FREE"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "https://yourstore.example/club"
+        }
+      }
+    },
+    {
+      "id": "SUB-01",
+      "name": "Upcoming Subscription Action Card",
+      "category": "Subscription & Billing",
+      "klaviyo_name": "EDS | SUB-01 — Upcoming Subscription Action Card",
+      "description": "Active-subscriber retention card (Recharge / Skio / Stay AI) showing next refill date, SKU, and 1-click Swap, Skip, Delay, or Add-On CTAs.",
       "surface": "bg_surface",
       "supports_dynamic_data": true,
       "dynamic_vars": [
-        "{{ first_name|default:'there' }}"
+        "event.next_charge_date",
+        "event.product_title",
+        "event.portal_url"
       ],
-      "byte_size": 1328,
-      "file": "blocks/PLAIN-01.html",
+      "byte_size": 4282,
+      "file": "blocks/SUB-01.html",
       "slots": {
-        "greeting": {
-          "max_words": 4,
-          "default": "Hey {{ first_name|default:'there' }},"
+        "badge": {
+          "max_words": 3,
+          "default": "REFILLS IN 3 DAYS"
         },
-        "p1": {
-          "max_words": 40,
-          "default": "Quick personal note — I saw you checked out {{tokens.brand.name}} earlier this week and wanted to ask if you had any questions about picking the right formula."
-        },
-        "p2": {
-          "max_words": 40,
-          "default": "Most people start with our Daily Barrier Serum because it plays well with everything else on your shelf. If you want a tailored recommendation, just hit reply and tell me your skin type."
-        },
-        "p3": {
-          "max_words": 20,
-          "default": "Talk soon,"
-        },
-        "signoff": {
-          "max_words": 6,
-          "default": "Elena · Founder, {{tokens.brand.name}}"
+        "portal_url": {
+          "type": "url",
+          "default": "https://yourstore.example/portal"
         }
-      },
-      "preview_image": "docs/assets/blocks/PLAIN-01.png"
+      }
+    },
+    {
+      "id": "SUB-02",
+      "name": "Failed Payment / Expiring Card Dunning Card",
+      "category": "Subscription & Billing",
+      "klaviyo_name": "EDS | SUB-02 — Failed Payment / Expiring Card Dunning Card",
+      "description": "High-trust billing recovery alert for failed payments or expiring cards to prevent involuntary Recharge / Skio / Stay AI subscription churn.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "event.billing_update_url",
+        "event.card_last4"
+      ],
+      "byte_size": 2739,
+      "file": "blocks/SUB-02.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 3,
+          "default": "ACTION NEEDED"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Your upcoming delivery is on hold"
+        },
+        "body": {
+          "max_words": 20,
+          "default": "We could not process your card ending in 4242. Update your payment details in one click so your next shipment stays on schedule."
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "UPDATE PAYMENT METHOD"
+        }
+      }
     },
     {
       "id": "FTR-01",
@@ -1831,6 +2817,121 @@
       "file": "blocks/FTR-03.html",
       "slots": {},
       "preview_image": "docs/assets/blocks/FTR-03.png"
+    },
+    {
+      "id": "FTR-04",
+      "name": "FDA & Clinical Footnote Compliance Band",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | FTR-04 — FDA & Clinical Footnote Compliance Band",
+      "description": "Mandatory US supplement & wellness compliance module featuring the bordered FDA disclaimer box and numbered clinical citation footnotes.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 996,
+      "file": "blocks/FTR-04.html",
+      "slots": {
+        "fda_text": {
+          "max_words": 30,
+          "default": "*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease."
+        },
+        "footnote": {
+          "max_words": 22,
+          "default": "&dagger;Based on a 12-week double-blind, placebo-controlled human clinical study (n=104). Individual results may vary."
+        }
+      }
+    },
+    {
+      "id": "FTR-05",
+      "name": "Mobile-First Stacked Chevron Nav Footer",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | FTR-05 — Mobile-First Stacked Chevron Nav Footer",
+      "description": "App-style dark footer with full-width tap-friendly stacked navigation rows, right chevrons, and required Klaviyo compliance tags.",
+      "surface": "bg_dark",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2762,
+      "file": "blocks/FTR-05.html",
+      "slots": {
+        "link1": {
+          "max_words": 3,
+          "default": "Shop All Products"
+        },
+        "link2": {
+          "max_words": 3,
+          "default": "Manage Subscription"
+        },
+        "link3": {
+          "max_words": 3,
+          "default": "Take the Starter Quiz"
+        },
+        "link4": {
+          "max_words": 3,
+          "default": "Help &amp; FAQ"
+        }
+      }
+    },
+    {
+      "id": "PLAIN-01",
+      "name": "1:1 Plain-Text Personal Founder Email",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | PLAIN-01 — Plain-Text Founder Note",
+      "description": "Zero-chrome personal email layout for ultra-high deliverability, reply rates, and VIP/Welcome #3/Winback.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "{{ first_name|default:'there' }}"
+      ],
+      "byte_size": 1328,
+      "file": "blocks/PLAIN-01.html",
+      "slots": {
+        "greeting": {
+          "max_words": 4,
+          "default": "Hey {{ first_name|default:'there' }},"
+        },
+        "p1": {
+          "max_words": 40,
+          "default": "Quick personal note — I saw you checked out {{tokens.brand.name}} earlier this week and wanted to ask if you had any questions about picking the right formula."
+        },
+        "p2": {
+          "max_words": 40,
+          "default": "Most people start with our Daily Barrier Serum because it plays well with everything else on your shelf. If you want a tailored recommendation, just hit reply and tell me your skin type."
+        },
+        "p3": {
+          "max_words": 20,
+          "default": "Talk soon,"
+        },
+        "signoff": {
+          "max_words": 6,
+          "default": "Elena · Founder, {{tokens.brand.name}}"
+        }
+      },
+      "preview_image": "docs/assets/blocks/PLAIN-01.png"
+    },
+    {
+      "id": "PLAIN-02",
+      "name": "Research-TOC & Linked Directory Hybrid Letter",
+      "category": "Footers & Plain-Text",
+      "klaviyo_name": "EDS | PLAIN-02 — Research-TOC & Linked Directory Hybrid Letter",
+      "description": "High-deliverability personal or research letter featuring a thin masthead, \"In this email:\" bulleted summary box, and direct SKU links.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": false,
+      "dynamic_vars": [],
+      "byte_size": 2240,
+      "file": "blocks/PLAIN-02.html",
+      "slots": {
+        "masthead": {
+          "max_words": 4,
+          "default": "PROTOCOL BRIEF &middot; ISSUE 42"
+        },
+        "greeting": {
+          "max_words": 3,
+          "default": "Hi friend,"
+        },
+        "signoff": {
+          "max_words": 5,
+          "default": "To your health, &mdash; Founder"
+        }
+      }
     },
     {
       "id": "SUP-01",

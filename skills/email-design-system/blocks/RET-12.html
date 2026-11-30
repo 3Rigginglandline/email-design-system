@@ -1,0 +1,27 @@
+<!-- EDS | RET-12 — Personal Data / Biometric App Recap Card -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_dark}}" class="mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_dark}}; padding: 34px 28px;">
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <p style="margin: 0 0 10px 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: {{tokens.colors.text_inverse_muted}};">{{eyebrow}}</p>
+      <p style="margin: 0 0 4px 0; font-family: {{tokens.typography.font_display}}; font-size: 48px; line-height: 1.05; color: {{tokens.colors.text_inverse}};">{{ person.monthly_score|default:'88%' }}</p>
+      <p style="margin: 0 0 22px 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: {{tokens.colors.text_inverse_muted}};">{{score_label}} &middot; &#8593; 6% VS LAST MONTH</p>
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 24px;">
+        <tr>
+          <td width="25%" align="center" style="padding: 0 4px;"><div style="background-color: #1F1F1F; border: 1px solid {{tokens.colors.border_dark}}; border-radius: 6px; padding: 12px 4px;"><strong style="display: block; font-family: {{tokens.typography.font_mono}}; font-size: 17px; color: {{tokens.colors.text_inverse}};">{{ person.hrv|default:'64' }}</strong><span style="font-family: {{tokens.typography.font_body}}; font-size: 10px; letter-spacing: 0.1em; color: {{tokens.colors.text_inverse_muted}};">HRV</span></div></td>
+          <td width="25%" align="center" style="padding: 0 4px;"><div style="background-color: #1F1F1F; border: 1px solid {{tokens.colors.border_dark}}; border-radius: 6px; padding: 12px 4px;"><strong style="display: block; font-family: {{tokens.typography.font_mono}}; font-size: 17px; color: {{tokens.colors.text_inverse}};">52</strong><span style="font-family: {{tokens.typography.font_body}}; font-size: 10px; letter-spacing: 0.1em; color: {{tokens.colors.text_inverse_muted}};">RHR</span></div></td>
+          <td width="25%" align="center" style="padding: 0 4px;"><div style="background-color: #1F1F1F; border: 1px solid {{tokens.colors.border_dark}}; border-radius: 6px; padding: 12px 4px;"><strong style="display: block; font-family: {{tokens.typography.font_mono}}; font-size: 17px; color: {{tokens.colors.text_inverse}};">14.2</strong><span style="font-family: {{tokens.typography.font_body}}; font-size: 10px; letter-spacing: 0.1em; color: {{tokens.colors.text_inverse_muted}};">STRAIN</span></div></td>
+          <td width="25%" align="center" style="padding: 0 4px;"><div style="background-color: #1F1F1F; border: 1px solid {{tokens.colors.border_dark}}; border-radius: 6px; padding: 12px 4px;"><strong style="display: block; font-family: {{tokens.typography.font_mono}}; font-size: 17px; color: {{tokens.colors.text_inverse}};">{{ person.streak_days|default:'24d' }}</strong><span style="font-family: {{tokens.typography.font_body}}; font-size: 10px; letter-spacing: 0.1em; color: {{tokens.colors.text_inverse_muted}};">STREAK</span></div></td>
+        </tr>
+      </table>
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+  <tr>
+    <td align="center" bgcolor="{{tokens.colors.text_inverse}}" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.text_inverse}};">
+      <a href="{{cta_url}}" target="_blank" style="display: inline-block; padding: 13px 26px; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.bg_dark}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.text_inverse}}; mso-padding-alt: 0;">
+        <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:18pt" hidden>&emsp;</i><span style="mso-text-raise:9pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+      </a>
+    </td>
+  </tr>
+</table>
+    </div>
+  </td>
+</tr>

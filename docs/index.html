@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Email Design System — 56 Modular Klaviyo Blocks (by FlowCandy)</title>
+  <title>Email Design System — 96 Modular Klaviyo Blocks (by FlowCandy)</title>
   <style>
     :root {
       --bg: #f4f4f4;
@@ -261,7 +261,7 @@
 
   <main>
     <aside>
-      <input class="search-box" id="searchInput" type="search" placeholder="Search 56 modular blocks..." />
+      <input class="search-box" id="searchInput" type="search" placeholder="Search 96 modular blocks..." />
       <div id="navList"></div>
     </aside>
 
@@ -328,7 +328,18 @@
           const btn = document.createElement('button');
           btn.className = 'item-btn' + (b.id === currentId ? ' active' : '');
           btn.innerHTML = `<span>${b.name}</span><span class="item-id">${b.id}</span>`;
-          btn.onclick = () => { currentId = b.id; location.hash = b.id; renderAll(); };
+          btn.onclick = () => { currentId = b.id; location.hash = b.id; const initHash = (window.location.hash || '').replace(/^#/, '').trim();
+    if (initHash && DATA.blocks.some((b) => b.id === initHash)) {
+      selectedId = initHash;
+    }
+    window.addEventListener('hashchange', () => {
+      const h = (window.location.hash || '').replace(/^#/, '').trim();
+      if (h && DATA.blocks.some((b) => b.id === h)) {
+        selectedId = h;
+        renderAll();
+      }
+    });
+    renderAll(); };
           container.appendChild(btn);
         }
       }

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * build-gallery.mjs
- * Compiles all 56 modular blocks into docs/gallery-data.js for the static GitHub Pages gallery.
+ * Compiles all 96 modular blocks into docs/gallery-data.js for the static GitHub Pages gallery.
  */
 import fs from 'node:fs';
 import path from 'node:path';
