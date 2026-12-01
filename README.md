@@ -3,11 +3,11 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
-    <img alt="Email Design System — 100 modular Klaviyo drag-and-drop email blocks, 1-click Brand DNA themes, and native USER_DRAGGABLE editing" src="docs/assets/hero-light.png" width="960">
+    <img alt="Email Design System — 100 modular Klaviyo drag-and-drop email blocks ready for your own Brand DNA" src="docs/assets/hero-light.png" width="960">
   </picture>
 </h1>
 
-**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 100 modular email blocks · 10 turnkey flow recipes · 5 WCAG-AA brand themes.**
+**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 100 modular email blocks. Bring your own Brand DNA.**
 
 [![GitHub stars](https://img.shields.io/github/stars/flowcandy/email-design-system?style=flat-square&color=111111)](https://github.com/flowcandy/email-design-system/stargazers)
 [![Modular Blocks](https://img.shields.io/badge/blocks-100%20modular%20blocks-111111?style=flat-square)](#100-modular-blocks-across-16-categories)
@@ -15,9 +15,9 @@
 [![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-1D63ED?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
 [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)
 
-**[Live Block Gallery & Theme Playground](https://flowcandy.github.io/email-design-system/) · [Prompt Cookbook](PROMPTS.md) · [Flow Recipes](skills/email-design-system/references/flow-recipes.md) · [FlowCandy Systems Library](https://flowcandy.com/systems-library) · [Changelog](CHANGELOG.md)**
+**[Live Block Gallery](https://flowcandy.github.io/email-design-system/) · [Prompt Cookbook](PROMPTS.md) · [FlowCandy Systems Library](https://flowcandy.com/systems-library) · [Changelog](CHANGELOG.md)**
 
-[Why EDS](#why-email-design-system) · [Install](#install) · [Flow Recipes & Themes](#10-turnkey-flow-recipes--5-brand-themes) · [Make It Look Like Your Brand](#how-to-make-it-look-like-your-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export) · [All 100 Blocks](#100-modular-blocks-across-16-categories)
+[Why EDS](#why-email-design-system) · [Install](#install) · [Make It Look Like Your Brand](#how-to-make-it-look-like-your-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export) · [All 100 Blocks](#100-modular-blocks-across-16-categories)
 
 <br>
 
@@ -27,7 +27,7 @@ npx skills add flowcandy/email-design-system
 
 <br>
 
-<img src="docs/assets/demo.gif" alt="15-second workflow: onboard Brand DNA from a URL, snap modular blocks across 3 DTC themes, and edit natively in Klaviyo's drag-and-drop editor" width="880" />
+<img src="docs/assets/demo.gif" alt="15-second workflow: onboard your Brand DNA from a URL, style 100 modular B&amp;W blocks to match your brand, and edit natively in Klaviyo's drag-and-drop editor" width="880" />
 
 </div>
 
@@ -52,13 +52,13 @@ Most AI-generated emails fail in production for the same five reasons: they lock
 | **Native Klaviyo `USER_DRAGGABLE` editability** | **Yes (1st-class)** | No (locked HTML) | Partial export | No (locked HTML) |
 | **1:1 Klaviyo Universal Content blocks** | **Yes (100 blocks)** | Manual | Manual | No |
 | **AI Agent Skill (`npx skills add`)** | **Yes (URL → Brand DNA)** | Code-first only | GUI-only | Ad-hoc / inconsistent |
-| **WCAG AA + Dark Mode + Outlook MSO linted** | **Yes (`npm test`)** | Manual QA | Varies | Frequently breaks |
-| **Turnkey DTC Flows & Klaviyo Django tags** | **10 recipes built-in** | Build from scratch | Generic templates | Hallucinates tags |
+| **Dark Mode, Outlook MSO & 102 KB linted** | **Yes (`npm test`)** | Manual QA | Varies | Frequently breaks |
+| **DTC Klaviyo dynamic tags built in** | **Yes (Cart, Sub, Reviews)** | Build from scratch | Generic templates | Hallucinates tags |
 | **Price & License** | **Free · MIT** | Free · MIT | Paid SaaS | Token cost |
 
 <div align="center">
   <br>
-  <img src="docs/assets/workflow-strip.png" alt="3-step workflow: 100 blocks and 10 flow recipes, 5 WCAG-AA themes or URL Brand DNA onboarding, and native Klaviyo drag-and-drop editing" width="900" />
+  <img src="docs/assets/workflow-strip.png" alt="3-step workflow: start with 100 clean black-and-white blocks, layer your own Brand DNA, and edit natively inside Klaviyo's drag-and-drop editor" width="900" />
 </div>
 
 ---
@@ -75,62 +75,21 @@ npx skills add flowcandy/email-design-system
 | :--- | :--- |
 | **Universal (`skills.sh`)** | `npx skills add flowcandy/email-design-system` |
 | **Claude Code Plugin** | `/plugin marketplace add flowcandy/email-design-system` → `/plugin install email-design-system@flowcandy-email-design-system` |
-| **No CLI / Marketers** | Open the **[Live Block Gallery & Theme Playground](https://flowcandy.github.io/email-design-system/)** — switch between 5 live brand themes, preview full flows, and click **Copy Klaviyo HTML** |
+| **No CLI / Marketers** | Open the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)** and click **Copy Klaviyo HTML** on any block |
 
 ### Ask Your Agent in Plain Words
 
 - *"Onboard email-design-system to https://yoursite.com"*
 - *"Make me a promotional email with a live countdown bar, 3-SKU comparison matrix, Subscribe-vs-One-Time offer, and footer."*
-- *"Build our Abandoned Checkout flow with Klaviyo dynamic cart items, an HSA/FSA + 0% APR strip, a 5-star review, and a 30-day guarantee."*
-- *"Build our Upcoming Subscription Refill email with 1-click Swap / Skip / Add-On actions, VIP tier progress bar, and FDA compliance footer."*
-- *"Compile our full 6-flow Klaviyo lifecycle suite from `recipes/` using our `tokens.json` and lint every file."*
-
----
-
-## 10 Turnkey Flow Recipes & 5 Brand Themes
-
-Skip blank-canvas assembly. Mix and match any of the **10 production-ready Klaviyo flow recipes** (`skills/email-design-system/recipes/`) with any of the **5 WCAG-AA Brand DNA theme presets** (`skills/email-design-system/themes/`) — or your own `./tokens.json` — in one command:
-
-```bash
-npm run build -- \
-  --config skills/email-design-system/recipes/abandoned-checkout.json \
-  --tokens skills/email-design-system/themes/clinical-longevity.json \
-  --out ./output/abandoned-checkout.html \
-  --universal-dir ./output/universal-blocks/
-```
-
-### 10 Klaviyo Flow Recipes
-
-| Recipe | Klaviyo Trigger | Included Block Stack |
-| :--- | :--- | :--- |
-| [`welcome-1.json`](skills/email-design-system/recipes/welcome-1.json) | Subscribed to List (Immediate) | `BAN-01`, `HDR-01`, `HERO-01`, `CPN-01`, `PROD-03`, `BRND-01`, `BRND-02`, `FTR-01` |
-| [`welcome-2.json`](skills/email-design-system/recipes/welcome-2.json) | Subscribed to List (Day 2–3) | `HDR-01`, `TEXT-02`, `BRND-04`, `REV-05`, `REV-02`, `CTA-04`, `FTR-01` |
-| [`abandoned-checkout.json`](skills/email-design-system/recipes/abandoned-checkout.json) | Started Checkout (1–4 hrs) | `BAN-01`, `HDR-03`, `HERO-03`, `DYN-01`, `REV-01`, `CTA-05`, `CTA-03`, `FTR-02` |
-| [`browse-abandonment.json`](skills/email-design-system/recipes/browse-abandonment.json) | Viewed Product (2 hrs) | `HDR-01`, `DYN-02`, `REV-02`, `PROD-07`, `SUP-02`, `CTA-03`, `FTR-02` |
-| [`post-purchase-confirm.json`](skills/email-design-system/recipes/post-purchase-confirm.json) | Placed / Fulfilled Order | `HDR-01`, `HERO-03`, `DYN-04`, `DYN-06`, `PROD-09`, `SUP-01`, `FTR-01` |
-| [`post-purchase-review.json`](skills/email-design-system/recipes/post-purchase-review.json) | Delivered + 10–14 Days | `HDR-01`, `REV-06`, `TEXT-08`, `KPF-01`, `RET-04`, `FTR-01` |
-| [`replenishment-reorder.json`](skills/email-design-system/recipes/replenishment-reorder.json) | Placed Order + 25–45d (Non-Sub) | `BAN-01`, `HDR-01`, `HERO-03`, `DYN-05`, `RET-09`, `CPN-04`, `RET-05`, `FTR-01` |
-| [`subscription-refill.json`](skills/email-design-system/recipes/subscription-refill.json) | Upcoming Charge (3–5d Out) | `HDR-03`, `SUB-01`, `RET-14`, `PROD-09`, `FTR-04`, `FTR-01` |
-| [`bfcm-flash-sale.json`](skills/email-design-system/recipes/bfcm-flash-sale.json) | Peak Promo / Flash Sale | `BAN-04`, `HDR-04`, `HERO-04`, `CPN-06`, `BAN-05`, `CAT-05`, `CPN-07`, `TEXT-09`, `FTR-01` |
-| [`winback-reactivation.json`](skills/email-design-system/recipes/winback-reactivation.json) | Cancelled Sub / 60–90d Lapsed | `HDR-01`, `HERO-03`, `SUB-03`, `CPN-05`, `CTA-02`, `FTR-02` |
-
-### 5 WCAG-AA Brand DNA Theme Presets
-
-Every preset is mathematically verified at **≥ 4.5:1 WCAG AA contrast** across all 27 foreground/background color pairs — preview them live in the **[Theme Playground](https://flowcandy.github.io/email-design-system/)** or read the full guide in [`references/flow-recipes.md`](skills/email-design-system/references/flow-recipes.md):
-
-| Theme Preset | Vibe & Vertical | Typography | Button Radius | Min Contrast |
-| :--- | :--- | :--- | :---: | :---: |
-| [`bw-base.json`](skills/email-design-system/themes/bw-base.json) | Clean B&W Editorial (Neutral Base) | Georgia / System Sans | `4px` | `5.88:1` |
-| [`clinical-longevity.json`](skills/email-design-system/themes/clinical-longevity.json) | Deep Navy & Slate (Supplements / Biotech) | Source Serif 4 / Inter | `4px` | `5.46:1` |
-| [`botanical-skincare.json`](skills/email-design-system/themes/botanical-skincare.json) | Warm Cream & Forest Moss (Skincare / Wellness) | Playfair Display / DM Sans | `999px` | `5.74:1` |
-| [`bold-streetwear.json`](skills/email-design-system/themes/bold-streetwear.json) | High-Contrast Ink & Crimson (Apparel / Drops) | Space Grotesk / Inter | `0px` | `5.34:1` |
-| [`luxury-carry.json`](skills/email-design-system/themes/luxury-carry.json) | Warm Sand, Espresso & Charcoal (Carry / Craft) | Libre Baskerville / Inter | `6px` | `5.61:1` |
+- *"Create an Abandoned Cart email with Klaviyo dynamic cart line items, an HSA/FSA + 0% APR strip, a 5-star review card, and a 30-day guarantee."*
+- *"Build our Upcoming Subscription Refill email with 1-click Swap / Skip / Add-On actions, a VIP tier progress bar, and an FDA compliance footer."*
+- *"Build a Post-Purchase Review Request email with a 1-click 5-star rating block, care & maintenance card, and referral callout."*
 
 ---
 
 ## How to Make It Look Like Your Brand
 
-Out of the box, blocks ship in clean **black and white** so they never look like someone else's template. Onboard your brand once and every future email inherits your exact palette, fonts, radii, logos, and voice automatically.
+Out of the box, all 100 blocks ship in clean **black and white** so they never look like someone else's template. Bring your own Brand DNA once and every email you build inherits your exact colors, fonts, button radius, logos, and voice automatically.
 
 ### The 2-Minute Flow
 
@@ -138,32 +97,30 @@ Out of the box, blocks ship in clean **black and white** so they never look like
 >
 > **Agent:**
 > 1. Inspects your homepage, best-seller product pages, and About/FAQ pages
-> 2. Extracts your color palette (verified WCAG AA ≥ 4.5:1), display/body fonts + email-safe fallbacks, button radius, light/dark logos, and voice rules
-> 3. Saves reusable `brand-dna.md` and `tokens.json` — every block and recipe compiled afterward matches your brand automatically
+> 2. Extracts your color palette, display/body fonts + email-safe fallbacks, button radius, light/dark logos, and voice rules
+> 3. Saves reusable `brand-dna.md` and `tokens.json` — every block you compile afterward matches your brand automatically
 
 Want even tighter brand fidelity? Grab our copy-paste workflows in **[PROMPTS.md](PROMPTS.md)** (and [`references/brand-rules-and-dna.md`](skills/email-design-system/references/brand-rules-and-dna.md)):
-- **Meta Ad Library Onboarding** — feed screenshots/links of your highest-ROAS static ads so email creative matches your acquisition hooks.
+- **Meta Ad Library Onboarding** — feed screenshots or links of your highest-ROAS static ads so email creative matches your acquisition hooks.
 - **Klaviyo MCP Past-Winner Extraction** — pull your top-converting historical sends via Klaviyo MCP and rebuild them into modular drag-and-drop templates.
 - **Figma MCP Brand Sync** — point the agent at your Figma brand book or email frames for exact spacing, type scales, and hex codes.
-- **Full 6-Flow Lifecycle Sprint** — generate Welcome, Cart, Browse, Post-Purchase, Replenishment, and Winback in one pass.
 
 ### For Klaviyo Agencies (Multi-Client Setup)
 
-Running retention for 5–50 DTC clients? Keep one shared EDS engine and isolate every client's Brand DNA, flow configs, and compiled HTML under `brands/<client-slug>/`:
+Running retention for 5–50 DTC clients? Keep one shared EDS engine and isolate every client's Brand DNA and compiled HTML under `brands/<client-slug>/`:
 
 ```text
 agency-workspace/
 └── brands/
-    ├── helix-labs/
+    ├── client-one/
     │   ├── brand-dna.md         # Client voice, offers, top SKUs
-    │   ├── tokens.json          # Client palette, fonts, logos, radii (WCAG AA)
-    │   ├── emails/              # Customized recipe JSONs
+    │   ├── tokens.json          # Client palette, fonts, logos, radii
     │   └── output/              # Compiled Hybrid HTML + universal-blocks/
-    └── verdant-apothecary/
+    └── client-two/
         └── ...
 ```
 
-Build and push per client with inline scoped API keys (never stored in git) — see the full agency onboarding playbook in **[PROMPTS.md](PROMPTS.md#5-for-klaviyo-agencies-multi-client-architecture)**.
+Build and push per client with inline scoped API keys (never stored in git) — see the full agency onboarding playbook in **[PROMPTS.md](PROMPTS.md)**.
 
 ---
 
@@ -177,7 +134,7 @@ Every compiled email is engineered so non-technical marketers can edit visually 
 ### Compose, Lint & Push Locally
 
 ```bash
-# Build any combination of blocks (or pass --config recipe.json)
+# Build any combination of blocks into a Klaviyo Hybrid template + Universal Content blocks
 node skills/email-design-system/scripts/build-email.mjs \
   --blocks BAN-04,HDR-01,HERO-01,PROD-07,REV-05,FTR-04,FTR-01 \
   --title "Your Email Subject" \
@@ -185,7 +142,7 @@ node skills/email-design-system/scripts/build-email.mjs \
   --out ./output/email.html \
   --universal-dir ./output/universal-blocks/
 
-# Verify 102 KB ceiling, WCAG AA contrast, dark mode, Outlook MSO & Klaviyo tags
+# Verify 102 KB ceiling, contrast, dark mode, Outlook MSO & Klaviyo tags
 node skills/email-design-system/scripts/lint-email.mjs ./output/email.html
 
 # Optional: push directly to Klaviyo via API (add --dry-run to preview first)
@@ -208,7 +165,7 @@ Every major DTC campaign, Klaviyo lifecycle flow, transactional receipt, subscri
 | **Wearables, Hardware & Carry** | `CTA-05` (HSA/FSA + 0% APR), `RET-12` (Biometric app recap), `PROD-09` (Ecosystem compatibility), `PROD-11` (Custom engraving/monogram), `PROD-07` (Own-SKU matrix) |
 | **Peak Promo, Retention & Transactional** | `BAN-04` (Countdown), `BAN-05` (Ticker), `CPN-05` (Mystery reveal), `CPN-06` (Sub vs. One-Time), `CPN-07` (Daily Deal + jump-list), `DYN-04` (Order receipt), `DYN-06` (Shipping tracker), `RET-14` (VIP tier progress), `REV-06` (1-click star review), `CAT-05` (Shop by budget), `PROD-12` (E-Gift Card), `TEXT-09` (Shipping cutoffs) |
 
-Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, renders cleanly across Desktop (600px), Mobile (375px), Dark Mode, Gmail, Apple Mail, and Outlook, and links straight into the **[Live Block Gallery & Theme Playground](https://flowcandy.github.io/email-design-system/)**.
+Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, ships in clean black-and-white out of the box, renders cleanly across Desktop (600px), Mobile (375px), Dark Mode, Gmail, Apple Mail, and Outlook, and links straight into the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)**.
 
 Click any category below to expand all 100 rendered previews (showing **Subscription & Billing** expanded by default):
 
@@ -754,7 +711,7 @@ So we open-sourced the foundational Lego-brick system we use across eCommerce br
 
 ## Contributing & License
 
-Contributions are welcome — new modular blocks, Brand DNA themes, CRM adapters (Omnisend, Mailchimp, HubSpot), and rendering improvements. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome — new modular blocks, CRM adapters (Omnisend, Mailchimp, HubSpot), and rendering improvements. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **MIT License** — use it, fork it, ship it for your brand or your clients.
 

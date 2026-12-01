@@ -6,7 +6,7 @@ High-signal prompts for **Claude Code**, **Cursor**, **Codex**, and **Antigravit
 npx skills add flowcandy/email-design-system
 ```
 
-Every prompt below compiles clean, inbox-safe **Klaviyo Hybrid (`USER_DRAGGABLE`)** templates plus **1:1 Universal Content blocks** — zero generic AI slop.
+Every prompt below composes clean, inbox-safe **Klaviyo Hybrid (`USER_DRAGGABLE`)** templates plus **1:1 Universal Content blocks** from the 100 modular blocks — styled with your own Brand DNA.
 
 ---
 
@@ -18,16 +18,16 @@ Use this first on any new store. It extracts your visual system, voice rules, an
 Use the email-design-system skill to onboard our brand from https://YOURSTORE.com
 (inspect the homepage, 2 best-seller product pages, and the About/FAQ page).
 
-1. Create ./tokens.json matching skills/email-design-system/tokens/default-tokens.json
-   with our exact hex palette, display & body font stacks (+ email-safe fallbacks),
-   button/card border-radius (0px, 4px, 6px, or 999px), logo URLs, and footer links.
-2. Verify every foreground/background color pair meets >= 4.5:1 WCAG AA contrast
-   (including buttons, eyebrows, muted copy, and dark bands).
-3. Create ./brand-dna.md matching brand-dna.template.md with our positioning,
+1. Create ./tokens.json matching the skill's tokens/default-tokens.json schema with
+   our exact hex palette, display & body font stacks (+ email-safe fallbacks),
+   button/card border-radius (0px, 4px, 6px, or 999px), light/dark logo URLs, and footer links.
+2. Check that all foreground/background color pairs have crisp readable contrast
+   with lint-email.mjs --tokens ./tokens.json.
+3. Create ./brand-dna.md matching tokens/brand-dna.template.md with our positioning,
    voice rules, forbidden clichés, top 3 SKUs (real URLs & image URLs), USPs,
    social proof stats, and default welcome offer.
-4. Build a quick smoke-test preview using recipes/welcome-1.json + ./tokens.json
-   and run lint-email.mjs to confirm 0 errors.
+4. Build a quick Welcome #1 preview by picking 7–8 blocks from blocks/manifest.json
+   with ./tokens.json and run lint-email.mjs to confirm 0 errors.
 ```
 
 ---
@@ -37,17 +37,19 @@ Use the email-design-system skill to onboard our brand from https://YOURSTORE.co
 Already have winning Meta static ads or landing pages? Match your email creative directly to your highest-ROAS acquisition hooks so post-click scent stays 100% consistent.
 
 ```text
-Use the email-design-system skill. I'm sharing screenshots / URLs of our top-performing
+Use the email-design-system skill. I'm sharing URLs / screenshots of our top-performing
 Meta Ad Library static ads and landing page:
 - Ad / LP references: [PASTE URLS OR ATTACH SCREENSHOTS]
 
 1. Extract the visual hierarchy (background tones, primary CTA color, badge/pill style,
-   typography contrast, and sharp vs. rounded corners) into ./tokens.json (WCAG AA >= 4.5:1).
+   typography contrast, and sharp vs. rounded corners) into ./tokens.json and verify
+   contrast with lint-email.mjs --tokens ./tokens.json.
 2. Capture the winning hook angles, objection handlers, and proof points in ./brand-dna.md.
-3. Build a matching Welcome #1 email starting from recipes/welcome-1.json, overriding
-   HERO-01, CPN-01, BRND-01, and BRND-02 copy so the email mirrors our top Meta ad angle
-   while staying within every block's manifest.json word-count limits.
-4. Compile to ./output/welcome-1-ad-matched.html and verify with lint-email.mjs.
+3. Build a matching Welcome #1 email using exact block IDs from blocks/manifest.json
+   (e.g., BAN-01, HDR-01, HERO-01, CPN-01, PROD-03, BRND-01, BRND-02, FTR-01), tailoring
+   the copy so the email mirrors our top Meta ad angle while staying within each block's
+   slot word-count limits.
+4. Compile to ./output/welcome-ad-matched.html and verify with lint-email.mjs.
 ```
 
 ---
@@ -73,52 +75,71 @@ Use Klaviyo MCP together with the email-design-system skill.
 
 ---
 
-## 4. Single Promo & Full-Flow Sprint Prompts
+## 4. Onboard From Figma via Figma MCP
 
-### 4A. Single Campaign / Flash Sale / Product Launch
+Have a Figma brand kit or email style guide? Pull exact design tokens directly from Figma into `tokens.json` so every modular block inherits your designer's system.
+
+```text
+Use Figma MCP together with the email-design-system skill on this Figma file:
+- Figma URL: [PASTE FIGMA STYLE GUIDE OR EMAIL BOARD URL]
+
+1. Inspect the color variables, typography styles, border radii, button styles, and
+   light/dark logos in the Figma file.
+2. Map them cleanly into ./tokens.json (matching tokens/default-tokens.json, with
+   email-safe fallback fonts and clean button/card radii) and write visual/copy rules
+   into ./brand-dna.md.
+3. Verify contrast with lint-email.mjs --tokens ./tokens.json.
+4. Compose a sample launch email from blocks/manifest.json using ./tokens.json, render
+   desktop/mobile/dark PNG previews with render-preview.mjs, and verify visual alignment.
+```
+
+---
+
+## 5. Compose Any Campaign or Flow From the 100 Modular Blocks
+
+### 5A. Single Campaign / Flash Sale / Product Launch
 ```text
 Use the email-design-system skill with ./tokens.json and ./brand-dna.md.
 
-Build a [BFCM Flash Sale / Product Launch / Restock] campaign for:
+Build a [Flash Sale / Product Launch / Restock] campaign for:
 - Offer / Angle: [e.g., 25% off sitewide + free travel pouch at $100+, ends Sunday 11:59 PM]
 - Featured SKUs (name, price, URL, image URL):
   1. [SKU 1]
   2. [SKU 2]
   3. [SKU 3]
 
-Start from recipes/bfcm-flash-sale.json (or select 6–9 blocks from blocks/manifest.json
-with alternating light/muted/dark surfaces). Respect every slot's max_words limit,
-keep total HTML well under 85 KB (Gmail clips at 102 KB), compile to
-./output/campaign.html + ./output/universal-blocks/, and run lint-email.mjs.
+Pick 6–9 exact block IDs from blocks/manifest.json (alternating light, muted, and dark
+surfaces for rhythm). Respect every slot's max_words limit, keep total HTML well under
+85 KB (Gmail clips at 102 KB), compile to ./output/campaign.html + ./output/universal-blocks/,
+and verify with lint-email.mjs.
 ```
 
-### 4B. Full 6-Flow Lifecycle Sprint (Turnkey Klaviyo Stack)
+### 5B. Core Klaviyo Lifecycle Flows Sprint
 ```text
-Use the email-design-system skill with ./tokens.json and ./brand-dna.md to generate
-our core 6-flow Klaviyo lifecycle suite in one sprint:
+Use the email-design-system skill with ./tokens.json and ./brand-dna.md to build our
+core Klaviyo lifecycle emails from the 100 blocks in blocks/manifest.json:
 
-1. Welcome #1 & #2           -> recipes/welcome-1.json, recipes/welcome-2.json
-2. Abandoned Checkout        -> recipes/abandoned-checkout.json
-3. Browse Abandonment        -> recipes/browse-abandonment.json
-4. Post-Purchase (Confirm + Review) -> recipes/post-purchase-confirm.json, recipes/post-purchase-review.json
-5. Replenishment Reorder     -> recipes/replenishment-reorder.json
-6. Churn Winback             -> recipes/winback-reactivation.json
+1. Welcome #1 (brand intro, offer, best sellers, us vs. them)
+2. Abandoned Checkout (DYN-01 dynamic cart + social proof + guarantee)
+3. Browse Abandonment (DYN-02 viewed product + comparison + FAQ)
+4. Post-Purchase Order & Shipping (DYN-04 order summary + DYN-06 shipping tracker)
+5. Replenishment / Subscription (DYN-05 reorder or SUB-01 upcoming refill)
+6. Churn Winback (SUB-03 reactivation + offer + preference/opt-down)
 
-For each recipe:
-- Copy into ./emails/<recipe>.json and tailor all copy overrides to our brand voice
-  and real product URLs/images (preserve all Klaviyo dynamic tags like
-  {{ event.extra.checkout_url }}, {{ event.Name }}, and {% coupon_code %}).
-- Compile to ./output/flows/<recipe>.html and export shared blocks to ./output/universal-blocks/.
-- Lint every compiled file with lint-email.mjs and report a summary table
-  (file, block count, KB size, Klaviyo regions, PASS/FAIL).
+For each email:
+- Save a clean ./emails/<flow>.json config with our brand voice and real product URLs/images
+  (preserving all Klaviyo dynamic tags like {{ event.extra.checkout_url }}, {{ event.Name }},
+  and {% coupon_code %}).
+- Compile to ./output/flows/<flow>.html and export shared blocks to ./output/universal-blocks/.
+- Lint every file with lint-email.mjs and report a summary table (file, blocks, KB, PASS/FAIL).
 ```
 
-### 4C. Pre-Send Dark Mode, Outlook & 102 KB Audit
+### 5C. Pre-Send Dark Mode, Outlook & 102 KB Audit
 ```text
 Run lint-email.mjs on every HTML file in ./output/ and check:
 1. Total file size is under 90 KB (safe margin below Gmail's 102 KB clip limit).
 2. Zero relative ./assets/placeholders/ URLs remain in production HTML.
-3. All Klaviyo dynamic variables, coupon tags, and {% unsubscribe %} compliance links
+3. All Klaviyo dynamic variables, coupon tags, and {% unsubscribe_link %} compliance links
    are intact and never nested inside duplicate <a> tags.
 4. Render desktop, mobile, and dark-mode previews with render-preview.mjs and flag any
    contrast, wrapping, or logo visibility issues before we push to Klaviyo.
@@ -126,37 +147,39 @@ Run lint-email.mjs on every HTML file in ./output/ and check:
 
 ---
 
-## 5. For Klaviyo Agencies (Multi-Client Architecture)
+## 6. For Klaviyo Agencies (Multi-Client Architecture)
 
-Running retention for 5–50 DTC clients? Keep one shared EDS engine and isolate every client's Brand DNA, flow configs, and compiled HTML under `brands/<client-slug>/`:
+Running retention for 5–50 DTC clients? Keep one shared EDS skill and isolate every client's Brand DNA, email configs, and compiled HTML under `brands/<client-slug>/`:
 
 ```text
 agency-email-workspace/
 ├── brands/
-│   ├── helix-labs/
+│   ├── client-alpha/
 │   │   ├── brand-dna.md          # Voice, offers, top SKUs, Klaviyo notes
-│   │   ├── tokens.json           # Client colors, fonts, logos, radii (WCAG AA)
-│   │   ├── emails/               # Client-customized recipe JSONs
+│   │   ├── tokens.json           # Client colors, fonts, logos, radii
+│   │   ├── emails/               # Client email config JSONs
 │   │   └── output/               # Compiled Hybrid HTML + universal-blocks/
-│   ├── verdant-apothecary/
+│   ├── client-beta/
 │   │   ├── brand-dna.md
 │   │   ├── tokens.json
 │   │   ├── emails/
 │   │   └── output/
-│   └── kestrel-carry/
+│   └── client-gamma/
 │       └── ...
 ```
 
 ### Build & Lint Any Client in One Line
 ```bash
-CLIENT="helix-labs"
-npm run build -- \
+CLIENT="client-alpha"
+node <SKILL_DIR>/scripts/build-email.mjs \
   --config "brands/$CLIENT/emails/abandoned-checkout.json" \
   --tokens "brands/$CLIENT/tokens.json" \
   --out "brands/$CLIENT/output/abandoned-checkout.html" \
   --universal-dir "brands/$CLIENT/output/universal-blocks/"
 
-npm run lint -- "brands/$CLIENT/output/abandoned-checkout.html"
+node <SKILL_DIR>/scripts/lint-email.mjs \
+  "brands/$CLIENT/output/abandoned-checkout.html" \
+  --tokens "brands/$CLIENT/tokens.json"
 ```
 
 ### Safe Per-Client Klaviyo API Push
@@ -164,13 +187,13 @@ Scope `KLAVIYO_API_KEY` inline per command (never store client private keys in g
 
 ```bash
 KLAVIYO_API_KEY="pk_client_private_key" \
-  npm run push:klaviyo -- \
+  node <SKILL_DIR>/scripts/push-klaviyo.mjs \
     "brands/$CLIENT/output/abandoned-checkout.html" \
     --mode hybrid \
     --name "EDS | Abandoned Checkout"
 
 KLAVIYO_API_KEY="pk_client_private_key" \
-  npm run push:klaviyo -- \
+  node <SKILL_DIR>/scripts/push-klaviyo.mjs \
     "brands/$CLIENT/output/universal-blocks/" \
     --mode universal
 ```
@@ -180,11 +203,11 @@ KLAVIYO_API_KEY="pk_client_private_key" \
 Onboard a new agency client using email-design-system:
 - Client slug: [client-slug]
 - Store URL: https://[client-domain].com
-- Starting theme inspiration: skills/email-design-system/themes/[closest-theme].json
+- Optional references: [Figma URL / Meta Ad Library URL / Klaviyo MCP]
 
 Create brands/[client-slug]/tokens.json and brands/[client-slug]/brand-dna.md,
-customize recipes/welcome-1.json, recipes/abandoned-checkout.json, and
-recipes/post-purchase-confirm.json into brands/[client-slug]/emails/, compile all
-three into brands/[client-slug]/output/ (plus universal-blocks/), and run
-lint-email.mjs on every output file.
+build Welcome #1, Abandoned Checkout, and Post-Purchase configs in
+brands/[client-slug]/emails/ using exact block IDs from blocks/manifest.json,
+compile all three into brands/[client-slug]/output/ (plus universal-blocks/),
+and verify every file with lint-email.mjs.
 ```

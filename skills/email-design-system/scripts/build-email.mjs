@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * build-email.mjs
- * Compiles any list of modular EDS blocks (--blocks HDR-01,HERO-01,... or --config recipe.json)
- * + tokens JSON (--tokens theme.json) into:
+ * Compiles any list of modular EDS blocks (--blocks HDR-01,HERO-01,... or --config email.json)
+ * + tokens JSON (--tokens tokens.json) into:
  *   1. Production Klaviyo Hybrid (USER_DRAGGABLE) HTML
  *   2. Optional local preview HTML (--preview)
  *   3. Optional standalone 1:1 Universal Content block files (--universal-dir)
@@ -212,8 +212,8 @@ function parseArgs(argv) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = parseArgs(process.argv.slice(2));
   if (!args.blocks && !args.config) {
-    console.error('Usage: node build-email.mjs --blocks HDR-01,HERO-01,PROD-03,FTR-01 [--title "..."] [--preheader "..."] [--tokens theme.json] [--out email.html] [--universal-dir dir] [--preview] [--asset-prefix URL]');
-    console.error('   or: node build-email.mjs --config recipes/welcome-1.json [--tokens themes/clinical-longevity.json] [--out email.html] [--universal-dir dir] [--preview]');
+    console.error('Usage: node build-email.mjs --blocks HDR-01,HERO-01,PROD-03,FTR-01 [--title "..."] [--preheader "..."] [--tokens tokens.json] [--out email.html] [--universal-dir dir] [--preview] [--asset-prefix URL]');
+    console.error('   or: node build-email.mjs --config email.json [--tokens tokens.json] [--out email.html] [--universal-dir dir] [--preview]');
     process.exit(1);
   }
 

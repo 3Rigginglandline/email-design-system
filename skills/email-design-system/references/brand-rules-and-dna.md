@@ -1,8 +1,6 @@
 # How to Bring Your Own Brand
 
-This repository gives you a **clean, neutral base system** of **100 modular email blocks across 16 categories**. Your brand's look and feel layers right on top through **two simple files**: `brand-dna.md` (your brand's voice, rules, and references) and `tokens.json` (your exact colors, fonts, spacing, and radii).
-
-You can also start immediately from any of the **5 WCAG-AA-verified starter themes** in `themes/` (`bw-base.json`, `clinical-longevity.json`, `botanical-skincare.json`, `bold-streetwear.json`, `luxury-carry.json`) and pair them with any turnkey flow in `recipes/`.
+This repository gives you a **clean, neutral base system** of **100 modular email blocks across 16 categories**. Your brand's look and feel layers right on top through **two simple files**: `brand-dna.md` (your brand's voice, rules, and references) and `tokens.json` (your exact colors, fonts, logos, spacing, and radii).
 
 ---
 
@@ -11,7 +9,7 @@ You can also start immediately from any of the **5 WCAG-AA-verified starter them
 ### 1. Gather 1–3 Brand Inputs
 You don't need a formal agency brand book. Any of these work:
 - **Your Store URL** (homepage + 1–2 product pages)
-- **A Brand Book or Figma Style Guide** (hex codes, fonts, logo PNGs)
+- **A Brand Book or Figma Style Guide** (hex codes, fonts, logo PNGs — or connect via Figma MCP)
 - **A Brand DNA Card** (copy [`tokens/brand-dna.template.md`](../tokens/brand-dna.template.md) and fill in the blanks)
 - **Visual Inspiration** (Meta Ad Library links, previous winning emails via Klaviyo MCP, or emails you love from Milled / Really Good Emails)
 
@@ -19,10 +17,10 @@ You don't need a formal agency brand book. Any of these work:
 
 ### 2. Ask Your AI Agent to Generate Your `tokens.json`
 Paste your inputs into Antigravity, Claude Code, Cursor, or Codex and say:
-> *"Use these brand references and the skill's `tokens/default-tokens.json` schema to create `./tokens.json` and `./brand-dna.md` for our brand, then verify WCAG AA contrast with the skill's `scripts/lint-email.mjs --tokens ./tokens.json`."*
+> *"Use these brand references and the skill's `tokens/default-tokens.json` schema to create `./tokens.json` and `./brand-dna.md` for our brand, then verify contrast with the skill's `scripts/lint-email.mjs --tokens ./tokens.json`."*
 
-### 3. Build Any Email or Flow Recipe With Your Brand Tokens
-Pass `--tokens ./tokens.json` (or `--tokens themes/<preset>.json`) when running the skill's `scripts/build-email.mjs` with either `--blocks ...` or `--config recipes/<flow>.json`. Every header, hero, product grid, comparison table, button, and footer automatically inherits your brand's colors, typography, logo swap, button shape, and spacing.
+### 3. Build Any Email With Your Brand Tokens
+Pass `--tokens ./tokens.json` when running the skill's `scripts/build-email.mjs` with `--blocks ...` (or `--config ./email.json`). Every header, hero, product grid, comparison table, button, and footer automatically inherits your brand's colors, typography, logo swap, button shape, and spacing.
 
 ---
 
@@ -36,7 +34,7 @@ Pass `--tokens ./tokens.json` (or `--tokens themes/<preset>.json`) when running 
 | **4. Layout & Rhythm** | `container_width`, `radius_card` | 600px desktop width; alternate `bg_surface`, `bg_muted`, and `bg_dark` bands so sections breathe. |
 | **5. Buttons & CTAs** | `accent_primary`, `accent_text`, `radius_button` | Pick one consistent style (`0px` sharp, `6px` clean, or `999px` pill) with ≥ 44px mobile tap height. |
 | **6. Logo Rules** | `brand.logo_light_url`, `logo_dark_url`, `logo_width` | Export at 2× display width (`300px` PNG shown at `150px`); protect dark logos for dark mode. |
-| **7. Color Palette** | `bg_canvas`, `bg_surface`, `bg_muted`, `bg_dark`, `text_primary`, `accent_highlight` | Keep body copy and buttons at ≥ 4.5:1 contrast (verified automatically by `scripts/lint-email.mjs --tokens`). |
+| **7. Color Palette** | `bg_canvas`, `bg_surface`, `bg_muted`, `bg_dark`, `text_primary`, `accent_highlight` | Keep body copy and buttons crisp and readable (verified automatically by `scripts/lint-email.mjs --tokens`). |
 | **8. Compliance Footer** | `footer.reason_text`, `nav_links`, `social_links` | Always keep Klaviyo's `<a href="{% unsubscribe_link %}">Unsubscribe</a>` (never nested inside another `<a>`) and `{{ organization.full_address }}`. |
 
 ---

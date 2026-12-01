@@ -8,7 +8,7 @@
     {
       "name": "email-design-system",
       "source": "./",
-      "description": "100 modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks across 16 categories, 10 flow recipes, 5 WCAG-AA Brand DNA themes, and 1:1 Universal Content export.",
+      "description": "100 modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks across 16 categories, Brand DNA onboarding, and 1:1 Universal Content export.",
       "version": "1.2.0"
     }
   ]

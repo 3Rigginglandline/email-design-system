@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Email Design System — 100 Modular Klaviyo Blocks &amp; 10 Full Flows (by FlowCandy)</title>
-  <meta name="description" content="Klaviyo drag-and-drop emails your designer won't hate. Explore 100 modular USER_DRAGGABLE email blocks and 10 turnkey Klaviyo flows across 5 live Brand DNA themes, then copy production HTML in one click." />
+  <title>Email Design System — 100 Modular Klaviyo Drag-and-Drop Blocks (by FlowCandy)</title>
+  <meta name="description" content="Email Design System — 100 Modular Klaviyo Drag-and-Drop Email Blocks. Bring your own Brand DNA." />
 
   <!-- Open Graph / Social Unfurl -->
-  <meta property="og:title" content="Email Design System — 100 Modular Klaviyo Blocks &amp; 10 Full Flows" />
-  <meta property="og:description" content="Klaviyo drag-and-drop emails your designer won't hate. Switch live between 5 DTC Brand DNA themes, preview Desktop/Mobile &amp; Dark Mode, and copy production Klaviyo HTML in 1 click." />
+  <meta property="og:title" content="Email Design System — 100 Modular Klaviyo Drag-and-Drop Blocks" />
+  <meta property="og:description" content="Email Design System — 100 Modular Klaviyo Drag-and-Drop Email Blocks. Bring your own Brand DNA." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://flowcandy.github.io/email-design-system/" />
   <meta property="og:image" content="https://flowcandy.github.io/email-design-system/assets/og-social.png" />
@@ -18,8 +18,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Email Design System — 100 Modular Klaviyo Blocks &amp; 10 Full Flows" />
-  <meta name="twitter:description" content="Explore 100 modular Klaviyo USER_DRAGGABLE blocks &amp; 10 complete lifecycle flows across 5 live Brand DNA themes. Copy production HTML in 1 click." />
+  <meta name="twitter:title" content="Email Design System — 100 Modular Klaviyo Drag-and-Drop Blocks" />
+  <meta name="twitter:description" content="Email Design System — 100 Modular Klaviyo Drag-and-Drop Email Blocks. Bring your own Brand DNA." />
   <meta name="twitter:image" content="https://flowcandy.github.io/email-design-system/assets/og-social.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111111'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='700' fill='%23ffffff'%3EE%3C/text%3E%3C/svg%3E" />
 
@@ -32,8 +32,6 @@
       --muted: #5a5853;
       --border: #e5e3dc;
       --border-strong: #d2cfc5;
-      --accent: #111111;
-      --accent-text: #ffffff;
       --radius: 12px;
       --shadow-sm: 0 1px 2px rgba(17, 17, 17, 0.04);
       --shadow-md: 0 8px 28px rgba(17, 17, 17, 0.08);
@@ -61,7 +59,7 @@
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      padding: 10px 24px;
+      padding: 12px 24px;
       position: sticky;
       top: 0;
       z-index: 40;
@@ -74,13 +72,13 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
@@ -93,14 +91,14 @@
     .brand h1 {
       margin: 0;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 19px;
+      font-size: 20px;
       font-weight: 400;
       letter-spacing: -0.01em;
       line-height: 1.15;
     }
 
     .brand-sub {
-      font-size: 10.5px;
+      font-size: 11px;
       font-weight: 600;
       letter-spacing: 0.05em;
       text-transform: uppercase;
@@ -108,11 +106,11 @@
     }
 
     .gh-link {
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--muted);
       text-decoration: none;
-      padding: 4px 9px;
+      padding: 4px 10px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--surface-subtle);
@@ -124,61 +122,11 @@
       border-color: var(--border-strong);
     }
 
-    /* Mode Switcher */
-    .mode-switch {
-      display: inline-flex;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 2px;
-      gap: 2px;
-    }
-
-    .mode-btn {
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      font-size: 12.5px;
-      font-weight: 700;
-      padding: 6px 11px;
-      border-radius: 7px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease;
-      white-space: nowrap;
-    }
-
-    .mode-btn:hover {
-      color: var(--ink);
-    }
-
-    .mode-btn.active {
-      background: var(--ink);
-      color: #ffffff;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .mode-count {
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 999px;
-      background: rgba(17, 17, 17, 0.08);
-      color: inherit;
-    }
-
-    .mode-btn.active .mode-count {
-      background: rgba(255, 255, 255, 0.2);
-      color: #ffffff;
-    }
-
     .controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
     }
 
     .segmented {
@@ -194,9 +142,9 @@
       border: 0;
       background: transparent;
       color: var(--muted);
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 600;
-      padding: 5px 9px;
+      padding: 5px 10px;
       border-radius: 6px;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -214,10 +162,10 @@
 
     .install-pill {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 11px;
+      font-size: 11.5px;
       background: var(--ink);
       color: #ffffff;
-      padding: 6px 10px;
+      padding: 7px 11px;
       border-radius: 8px;
       border: 0;
       cursor: pointer;
@@ -230,182 +178,6 @@
 
     .install-pill:hover { opacity: 0.9; }
     .install-pill:active { transform: translateY(1px); }
-
-    /* Live Brand DNA Bar */
-    .theme-bar {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 10px 24px;
-    }
-
-    .theme-bar-inner {
-      max-width: 1440px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .theme-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .bar-label {
-      font-size: 10.5px;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-right: 2px;
-      white-space: nowrap;
-    }
-
-    .preset-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .preset-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 6px 11px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface-subtle);
-      color: var(--ink);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .preset-pill:hover {
-      border-color: var(--border-strong);
-      background: #ffffff;
-    }
-
-    .preset-pill.active {
-      background: var(--ink);
-      color: #ffffff;
-      border-color: var(--ink);
-      box-shadow: 0 2px 8px rgba(17, 17, 17, 0.14);
-    }
-
-    .preset-swatch {
-      width: 11px;
-      height: 11px;
-      border-radius: 50%;
-      border: 1.5px solid rgba(0, 0, 0, 0.18);
-      flex-shrink: 0;
-    }
-
-    .preset-pill.active .preset-swatch {
-      border-color: rgba(255, 255, 255, 0.85);
-    }
-
-    /* Live Mini Token Overrides */
-    .token-overrides {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .override-control {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 9px;
-      border-radius: 8px;
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .color-picker-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      cursor: pointer;
-    }
-
-    .color-picker-input {
-      width: 22px;
-      height: 22px;
-      border: 1px solid var(--border-strong);
-      border-radius: 6px;
-      padding: 0;
-      background: transparent;
-      cursor: pointer;
-    }
-
-    .color-picker-input::-webkit-color-swatch-wrapper { padding: 1px; }
-    .color-picker-input::-webkit-color-swatch { border: 0; border-radius: 4px; }
-
-    .hex-readout {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.5px;
-      color: var(--ink);
-      min-width: 58px;
-      text-transform: uppercase;
-    }
-
-    .radius-pills {
-      display: inline-flex;
-      gap: 2px;
-      background: var(--bg);
-      border-radius: 6px;
-      padding: 2px;
-    }
-
-    .radius-btn {
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 5px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .radius-btn:hover { color: var(--ink); }
-    .radius-btn.active {
-      background: var(--ink);
-      color: #ffffff;
-    }
-
-    .reset-btn {
-      border: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--muted);
-      font-size: 11.5px;
-      font-weight: 600;
-      padding: 5px 9px;
-      border-radius: 7px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .reset-btn:hover:not(:disabled) {
-      color: var(--ink);
-      border-color: var(--ink);
-    }
-
-    .reset-btn:disabled {
-      opacity: 0.4;
-      cursor: default;
-    }
 
     /* Main Grid */
     main {
@@ -434,15 +206,14 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 14px;
-      max-height: calc(100vh - 134px);
+      max-height: calc(100vh - 96px);
       overflow-y: auto;
       position: sticky;
-      top: 72px;
+      top: 76px;
       box-shadow: var(--shadow-sm);
     }
 
     .search-wrap {
-      position: relative;
       margin-bottom: 10px;
     }
 
@@ -505,24 +276,9 @@
       font-weight: 700;
     }
 
-    .item-main {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      min-width: 0;
-    }
-
     .item-title {
-      overflow: hidden;
-      text-overflow: ellipsis;
       line-height: 1.3;
-    }
-
-    .item-sub {
-      font-size: 11px;
-      font-weight: 500;
-      color: var(--muted);
-      line-height: 1.3;
+      min-width: 0;
     }
 
     .item-id {
@@ -538,8 +294,8 @@
     }
 
     .item-btn.active .item-id {
-      background: var(--accent);
-      color: var(--accent-text);
+      background: var(--ink);
+      color: #ffffff;
     }
 
     .empty-state {
@@ -606,27 +362,9 @@
     }
 
     .badge.klaviyo {
-      background: var(--accent);
-      color: var(--accent-text);
-      border-color: var(--accent);
-    }
-
-    .badge.safe {
-      background: #ecfdf3;
-      color: #155724;
-      border-color: #b7e4c7;
-    }
-
-    .badge.warn {
-      background: #fff4e5;
-      color: #8a4b00;
-      border-color: #f5c98c;
-    }
-
-    .badge.export-type {
-      background: #eef2ff;
-      color: #1e3a8a;
-      border-color: #c7d2fe;
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
     }
 
     .actions {
@@ -642,9 +380,9 @@
       font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
-      border: 1px solid var(--accent);
-      background: var(--accent);
-      color: var(--accent-text);
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #ffffff;
       transition: opacity 0.15s ease, transform 0.1s ease;
       white-space: nowrap;
     }
@@ -663,46 +401,6 @@
       border-color: var(--ink);
     }
 
-    /* Flow Block Stack Strip */
-    .flow-stack-bar {
-      display: none;
-      padding: 11px 22px;
-      border-bottom: 1px solid var(--border);
-      background: var(--surface-subtle);
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .flow-stack-bar.visible {
-      display: flex;
-    }
-
-    .stack-chip {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--ink);
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .stack-chip:hover {
-      border-color: var(--accent);
-      background: var(--accent);
-      color: var(--accent-text);
-    }
-
-    .stack-arrow {
-      font-size: 11px;
-      color: var(--muted);
-      user-select: none;
-    }
-
     /* Email Canvas */
     .canvas-wrap {
       padding: 22px 20px 30px;
@@ -711,7 +409,7 @@
       flex-direction: column;
       align-items: center;
       gap: 12px;
-      min-height: 460px;
+      min-height: 440px;
       transition: background 0.2s ease;
     }
 
@@ -729,7 +427,7 @@
       gap: 8px;
       padding: 8px 14px;
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.88);
       border: 1px solid rgba(17, 17, 17, 0.08);
       font-size: 11.5px;
       color: var(--muted);
@@ -746,22 +444,13 @@
       color: #b8b5ad;
     }
 
-    .chrome-brand {
+    .chrome-label {
       font-weight: 700;
       color: var(--ink);
     }
 
-    .canvas-wrap.dark-preview .chrome-brand {
+    .canvas-wrap.dark-preview .chrome-label {
       color: #f5f4f0;
-    }
-
-    .chrome-dot {
-      display: inline-block;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      margin-right: 6px;
-      vertical-align: middle;
     }
 
     iframe#previewFrame {
@@ -770,7 +459,7 @@
       background: #ffffff;
       width: 620px;
       max-width: 100%;
-      height: 420px;
+      height: 400px;
       box-shadow: var(--shadow-md);
       transition: width 0.2s ease;
     }
@@ -799,7 +488,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 11px 14px;
+      padding: 10px 14px;
       margin-bottom: 16px;
       border-radius: 8px;
       background: #ffffff;
@@ -847,23 +536,6 @@
       border-radius: 6px;
     }
 
-    .cli-snippet {
-      display: none;
-      margin-top: 12px;
-      padding: 10px 12px;
-      border-radius: 8px;
-      background: #171716;
-      color: #f5f4f0;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px;
-      overflow-x: auto;
-      white-space: nowrap;
-    }
-
-    .cli-snippet.visible {
-      display: block;
-    }
-
     pre.code-box {
       display: none;
       margin: 14px 0 0;
@@ -890,20 +562,9 @@
       <div class="brand">
         <div class="brand-title-wrap">
           <h1>Email Design System</h1>
-          <span class="brand-sub" id="statsLabel">by FlowCandy · 100 Modular Blocks · 10 Full Flows · MIT</span>
+          <span class="brand-sub" id="statsLabel">by FlowCandy · 100 Modular Blocks · Bring Your Own Brand DNA · MIT</span>
         </div>
         <a class="gh-link" href="https://github.com/flowcandy/email-design-system" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-      </div>
-
-      <div class="mode-switch" role="tablist" aria-label="Playground Mode">
-        <button class="mode-btn active" id="modeBlocks" role="tab" aria-selected="true">
-          <span>Blocks</span>
-          <span class="mode-count" id="blocksCountBadge">100</span>
-        </button>
-        <button class="mode-btn" id="modeFlows" role="tab" aria-selected="false">
-          <span>Full Flows</span>
-          <span class="mode-count" id="flowsCountBadge">10</span>
-        </button>
       </div>
 
       <div class="controls">
@@ -920,38 +581,10 @@
     </div>
   </header>
 
-  <section class="theme-bar" aria-label="Live Brand Theme Switcher">
-    <div class="theme-bar-inner">
-      <div class="theme-group">
-        <span class="bar-label">Brand DNA</span>
-        <div class="preset-pills" id="themePresets"></div>
-      </div>
-
-      <div class="token-overrides">
-        <label class="override-control color-picker-wrap" title="Live override primary brand accent color">
-          <span>Accent</span>
-          <input class="color-picker-input" id="accentPicker" type="color" value="#111111" aria-label="Accent color" />
-          <span class="hex-readout" id="accentHex">#111111</span>
-        </label>
-
-        <div class="override-control">
-          <span>Radius</span>
-          <div class="radius-pills" role="group" aria-label="Button border radius">
-            <button class="radius-btn" data-radius="0px" id="radSharp" aria-pressed="false">Sharp 0px</button>
-            <button class="radius-btn active" data-radius="4px" id="radClean" aria-pressed="true">Clean 4px</button>
-            <button class="radius-btn" data-radius="999px" id="radPill" aria-pressed="false">Pill 999px</button>
-          </div>
-        </div>
-
-        <button class="reset-btn" id="resetOverridesBtn" disabled title="Reset custom accent &amp; radius overrides">Reset</button>
-      </div>
-    </div>
-  </section>
-
   <main>
     <aside>
       <div class="search-wrap">
-        <input class="search-box" id="searchInput" type="search" placeholder="Search 100 modular blocks..." aria-label="Filter items" />
+        <input class="search-box" id="searchInput" type="search" placeholder="Search 100 modular blocks..." aria-label="Search blocks" />
       </div>
       <div id="navList"></div>
     </aside>
@@ -964,31 +597,30 @@
           <div class="badges" id="itemBadges"></div>
         </div>
         <div class="actions">
-          <button class="btn secondary" id="copyLinkBtn" title="Copy direct deep-link URL">Copy Link</button>
+          <button class="btn secondary" id="copyLinkBtn" title="Copy direct block URL">Copy Link</button>
           <button class="btn secondary" id="toggleCodeBtn">View Klaviyo HTML</button>
-          <button class="btn" id="copyHtmlBtn">Copy Universal Content HTML</button>
+          <button class="btn" id="copyHtmlBtn">Copy Klaviyo HTML</button>
         </div>
       </div>
-
-      <div class="flow-stack-bar" id="flowStackBar" aria-label="Flow block stack"></div>
 
       <div class="canvas-wrap" id="canvasWrap">
         <div class="canvas-chrome" id="canvasChrome">
           <div>
-            <span class="chrome-dot" id="chromeDot"></span>
-            <span class="chrome-brand" id="chromeBrand">YOUR BRAND</span>
-            <span id="chromeMeta"> · B&amp;W Base</span>
+            <span class="chrome-label" id="chromeId">HERO-01</span>
+            <span id="chromeCategory"> · Heroes</span>
           </div>
           <div id="chromeViewport">Desktop 600px · Light Mode</div>
         </div>
-        <iframe id="previewFrame" title="Live Klaviyo email preview"></iframe>
+        <iframe id="previewFrame" title="Klaviyo block preview"></iframe>
       </div>
 
       <div class="details-bar">
-        <div class="export-callout" id="exportCallout"></div>
-        <h3 id="detailsHeading">Editable Slots &amp; Klaviyo Variables</h3>
+        <div class="export-callout">
+          <div><strong>Klaviyo Drag-and-Drop Ready</strong> — Neutral B&amp;W foundation block using <code>USER_DRAGGABLE</code> regions &amp; hosted placeholder URLs. Layer your own Brand DNA tokens or paste directly into Klaviyo.</div>
+          <span class="export-path">Klaviyo → Content → Universal Content</span>
+        </div>
+        <h3>Editable Slots &amp; Klaviyo Variables</h3>
         <div class="slot-list" id="slotList"></div>
-        <div class="cli-snippet" id="cliSnippet"></div>
         <pre class="code-box" id="codeBox"></pre>
       </div>
     </section>
@@ -1005,299 +637,19 @@
         return;
       }
 
-      const HOSTED_ASSET_PREFIX = DATA.asset_prefix || 'https://flowcandy.github.io/email-design-system/assets/placeholders/';
-      const LOCAL_PREVIEW_PREFIX = './assets/placeholders/';
-      const GMAIL_CLIP_LIMIT_BYTES = 102 * 1024;
-
-      // Curated showcase order for themes and lifecycle recipes
-      const THEME_ORDER = [
-        'bw-base',
-        'clinical-longevity',
-        'botanical-skincare',
-        'bold-streetwear',
-        'luxury-carry'
-      ];
-      const RECIPE_ORDER = [
-        'welcome-1',
-        'welcome-2',
-        'abandoned-checkout',
-        'browse-abandonment',
-        'post-purchase-confirm',
-        'post-purchase-review',
-        'replenishment-reorder',
-        'subscription-refill',
-        'bfcm-flash-sale',
-        'winback-reactivation'
-      ];
-
-      const THEMES = [...(DATA.themes || [])].sort((a, b) => {
-        const ia = THEME_ORDER.indexOf(a.id);
-        const ib = THEME_ORDER.indexOf(b.id);
-        if (ia !== -1 && ib !== -1) return ia - ib;
-        if (ia !== -1) return -1;
-        if (ib !== -1) return 1;
-        return a.name.localeCompare(b.name);
-      });
-
-      const RECIPES = [...(DATA.recipes || [])].sort((a, b) => {
-        const ia = RECIPE_ORDER.indexOf(a.id);
-        const ib = RECIPE_ORDER.indexOf(b.id);
-        if (ia !== -1 && ib !== -1) return ia - ib;
-        if (ia !== -1) return -1;
-        if (ib !== -1) return 1;
-        return a.name.localeCompare(b.name);
-      });
-
       const BLOCK_BY_ID = new Map(DATA.blocks.map((b) => [b.id, b]));
-      const RECIPE_BY_ID = new Map(RECIPES.map((r) => [r.id, r]));
-      const THEME_BY_ID = new Map(THEMES.map((t) => [t.id, t]));
-
-      // Default landing block: HERO-01 showcases typography, accent CTA, and button radius immediately
       const DEFAULT_BLOCK_ID = BLOCK_BY_ID.has('HERO-01') ? 'HERO-01' : DATA.blocks[0].id;
-      const DEFAULT_FLOW_ID = RECIPES.length ? RECIPES[0].id : null;
 
-      // Application State
-      let mode = 'blocks'; // 'blocks' | 'flows'
       let currentId = DEFAULT_BLOCK_ID;
-      let currentFlowId = DEFAULT_FLOW_ID;
-      let activeThemeId = THEMES[0] ? THEMES[0].id : 'bw-base';
-      let accentOverride = null;   // hex string or null
-      let radiusOverride = null;   // '0px' | '4px' | '999px' | null
-      let viewport = 'desktop';    // 'desktop' | 'mobile'
-      let colorMode = 'light';     // 'light' | 'dark'
+      let viewport = 'desktop'; // 'desktop' | 'mobile'
+      let colorMode = 'light';  // 'light' | 'dark'
       let query = '';
-      let lastCompiledKlaviyoHtml = '';
 
-      // ------------------------------------------------------------------
-      // Client-side Template Engine (1:1 mirror of scripts/build-email.mjs)
-      // ------------------------------------------------------------------
-      function deepMerge(base, override) {
-        if (!override || typeof override !== 'object') return base;
-        const out = Array.isArray(base) ? [...base] : { ...base };
-        for (const [k, v] of Object.entries(override)) {
-          if (
-            v &&
-            typeof v === 'object' &&
-            !Array.isArray(v) &&
-            base &&
-            typeof base[k] === 'object' &&
-            !Array.isArray(base[k])
-          ) {
-            out[k] = deepMerge(base[k], v);
-          } else {
-            out[k] = v;
-          }
-        }
-        return out;
-      }
+      document.getElementById('statsLabel').textContent =
+        `by FlowCandy · ${DATA.block_count} Modular Blocks · ${DATA.categories.length} Categories · MIT`;
+      document.getElementById('searchInput').placeholder =
+        `Search ${DATA.block_count} modular blocks...`;
 
-      function getByPath(obj, dotted) {
-        return dotted.split('.').reduce(
-          (acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined),
-          obj
-        );
-      }
-
-      function resolveConditionals(html, tokens, slotValues) {
-        const innerPattern = /\{\{#if\s+([a-zA-Z0-9_.]+)\}\}((?:(?!\{\{#if\b)[\s\S])*?)\{\{\/if\}\}/g;
-        let out = html;
-        let guard = 0;
-        while (innerPattern.test(out) && guard++ < 25) {
-          innerPattern.lastIndex = 0;
-          out = out.replace(innerPattern, function (_, expr, body) {
-            let val;
-            if (expr.startsWith('tokens.')) {
-              val = getByPath(tokens, expr.slice(7));
-            } else if (Object.prototype.hasOwnProperty.call(slotValues, expr)) {
-              val = slotValues[expr];
-            } else {
-              val = getByPath(tokens, expr);
-            }
-            const truthy = Array.isArray(val)
-              ? val.length > 0
-              : Boolean(val !== undefined && val !== null && String(val).trim() !== '');
-            const elseIdx = body.indexOf('{{else}}');
-            if (elseIdx !== -1) {
-              return truthy ? body.slice(0, elseIdx) : body.slice(elseIdx + 8);
-            }
-            return truthy ? body : '';
-          });
-        }
-        return out;
-      }
-
-      function renderTemplate(html, tokens, slotValues, options) {
-        const slots = slotValues || {};
-        const opts = options || {};
-        const previewMode = Boolean(opts.previewMode);
-        let assetPrefix = opts.assetPrefix !== undefined
-          ? String(opts.assetPrefix)
-          : (previewMode ? LOCAL_PREVIEW_PREFIX : HOSTED_ASSET_PREFIX);
-
-        if (assetPrefix && !assetPrefix.endsWith('/')) {
-          assetPrefix += '/';
-        }
-
-        let out = resolveConditionals(html, tokens, slots);
-
-        out = out.replace(/\{\{([a-zA-Z0-9_]+)\}\}/g, function (match, key) {
-          if (Object.prototype.hasOwnProperty.call(slots, key)) {
-            return String(slots[key]);
-          }
-          return match;
-        });
-
-        out = out.replace(/\{\{tokens\.([a-zA-Z0-9_.]+)\}\}/g, function (match, dotted) {
-          const val = getByPath(tokens, dotted);
-          return val !== undefined ? String(val) : match;
-        });
-
-        out = out.replace(/\|\s*default\s*:\s*tokens\.([a-zA-Z0-9_.]+)/g, function (match, dotted) {
-          const val = getByPath(tokens, dotted);
-          return val !== undefined ? `|default:'${val}'` : match;
-        });
-
-        if (assetPrefix) {
-          out = out.replace(/\.\/assets\/placeholders\//g, assetPrefix);
-        }
-
-        if (previewMode) {
-          const year = String(new Date().getFullYear());
-          out = out
-            .replace(/<!--\s*\{%\s*(?:for|endfor|if|elif|else|endif|with|endwith)\b[^%]*%\}\s*-->/gi, '')
-            .replace(/\{%\s*(?:for|endfor|if|elif|else|endif|with|endwith)\b[^%]*%\}/gi, '')
-            .replace(/\{\{\s*[^}]*?\|\s*default\s*:\s*'([^']*)'[^}]*\}\}/g, '$1')
-            .replace(/\{\{\s*[^}]*?\|\s*default\s*:\s*"([^"]*)"[^}]*\}\}/g, '$1')
-            .replace(/\{%\s*coupon_code\s+['"]([^'"]+)['"]\s*%\}/gi, '$1')
-            .replace(/\{%\s*unsubscribe\s+['"]([^'"]+)['"]\s*%\}/gi, '$1')
-            .replace(/\{%\s*unsubscribe\s*%\}/gi, 'Unsubscribe')
-            .replace(/\{%\s*unsubscribe_link\s*%\}/gi, '#unsubscribe')
-            .replace(/\{%\s*manage_preferences\s+['"]([^'"]+)['"]\s*%\}/gi, '$1')
-            .replace(/\{%\s*manage_preferences\s*%\}/gi, 'Manage Preferences')
-            .replace(/\{%\s*manage_preferences_link\s*%\}/gi, '#preferences')
-            .replace(/\{%\s*web_view_link\s*%\}/gi, '#web-view')
-            .replace(/\{%\s*update_property_link\s+['"][^'"]+['"]\s+['"][^'"]+['"]\s+['"]([^'"]+)['"]\s*%\}/gi, '$1')
-            .replace(/\{%\s*now\s+['"]Y['"]\s*%\}/gi, year)
-            .replace(/\{\{\s*organization\.name\s*\}\}/g, (tokens.brand && tokens.brand.name) || 'YOUR BRAND')
-            .replace(/\{\{\s*organization\.full_address\s*\}\}/g, '415 Howard St, Suite 200, San Francisco, CA 94105')
-            .replace(/\{\{\s*organization\.url\s*\}\}/g, (tokens.brand && tokens.brand.url) || 'https://yourstore.example')
-            .replace(/\{\{\s*organization\.email\s*\}\}/g, (tokens.brand && tokens.brand.support_email) || 'hello@yourstore.example')
-            .replace(/\{\{\s*organization\.[a-zA-Z0-9_]+\s*\}\}/g, (tokens.brand && tokens.brand.name) || 'YOUR BRAND')
-            .replace(/\{\{\s*first_name\s*\}\}/g, 'Alex')
-            .replace(/\{\{\s*current_year\s*\}\}/g, year);
-        }
-
-        return out;
-      }
-
-      function compileBlockClient(blockId, tokens, overrides, options) {
-        const meta = BLOCK_BY_ID.get(blockId);
-        if (!meta) return { meta: null, html: '' };
-        const slotDefaults = {};
-        for (const [slotKey, spec] of Object.entries(meta.slots || {})) {
-          if (spec && spec.default !== undefined) {
-            slotDefaults[slotKey] = spec.default;
-          }
-        }
-        const mergedSlots = { ...slotDefaults, ...(overrides || {}) };
-        const html = renderTemplate(meta.raw_html, tokens, mergedSlots, options);
-        return { meta, html };
-      }
-
-      function compileEmailClient(config, tokens, options) {
-        const compiledBlocks = [];
-        for (const entry of config.blocks || []) {
-          const id = typeof entry === 'string' ? entry : entry.id;
-          const overrides = typeof entry === 'string' ? {} : (entry.overrides || {});
-          const compiled = compileBlockClient(id, tokens, overrides, options);
-          if (compiled.meta) compiledBlocks.push(compiled);
-        }
-
-        const googleFontsLink = tokens.typography && tokens.typography.google_fonts_url
-          ? `<link rel="stylesheet" href="${tokens.typography.google_fonts_url}">`
-          : '';
-
-        const fullHtml = renderTemplate(
-          DATA.shell_html,
-          tokens,
-          {
-            email_title: config.email_title || config.name || tokens.brand.name,
-            preheader: config.preheader || tokens.brand.tagline || '',
-            google_fonts_link: googleFontsLink,
-            blocks_html: compiledBlocks.map((b) => b.html).join('\n')
-          },
-          options
-        );
-
-        return { fullHtml, compiledBlocks };
-      }
-
-      // ------------------------------------------------------------------
-      // Color Contrast & Active Token Resolution
-      // ------------------------------------------------------------------
-      function getContrastingTextColor(hex) {
-        const clean = String(hex || '').replace('#', '').trim();
-        if (!/^[0-9a-fA-F]{6}$/.test(clean)) return '#FFFFFF';
-        const r = parseInt(clean.slice(0, 2), 16) / 255;
-        const g = parseInt(clean.slice(2, 4), 16) / 255;
-        const b = parseInt(clean.slice(4, 6), 16) / 255;
-        const toLin = (c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
-        const lum = 0.2126 * toLin(r) + 0.7152 * toLin(g) + 0.0722 * toLin(b);
-        return lum > 0.36 ? '#111111' : '#FFFFFF';
-      }
-
-      function getActiveTheme() {
-        return THEME_BY_ID.get(activeThemeId) || THEMES[0];
-      }
-
-      function getActiveTokens() {
-        const themeObj = getActiveTheme();
-        const base = deepMerge(DATA.default_tokens, themeObj ? themeObj.tokens : {});
-        const override = {};
-        if (accentOverride) {
-          override.colors = {
-            accent_primary: accentOverride,
-            accent_highlight: accentOverride,
-            accent_text: getContrastingTextColor(accentOverride)
-          };
-        }
-        if (radiusOverride) {
-          override.layout = {
-            radius_button: radiusOverride
-          };
-        }
-        return deepMerge(base, override);
-      }
-
-      function applyColorModeToPreview(html, activeTokens) {
-        if (colorMode === 'dark') {
-          const btnBg = activeTokens.colors.accent_primary || '#111111';
-          const btnText = activeTokens.colors.accent_text || '#FFFFFF';
-          const darkStyle = `<style id="eds-live-dark-preview">
-            html, body, .dm-canvas { background-color: #0E0E0D !important; }
-            .dm-surface { background-color: #181816 !important; }
-            .dm-muted { background-color: #22221F !important; }
-            .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
-            .dm-border { border-color: #34332F !important; }
-            .dm-text { color: #F5F4F0 !important; }
-            .dm-sub { color: #C2BFB7 !important; }
-            .dm-btn { background-color: ${btnBg} !important; color: ${btnText} !important; border-color: #55544E !important; }
-            .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
-            .light-only { display: none !important; max-height: 0 !important; overflow: hidden !important; }
-            .dark-only { display: block !important; max-height: none !important; overflow: visible !important; }
-          </style>`;
-          return html.replace('</head>', darkStyle + '\n</head>');
-        }
-
-        // Prevent OS dark mode from leaking when playground is explicitly set to Light preview
-        return html
-          .replace(/@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)/gi, '@media (prefers-color-scheme: __eds_disabled__)')
-          .replace(/<meta\s+name="color-scheme"\s+content="light dark"\s*>/i, '<meta name="color-scheme" content="light">');
-      }
-
-      // ------------------------------------------------------------------
-      // Helpers & Clipboard
-      // ------------------------------------------------------------------
       function escapeHtml(str) {
         return String(str)
           .replace(/&/g, '&amp;')
@@ -1307,18 +659,12 @@
           .replace(/'/g, '&#39;');
       }
 
-      function byteLength(str) {
-        return new TextEncoder().encode(str).length;
-      }
-
       async function copyText(text) {
         if (navigator.clipboard && navigator.clipboard.writeText) {
           try {
             await navigator.clipboard.writeText(text);
             return true;
-          } catch (_) {
-            // Fall through to execCommand fallback
-          }
+          } catch (_) {}
         }
         const ta = document.createElement('textarea');
         ta.value = text;
@@ -1343,229 +689,98 @@
         }, duration || 1600);
       }
 
-      // ------------------------------------------------------------------
-      // Hash Routing (single top-level listener, zero leaks)
-      // Supports #<BLOCK-ID> and #flow:<recipe-id>
-      // ------------------------------------------------------------------
+      function getCurrentItem() {
+        return BLOCK_BY_ID.get(currentId) || DATA.blocks[0];
+      }
+
       function applyHash(rawHash) {
         const clean = String(rawHash || '').replace(/^#/, '').trim();
         if (!clean) return false;
-
-        if (clean.toLowerCase().startsWith('flow:')) {
-          const flowId = clean.slice(5).trim();
-          if (RECIPE_BY_ID.has(flowId)) {
-            mode = 'flows';
-            currentFlowId = flowId;
-            return true;
-          }
-          return false;
-        }
-
         if (BLOCK_BY_ID.has(clean)) {
-          mode = 'blocks';
           currentId = clean;
           return true;
         }
-
-        // Case-insensitive block ID fallback
         const upper = clean.toUpperCase();
         if (BLOCK_BY_ID.has(upper)) {
-          mode = 'blocks';
           currentId = upper;
           return true;
         }
-
         return false;
       }
 
-      function syncHash(newHash) {
-        const target = '#' + newHash;
+      function syncHash(blockId) {
+        const target = '#' + blockId;
         if (window.location.hash !== target) {
           window.location.hash = target;
         }
       }
 
-      // ------------------------------------------------------------------
-      // UI Rendering
-      // ------------------------------------------------------------------
-      function syncRootAccent(activeTokens) {
-        const root = document.documentElement;
-        root.style.setProperty('--accent', activeTokens.colors.accent_primary || '#111111');
-        root.style.setProperty('--accent-text', activeTokens.colors.accent_text || '#FFFFFF');
-      }
-
-      function renderThemeControls() {
-        const activeTheme = getActiveTheme();
-        const activeTokens = getActiveTokens();
-        syncRootAccent(activeTokens);
-
-        const presetsWrap = document.getElementById('themePresets');
-        presetsWrap.innerHTML = '';
-        for (const t of THEMES) {
-          const btn = document.createElement('button');
-          const isActive = t.id === activeTheme.id;
-          btn.className = 'preset-pill' + (isActive ? ' active' : '');
-          btn.setAttribute('aria-pressed', String(isActive));
-          btn.title = t.brand_name ? `${t.name} (${t.brand_name})` : t.name;
-
-          const swatch = document.createElement('span');
-          swatch.className = 'preset-swatch';
-          swatch.style.backgroundColor = (t.tokens && t.tokens.colors && t.tokens.colors.accent_primary) || '#111111';
-
-          const label = document.createElement('span');
-          label.textContent = t.name;
-
-          btn.appendChild(swatch);
-          btn.appendChild(label);
-          btn.addEventListener('click', function () {
-            activeThemeId = t.id;
-            accentOverride = null;
-            radiusOverride = null;
-            renderThemeControls();
-            renderStage();
-          });
-          presetsWrap.appendChild(btn);
+      function applyColorModeToPreview(html) {
+        if (colorMode === 'dark') {
+          const darkStyle = `<style id="eds-live-dark-preview">
+            html, body, .dm-canvas { background-color: #0E0E0D !important; }
+            .dm-surface { background-color: #181816 !important; }
+            .dm-muted { background-color: #22221F !important; }
+            .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
+            .dm-border { border-color: #34332F !important; }
+            .dm-text { color: #F5F4F0 !important; }
+            .dm-sub { color: #C2BFB7 !important; }
+            .dm-btn { background-color: #F5F4F0 !important; color: #111111 !important; border-color: #F5F4F0 !important; }
+            .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
+            .light-only { display: none !important; max-height: 0 !important; overflow: hidden !important; }
+            .dark-only { display: block !important; max-height: none !important; overflow: visible !important; }
+          </style>`;
+          return html.replace('</head>', darkStyle + '\n</head>');
         }
-
-        // Sync Accent Picker & Hex readout
-        const effectiveAccent = (activeTokens.colors.accent_primary || '#111111').toUpperCase();
-        const picker = document.getElementById('accentPicker');
-        if (/^#[0-9A-F]{6}$/.test(effectiveAccent)) {
-          picker.value = effectiveAccent.toLowerCase();
-        }
-        document.getElementById('accentHex').textContent = effectiveAccent;
-
-        // Sync Radius pills
-        const effectiveRadius = String(activeTokens.layout.radius_button || '4px');
-        document.querySelectorAll('.radius-btn').forEach(function (btn) {
-          const active = btn.dataset.radius === effectiveRadius;
-          btn.classList.toggle('active', active);
-          btn.setAttribute('aria-pressed', String(active));
-        });
-
-        // Reset button state
-        const hasOverride = Boolean(accentOverride || radiusOverride);
-        document.getElementById('resetOverridesBtn').disabled = !hasOverride;
-      }
-
-      function renderModeButtons() {
-        const isBlocks = mode === 'blocks';
-        const btnBlocks = document.getElementById('modeBlocks');
-        const btnFlows = document.getElementById('modeFlows');
-        btnBlocks.classList.toggle('active', isBlocks);
-        btnBlocks.setAttribute('aria-selected', String(isBlocks));
-        btnFlows.classList.toggle('active', !isBlocks);
-        btnFlows.setAttribute('aria-selected', String(!isBlocks));
-
-        const search = document.getElementById('searchInput');
-        search.placeholder = isBlocks
-          ? `Search ${DATA.block_count} modular blocks...`
-          : `Search ${RECIPES.length} full Klaviyo flows...`;
+        return html
+          .replace(/@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)/gi, '@media (prefers-color-scheme: __eds_disabled__)')
+          .replace(/<meta\s+name="color-scheme"\s+content="light dark"\s*>/i, '<meta name="color-scheme" content="light">');
       }
 
       function renderNav() {
         const container = document.getElementById('navList');
         container.innerHTML = '';
         const q = query.trim().toLowerCase();
+        let totalMatched = 0;
 
-        if (mode === 'blocks') {
-          let totalMatched = 0;
-          for (const cat of DATA.categories) {
-            const items = DATA.blocks.filter(function (b) {
-              if (b.category !== cat) return false;
-              if (!q) return true;
-              return (
-                b.name.toLowerCase().includes(q) ||
-                b.id.toLowerCase().includes(q) ||
-                b.description.toLowerCase().includes(q) ||
-                b.category.toLowerCase().includes(q)
-              );
-            });
-            if (!items.length) continue;
-            totalMatched += items.length;
+        for (const cat of DATA.categories) {
+          const items = DATA.blocks.filter(function (b) {
+            if (b.category !== cat) return false;
+            if (!q) return true;
+            return (
+              b.name.toLowerCase().includes(q) ||
+              b.id.toLowerCase().includes(q) ||
+              b.description.toLowerCase().includes(q) ||
+              b.category.toLowerCase().includes(q)
+            );
+          });
+          if (!items.length) continue;
+          totalMatched += items.length;
 
-            const lbl = document.createElement('div');
-            lbl.className = 'cat-label';
-            lbl.innerHTML = `<span>${escapeHtml(cat)}</span><span>${items.length}</span>`;
-            container.appendChild(lbl);
-
-            for (const b of items) {
-              const btn = document.createElement('button');
-              btn.className = 'item-btn' + (b.id === currentId ? ' active' : '');
-              btn.dataset.itemId = b.id;
-              btn.innerHTML = `
-                <span class="item-main">
-                  <span class="item-title">${escapeHtml(b.name)}</span>
-                </span>
-                <span class="item-id">${escapeHtml(b.id)}</span>
-              `;
-              btn.addEventListener('click', function () {
-                currentId = b.id;
-                mode = 'blocks';
-                syncHash(b.id);
-                renderAll();
-              });
-              container.appendChild(btn);
-            }
-          }
-
-          if (!totalMatched) {
-            const empty = document.createElement('div');
-            empty.className = 'empty-state';
-            empty.textContent = 'No blocks match your search.';
-            container.appendChild(empty);
-          }
-          return;
-        }
-
-        // Full Flows mode
-        const matchedFlows = RECIPES.filter(function (r) {
-          if (!q) return true;
-          const blockIds = (r.blocks || []).map((e) => (typeof e === 'string' ? e : e.id)).join(' ').toLowerCase();
-          return (
-            r.name.toLowerCase().includes(q) ||
-            r.id.toLowerCase().includes(q) ||
-            r.category.toLowerCase().includes(q) ||
-            r.description.toLowerCase().includes(q) ||
-            blockIds.includes(q)
-          );
-        });
-
-        if (!matchedFlows.length) {
-          const empty = document.createElement('div');
-          empty.className = 'empty-state';
-          empty.textContent = 'No flows match your search.';
-          container.appendChild(empty);
-          return;
-        }
-
-        const flowCategories = [...new Set(matchedFlows.map((r) => r.category))];
-        for (const cat of flowCategories) {
-          const items = matchedFlows.filter((r) => r.category === cat);
           const lbl = document.createElement('div');
           lbl.className = 'cat-label';
           lbl.innerHTML = `<span>${escapeHtml(cat)}</span><span>${items.length}</span>`;
           container.appendChild(lbl);
 
-          for (const r of items) {
+          for (const b of items) {
             const btn = document.createElement('button');
-            btn.className = 'item-btn' + (r.id === currentFlowId ? ' active' : '');
-            btn.dataset.flowId = r.id;
-            btn.innerHTML = `
-              <span class="item-main">
-                <span class="item-title">${escapeHtml(r.name)}</span>
-                <span class="item-sub">${escapeHtml(r.id)}</span>
-              </span>
-              <span class="item-id">${r.block_count} blk</span>
-            `;
+            btn.className = 'item-btn' + (b.id === currentId ? ' active' : '');
+            btn.dataset.itemId = b.id;
+            btn.innerHTML = `<span class="item-title">${escapeHtml(b.name)}</span><span class="item-id">${escapeHtml(b.id)}</span>`;
             btn.addEventListener('click', function () {
-              currentFlowId = r.id;
-              mode = 'flows';
-              syncHash('flow:' + r.id);
-              renderAll();
+              currentId = b.id;
+              syncHash(b.id);
+              renderAll(false);
             });
             container.appendChild(btn);
           }
+        }
+
+        if (!totalMatched) {
+          const empty = document.createElement('div');
+          empty.className = 'empty-state';
+          empty.textContent = 'No blocks match your search.';
+          container.appendChild(empty);
         }
       }
 
@@ -1579,201 +794,40 @@
             doc.body.scrollHeight || 0,
             table ? table.offsetHeight + 24 : 0
           );
-          frame.style.height = Math.max(260, Math.min(contentHeight + 24, 9000)) + 'px';
+          frame.style.height = Math.max(240, Math.min(contentHeight + 24, 2400)) + 'px';
         } catch (_) {}
       }
 
       function renderStage() {
-        const activeTheme = getActiveTheme();
-        const activeTokens = getActiveTokens();
+        const item = getCurrentItem();
+        currentId = item.id;
+
+        document.getElementById('itemTitle').textContent = item.name;
+        document.getElementById('itemDesc').textContent = `${item.klaviyo_name} — ${item.description}`;
+        document.getElementById('itemBadges').innerHTML = `
+          <span class="badge klaviyo">${escapeHtml(item.id)}</span>
+          <span class="badge">${escapeHtml(item.category)}</span>
+          <span class="badge">${(item.byte_size / 1024).toFixed(1)} KB</span>
+          <span class="badge">Klaviyo USER_DRAGGABLE</span>
+          ${item.supports_dynamic_data ? '<span class="badge">Dynamic Klaviyo Tags</span>' : ''}
+        `;
+
         const frame = document.getElementById('previewFrame');
         const canvasWrap = document.getElementById('canvasWrap');
         const canvasChrome = document.getElementById('canvasChrome');
-        const flowStackBar = document.getElementById('flowStackBar');
-        const cliSnippet = document.getElementById('cliSnippet');
-        const copyBtn = document.getElementById('copyHtmlBtn');
-        const exportCallout = document.getElementById('exportCallout');
 
         frame.className = viewport === 'mobile' ? 'mobile' : '';
         canvasChrome.className = 'canvas-chrome' + (viewport === 'mobile' ? ' mobile' : '');
         canvasWrap.className = 'canvas-wrap' + (colorMode === 'dark' ? ' dark-preview' : '');
 
-        document.getElementById('chromeDot').style.backgroundColor = activeTokens.colors.accent_primary || '#111111';
-        document.getElementById('chromeBrand').textContent = activeTokens.brand.name || 'YOUR BRAND';
-        document.getElementById('chromeMeta').textContent =
-          ` · ${activeTheme.name}` +
-          (accentOverride || radiusOverride ? ' (Customized)' : '');
+        document.getElementById('chromeId').textContent = item.id;
+        document.getElementById('chromeCategory').textContent = ` · ${item.category}`;
         document.getElementById('chromeViewport').textContent =
           `${viewport === 'mobile' ? 'Mobile 375px' : 'Desktop 600px'} · ${colorMode === 'dark' ? 'Dark Mode' : 'Light Mode'}`;
 
-        let previewDocHtml = '';
-
-        if (mode === 'blocks') {
-          const item = BLOCK_BY_ID.get(currentId) || DATA.blocks[0];
-          currentId = item.id;
-
-          // Live compile preview & Universal Content Klaviyo HTML
-          const previewCompiled = compileEmailClient(
-            {
-              name: item.name,
-              email_title: item.klaviyo_name,
-              preheader: item.description,
-              blocks: [item.id]
-            },
-            activeTokens,
-            { previewMode: true, assetPrefix: LOCAL_PREVIEW_PREFIX }
-          );
-          previewDocHtml = applyColorModeToPreview(previewCompiled.fullHtml, activeTokens);
-
-          const klaviyoCompiled = compileBlockClient(
-            item.id,
-            activeTokens,
-            {},
-            { previewMode: false, assetPrefix: HOSTED_ASSET_PREFIX }
-          );
-          const containerW = (activeTokens.layout && activeTokens.layout.container_width) || 600;
-          lastCompiledKlaviyoHtml =
-            `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width: ${containerW}px; margin: 0 auto;">\n` +
-            `${klaviyoCompiled.html}\n</table>`;
-          const kb = (byteLength(lastCompiledKlaviyoHtml) / 1024).toFixed(1);
-
-          document.getElementById('itemTitle').textContent = item.name;
-          document.getElementById('itemDesc').textContent = `${item.klaviyo_name} — ${item.description}`;
-          document.getElementById('itemBadges').innerHTML = `
-            <span class="badge klaviyo">${escapeHtml(item.id)}</span>
-            <span class="badge">${escapeHtml(item.category)}</span>
-            <span class="badge">${kb} KB</span>
-            <span class="badge export-type">Universal Content Block</span>
-            <span class="badge">Klaviyo USER_DRAGGABLE</span>
-            ${item.supports_dynamic_data ? '<span class="badge">Dynamic Klaviyo Tags</span>' : ''}
-          `;
-
-          copyBtn.dataset.origLabel = 'Copy Universal Content HTML';
-          copyBtn.textContent = 'Copy Universal Content HTML';
-          copyBtn.title = 'Copies live-themed Universal Content block with hosted GitHub Pages placeholder URLs';
-
-          flowStackBar.classList.remove('visible');
-          flowStackBar.innerHTML = '';
-
-          exportCallout.innerHTML = `
-            <div><strong>Universal Content Block</strong> — Paste into Klaviyo to reuse this block across any drag-and-drop email (current Brand DNA &amp; hosted placeholder URLs baked in).</div>
-            <span class="export-path">Klaviyo → Content → Universal Content</span>
-          `;
-
-          document.getElementById('detailsHeading').textContent = 'Editable Slots & Klaviyo Variables';
-          const chips = Object.entries(item.slots || {}).map(function ([k, v]) {
-            const limit = v && v.max_words ? `max ${v.max_words}w` : ((v && (v.aspect || v.type)) || 'slot');
-            return `<span class="slot-chip">${escapeHtml(k)} (${escapeHtml(limit)})</span>`;
-          });
-          for (const v of (item.dynamic_vars || [])) {
-            chips.push(`<span class="slot-chip">${escapeHtml(v)}</span>`);
-          }
-          document.getElementById('slotList').innerHTML = chips.length
-            ? chips.join('')
-            : '<span class="slot-chip">Token-driven block</span>';
-
-          cliSnippet.classList.remove('visible');
-          cliSnippet.textContent = '';
-        } else {
-          // Full Flows Mode
-          const recipe = RECIPE_BY_ID.get(currentFlowId) || RECIPES[0];
-          if (!recipe) {
-            mode = 'blocks';
-            renderAll();
-            return;
-          }
-          currentFlowId = recipe.id;
-
-          const previewCompiled = compileEmailClient(
-            {
-              name: recipe.name,
-              email_title: recipe.email_title,
-              preheader: recipe.preheader,
-              blocks: recipe.blocks
-            },
-            activeTokens,
-            { previewMode: true, assetPrefix: LOCAL_PREVIEW_PREFIX }
-          );
-          previewDocHtml = applyColorModeToPreview(previewCompiled.fullHtml, activeTokens);
-
-          const klaviyoCompiled = compileEmailClient(
-            {
-              name: recipe.name,
-              email_title: recipe.email_title,
-              preheader: recipe.preheader,
-              blocks: recipe.blocks
-            },
-            activeTokens,
-            { previewMode: false, assetPrefix: HOSTED_ASSET_PREFIX }
-          );
-          lastCompiledKlaviyoHtml = klaviyoCompiled.fullHtml;
-
-          const totalBytes = byteLength(lastCompiledKlaviyoHtml);
-          const kb = (totalBytes / 1024).toFixed(1);
-          const gmailSafe = totalBytes < GMAIL_CLIP_LIMIT_BYTES;
-
-          document.getElementById('itemTitle').textContent = recipe.name;
-          document.getElementById('itemDesc').textContent = recipe.description || recipe.preheader || '';
-          document.getElementById('itemBadges').innerHTML = `
-            <span class="badge klaviyo">FLOW: ${escapeHtml(recipe.id)}</span>
-            <span class="badge">${escapeHtml(recipe.category)}</span>
-            <span class="badge">${recipe.block_count} Blocks Stacked</span>
-            <span class="badge ${gmailSafe ? 'safe' : 'warn'}">${kb} KB / 102 KB Gmail ${gmailSafe ? 'Safe ✓' : 'Near Clip'}</span>
-            <span class="badge export-type">Full Hybrid Template</span>
-            <span class="badge">Klaviyo USER_DRAGGABLE</span>
-          `;
-
-          copyBtn.dataset.origLabel = 'Copy Full Hybrid Template HTML';
-          copyBtn.textContent = 'Copy Full Hybrid Template HTML';
-          copyBtn.title = 'Copies complete live-themed Klaviyo Hybrid HTML for Content → Templates → Import';
-
-          // Render clickable block stack strip
-          flowStackBar.classList.add('visible');
-          flowStackBar.innerHTML = '<span class="bar-label">Block Stack</span>';
-          (recipe.blocks || []).forEach(function (entry, idx) {
-            const bId = typeof entry === 'string' ? entry : entry.id;
-            const bMeta = BLOCK_BY_ID.get(bId);
-            if (idx > 0) {
-              const arrow = document.createElement('span');
-              arrow.className = 'stack-arrow';
-              arrow.textContent = '→';
-              flowStackBar.appendChild(arrow);
-            }
-            const chip = document.createElement('button');
-            chip.className = 'stack-chip';
-            chip.textContent = bId;
-            chip.title = bMeta ? `Inspect ${bId}: ${bMeta.name}` : `Inspect ${bId}`;
-            chip.addEventListener('click', function () {
-              mode = 'blocks';
-              currentId = bId;
-              syncHash(bId);
-              renderAll(true);
-            });
-            flowStackBar.appendChild(chip);
-          });
-
-          exportCallout.innerHTML = `
-            <div><strong>Full Hybrid Template</strong> — Import as a complete drag-and-drop email in Klaviyo (all ${recipe.block_count} blocks, current Brand DNA, dark-mode shell &amp; hosted placeholder URLs included).</div>
-            <span class="export-path">Klaviyo → Content → Templates → Import</span>
-          `;
-
-          document.getElementById('detailsHeading').textContent = `Recipe Composition (${recipe.block_count} Modular Blocks) & CLI Command`;
-          document.getElementById('slotList').innerHTML = (recipe.blocks || []).map(function (entry) {
-            const bId = typeof entry === 'string' ? entry : entry.id;
-            const bMeta = BLOCK_BY_ID.get(bId);
-            return `<span class="slot-chip">${escapeHtml(bId)}${bMeta ? ' · ' + escapeHtml(bMeta.name) : ''}</span>`;
-          }).join('');
-
-          cliSnippet.classList.add('visible');
-          cliSnippet.textContent = `node scripts/build-email.mjs --config recipes/${recipe.id}.json --tokens themes/${activeTheme.id}.json --out dist/${recipe.id}.html`;
-        }
-
-        document.getElementById('codeBox').textContent = lastCompiledKlaviyoHtml;
-
         frame.onload = function () {
           resizeIframe(frame);
-          // Re-measure once images/webfonts inside iframe finish loading
-          setTimeout(function () { resizeIframe(frame); }, 180);
+          setTimeout(function () { resizeIframe(frame); }, 150);
           try {
             const imgs = frame.contentDocument.querySelectorAll('img');
             imgs.forEach(function (img) {
@@ -1784,12 +838,22 @@
             });
           } catch (_) {}
         };
-        frame.srcdoc = previewDocHtml;
+        frame.srcdoc = applyColorModeToPreview(item.preview_html);
+
+        const chips = Object.entries(item.slots || {}).map(function ([k, v]) {
+          const limit = v && v.max_words ? `max ${v.max_words}w` : ((v && (v.aspect || v.type)) || 'slot');
+          return `<span class="slot-chip">${escapeHtml(k)} (${escapeHtml(limit)})</span>`;
+        });
+        for (const v of (item.dynamic_vars || [])) {
+          chips.push(`<span class="slot-chip">${escapeHtml(v)}</span>`);
+        }
+        document.getElementById('slotList').innerHTML = chips.length
+          ? chips.join('')
+          : '<span class="slot-chip">Token-driven block</span>';
+        document.getElementById('codeBox').textContent = item.klaviyo_html;
       }
 
       function renderAll(scrollNavToActive) {
-        renderModeButtons();
-        renderThemeControls();
         renderNav();
         renderStage();
         if (scrollNavToActive) {
@@ -1800,33 +864,7 @@
         }
       }
 
-      // ------------------------------------------------------------------
-      // Static Header / Control Bindings (bound exactly once)
-      // ------------------------------------------------------------------
-      document.getElementById('statsLabel').textContent =
-        `by FlowCandy · ${DATA.block_count} Blocks · ${RECIPES.length} Flows · MIT`;
-      document.getElementById('blocksCountBadge').textContent = String(DATA.block_count);
-      document.getElementById('flowsCountBadge').textContent = String(RECIPES.length);
-
-      document.getElementById('modeBlocks').addEventListener('click', function () {
-        if (mode === 'blocks') return;
-        mode = 'blocks';
-        query = '';
-        document.getElementById('searchInput').value = '';
-        syncHash(currentId);
-        renderAll();
-      });
-
-      document.getElementById('modeFlows').addEventListener('click', function () {
-        if (mode === 'flows' || !RECIPES.length) return;
-        mode = 'flows';
-        query = '';
-        document.getElementById('searchInput').value = '';
-        if (!currentFlowId) currentFlowId = RECIPES[0].id;
-        syncHash('flow:' + currentFlowId);
-        renderAll();
-      });
-
+      // Control bindings (bound once)
       document.getElementById('vpDesktop').addEventListener('click', function () {
         viewport = 'desktop';
         document.getElementById('vpDesktop').classList.add('active');
@@ -1863,27 +901,6 @@
         renderStage();
       });
 
-      document.getElementById('accentPicker').addEventListener('input', function (e) {
-        accentOverride = e.target.value.toUpperCase();
-        renderThemeControls();
-        renderStage();
-      });
-
-      document.querySelectorAll('.radius-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          radiusOverride = btn.dataset.radius;
-          renderThemeControls();
-          renderStage();
-        });
-      });
-
-      document.getElementById('resetOverridesBtn').addEventListener('click', function () {
-        accentOverride = null;
-        radiusOverride = null;
-        renderThemeControls();
-        renderStage();
-      });
-
       document.getElementById('searchInput').addEventListener('input', function (e) {
         query = e.target.value;
         renderNav();
@@ -1899,18 +916,12 @@
       });
 
       document.getElementById('copyHtmlBtn').addEventListener('click', async function () {
-        const ok = await copyText(lastCompiledKlaviyoHtml);
-        if (ok) {
-          flashButton(
-            this,
-            mode === 'blocks' ? 'Copied Universal Content!' : 'Copied Hybrid Template!',
-            1800
-          );
-        }
+        const ok = await copyText(getCurrentItem().klaviyo_html);
+        if (ok) flashButton(this, 'Copied Klaviyo HTML!', 1600);
       });
 
       document.getElementById('copyLinkBtn').addEventListener('click', async function () {
-        const hash = mode === 'blocks' ? '#' + currentId : '#flow:' + currentFlowId;
+        const hash = '#' + currentId;
         const url = window.location.origin && window.location.origin !== 'null'
           ? window.location.origin + window.location.pathname + hash
           : window.location.href.split('#')[0] + hash;
@@ -1919,12 +930,11 @@
       });
 
       document.getElementById('copyInstall').addEventListener('click', async function () {
-        const cmd = 'npx skills add flowcandy/email-design-system';
-        const ok = await copyText(cmd);
+        const ok = await copyText('npx skills add flowcandy/email-design-system');
         if (ok) flashButton(this, 'Copied install command!', 1600);
       });
 
-      // Single top-level hashchange listener (P0 leak fix — uses currentId & currentFlowId)
+      // Single top-level hashchange listener (zero leaks)
       window.addEventListener('hashchange', function () {
         if (applyHash(window.location.hash)) {
           renderAll(true);
@@ -1939,7 +949,6 @@
         }
       });
 
-      // Initial boot
       applyHash(window.location.hash);
       renderAll(true);
     })();
