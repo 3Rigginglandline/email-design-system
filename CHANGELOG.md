@@ -2,6 +2,21 @@
 
 All notable changes to `heywillevans/email-design-system` are documented in this file.
 
+## [1.3.0] - 2026-12-01
+
+### Added
+- **Native Klaviyo Drag-and-Drop API Support (`push-klaviyo.mjs`, revision `2026-10-15`):**
+  - `--mode native-template` (`editor_type: "SYSTEM_DRAGGABLE"` + `--save-html` for automated post-push Desktop/Mobile QA) so templates open directly in Klaviyo's Visual Drag-and-Drop Editor from *Content → Templates*.
+  - `--mode native-section` (`content_type: "section"` Universal Content) for true drag-and-drop reusable sections with click-editable text, image, button, and multi-column blocks.
+  - `--upload-image <file>` (`POST /api/image-upload/`) to upload brand logos (2× PNG) and product photography to Klaviyo CDN and return `{ asset_id, image_url }`.
+  - `--prefix "<Brand> | "` multi-client naming support and explicit guard against accidentally passing a 6-character Public Site ID instead of a Private API Key (`pk_...`).
+- **Battle-Tested Reference Specs (`references/klaviyo-native-drag-and-drop-spec.md` & `references/figma-eds-spec.md`):**
+  - Documents exact Klaviyo `2026-10-15` rules: `content_color_type: "section"` + `content_color` for clean 600px desktop framing (avoiding full-viewport stretched bands), mandatory `asset_id` + `src` on static image blocks, all 8 required `SYSTEM_DRAGGABLE` style entries, native `2-columns-33%-67%` rows instead of sanitized nested `<table>` hacks inside text blocks (`DYN-01`), mobile-safe single-line pills (`white-space: nowrap`, ≤26 chars), fluid `<div>` coupon boxes (`CPN-01`), mobile vertical card stacking gaps (`REV-02`, `BRND-01`, `RET-02`), and Light Mode visual parity.
+  - Documents Figma EDS staging best practices: `whoami` Full-seat/Pro preflight, 4-page Pro layout with Light/Dark variable modes, calling `resize()` before `textAutoResize = 'HEIGHT'` to prevent 20px text clipping, and clearing default `#FFFFFF` fills on nested `createAutoLayout()` helper frames.
+
+### Fixed
+- **`push-klaviyo.mjs` (`--mode universal`):** Added required `display_options: { show_on: "all" }` inside `definition.data` for `HTMLBlockData` so raw HTML Universal Content pushes no longer fail with HTTP 400 on modern Klaviyo API revisions.
+
 ## [1.2.0] - 2026-12-01
 
 ### Added

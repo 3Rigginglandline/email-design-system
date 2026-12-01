@@ -4,12 +4,16 @@ This guide documents the exact technical patterns used across `heywillevans/emai
 
 ---
 
-## 1. How Klaviyo Hybrid Templates Work
+## 1. How Klaviyo Templates Work (`SYSTEM_DRAGGABLE` vs `USER_DRAGGABLE`)
+
+> **Preferred for Klaviyo API pushes:** As of Klaviyo API revision `2026-10-15`, Klaviyo natively supports creating **`SYSTEM_DRAGGABLE`** visual drag-and-drop templates and **`content_type: "section"`** Universal Content via API! See [`klaviyo-native-drag-and-drop-spec.md`](./klaviyo-native-drag-and-drop-spec.md) for the native drag-and-drop spec.
 
 Klaviyo supports three template `editor_type` values in its Templates API (`POST /api/templates/`):
-- `CODE` — Pure custom HTML (marketers cannot drag-and-drop or visually edit).
-- `SYSTEM_DRAGGABLE` — Klaviyo's closed internal JSON format (not publicly documented for third-party generation).
-- **`USER_DRAGGABLE` (Hybrid)** — Custom email-safe HTML structure containing designated **drag-and-drop regions** (`data-klaviyo-region="true"`) and **editable blocks** (`klaviyo-block`). **This is our canonical output format.**
+- **`SYSTEM_DRAGGABLE` (Native Drag-and-Drop — Preferred for API Push)** — Native JSON `definition` (`body.sections` + 8 `styles`) that opens **directly in Klaviyo's Visual Drag-and-Drop Editor** from *Content → Templates*.
+- **`USER_DRAGGABLE` (Hybrid HTML — Manual Import / Legacy)** — Custom email-safe HTML structure containing designated **drag-and-drop regions** (`data-klaviyo-region="true"`) and **editable blocks** (`klaviyo-block`). Note: opening a `USER_DRAGGABLE` template directly from *Content → Templates* opens in Klaviyo's split HTML code editor; drag-and-drop activates once selected inside a Campaign or Flow.
+- **`CODE`** — Pure custom HTML (marketers cannot drag-and-drop or visually edit).
+
+*(Note on HTML Universal Content: when pushing raw `type: "html"` blocks to `POST /api/template-universal-content/`, Klaviyo requires `display_options: { show_on: "all" }` inside `definition.data`, handled automatically by `scripts/push-klaviyo.mjs --mode universal`.)*
 
 ### Required Region Markup
 Every editable section must sit directly on a `<td>` inside a `<tr>` with an explicit pixel width matching its container:
