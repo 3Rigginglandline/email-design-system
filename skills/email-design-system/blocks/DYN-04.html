@@ -4,37 +4,57 @@
     <div class="klaviyo-block klaviyo-text-block">
       <p class="dm-sub" style="margin: 0 0 6px 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{tokens.colors.text_muted}};">{{eyebrow}} &middot; #{{ event.extra.order_number|default:'10482' }}</p>
       <h2 class="dm-text" style="margin: 0 0 18px 0; font-family: {{tokens.typography.font_display}}; font-size: 24px; font-weight: 400; color: {{tokens.colors.text_primary}};">{{headline}}</h2>
-      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-top: 1px solid {{tokens.colors.border_subtle}}; margin-bottom: 18px;" class="dm-border">
-        <!-- {% for item in event.extra.line_items %} -->
-        <tr>
-          <td width="64" valign="middle" style="padding: 14px 12px 14px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
-            <img src="./assets/placeholders/product-1.png" alt="{{ item.product.title|default:'Daily Core Kit' }}" width="56" style="width: 56px; height: auto; border-radius: 4px;" />
-          </td>
-          <td valign="middle" style="padding: 14px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
+    </div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-top: 1px solid {{tokens.colors.border_subtle}}; margin-bottom: 18px;" class="dm-border">
+      {% for item in event.extra.line_items %}
+      <tr>
+        <td width="68" valign="middle" style="padding: 14px 12px 14px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
+          <div class="klaviyo-block klaviyo-image-block">
+            <img src="{{ item.product.images.0.src|default:'./assets/placeholders/product-1.png' }}" alt="{{ item.product.title|default:'Daily Core Kit' }}" width="56" style="width: 56px; height: auto; border-radius: 4px; background-color: {{tokens.colors.bg_accent_soft}};" />
+          </div>
+        </td>
+        <td valign="middle" style="padding: 14px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
+          <div class="klaviyo-block klaviyo-text-block">
             <p class="dm-text" style="margin: 0 0 2px 0; font-family: {{tokens.typography.font_body}}; font-size: 14px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ item.product.title|default:'Daily Core Kit (30-Day Supply)' }}</p>
             <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_secondary}};">Qty {{ item.quantity|default:'1' }}</p>
+          </div>
+        </td>
+        <td align="right" valign="middle" style="padding: 14px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}}; font-family: {{tokens.typography.font_mono}}; font-size: 14px; font-weight: 700; color: {{tokens.colors.text_primary}};" class="dm-text dm-border">{{ item.line_price|default:'$48.00' }}</td>
+      </tr>
+      {% endfor %}
+      <tr>
+        <td colspan="2" style="padding: 12px 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};" class="dm-sub">Subtotal</td>
+        <td align="right" style="padding: 12px 0 4px 0; font-family: {{tokens.typography.font_mono}}; font-size: 13px; color: {{tokens.colors.text_primary}};" class="dm-text">{{ event.extra.subtotal_price|default:'$48.00' }}</td>
+      </tr>
+      <tr>
+        <td colspan="2" style="padding: 4px 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};" class="dm-sub">Shipping (Standard)</td>
+        <td align="right" style="padding: 4px 0 4px 0; font-family: {{tokens.typography.font_mono}}; font-size: 13px; color: {{tokens.colors.text_primary}};" class="dm-text">{{ event.extra.shipping_price|default:'FREE' }}</td>
+      </tr>
+      <tr>
+        <td colspan="2" style="padding: 8px 0 0 0; border-top: 1px solid {{tokens.colors.border_subtle}}; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};" class="dm-text dm-border">Order Total</td>
+        <td align="right" style="padding: 8px 0 0 0; border-top: 1px solid {{tokens.colors.border_subtle}}; font-family: {{tokens.typography.font_mono}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};" class="dm-text dm-border">{{ event.extra.total_price|default:'$48.00' }}</td>
+      </tr>
+    </table>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-card" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}}; margin-bottom: 20px;">
+      <tr>
+        <td style="padding: 14px 16px;">
+          <div class="klaviyo-block klaviyo-text-block">
+            <p class="dm-sub" style="margin: 0 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{tokens.colors.text_muted}};">SHIPPING TO</p>
+            <p class="dm-text" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; line-height: 1.5; color: {{tokens.colors.text_primary}};">{{ event.extra.shipping_address.name|default:'Alex Rivera' }} &middot; {{ event.extra.shipping_address.address1|default:'415 Howard St' }}, {{ event.extra.shipping_address.city|default:'San Francisco' }}, {{ event.extra.shipping_address.province_code|default:'CA' }} {{ event.extra.shipping_address.zip|default:'94105' }}</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+        <tr>
+          <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+            <a href="{{ event.extra.tracking_url|default:tokens.brand.url }}" target="_blank" class="dm-btn" style="display: inline-block; padding: 13px 26px; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+              <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:18pt" hidden>&emsp;</i><span style="mso-text-raise:9pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+            </a>
           </td>
-          <td align="right" valign="middle" style="padding: 14px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}}; font-family: {{tokens.typography.font_mono}}; font-size: 14px; font-weight: 700; color: {{tokens.colors.text_primary}};" class="dm-text dm-border">$48.00</td>
-        </tr>
-        <!-- {% endfor %} -->
-        <tr>
-          <td colspan="2" style="padding: 12px 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};" class="dm-sub">Shipping (Standard)</td>
-          <td align="right" style="padding: 12px 0 4px 0; font-family: {{tokens.typography.font_mono}}; font-size: 13px; color: {{tokens.colors.text_primary}};" class="dm-text">FREE</td>
-        </tr>
-        <tr>
-          <td colspan="2" style="padding: 6px 0 0 0; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};" class="dm-text">Order Total</td>
-          <td align="right" style="padding: 6px 0 0 0; font-family: {{tokens.typography.font_mono}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};" class="dm-text">{{ event.extra.total_price|default:'$48.00' }}</td>
         </tr>
       </table>
-      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
-  <tr>
-    <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
-      <a href="{{ event.extra.tracking_url|default:tokens.brand.url }}" target="_blank" class="dm-btn" style="display: inline-block; padding: 13px 26px; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
-        <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:18pt" hidden>&emsp;</i><span style="mso-text-raise:9pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
-      </a>
-    </td>
-  </tr>
-</table>
     </div>
   </td>
 </tr>

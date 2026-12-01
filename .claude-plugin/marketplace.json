@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "FlowCandy's open-source Email Design System skill for building Klaviyo drag-and-drop emails.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "email-design-system",
       "source": "./",
-      "description": "96 modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks, Brand DNA onboarding, and 1:1 Universal Content export.",
-      "version": "1.1.0",
+      "description": "100 modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks across 16 categories, 10 flow recipes, 5 WCAG-AA Brand DNA themes, and 1:1 Universal Content export.",
+      "version": "1.2.0",
       "author": {
         "name": "FlowCandy",
         "url": "https://flowcandy.com"

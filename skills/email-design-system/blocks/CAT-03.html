@@ -4,12 +4,54 @@
 
     <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
       <p class="dm-sub" style="margin: 0 0 14px 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{tokens.colors.text_secondary}};">{{title}}</p>
-      <p style="margin: 0; line-height: 2.6;">
-        <a href="{{tokens.brand.url}}/best-sellers" class="dm-card dm-text" style="display: inline-block; margin: 0 4px; padding: 8px 16px; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}}; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}};">Best Sellers</a>
-        <a href="{{tokens.brand.url}}/new" class="dm-card dm-text" style="display: inline-block; margin: 0 4px; padding: 8px 16px; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}}; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}};">New Releases</a>
-        <a href="{{tokens.brand.url}}/bundles" class="dm-card dm-text" style="display: inline-block; margin: 0 4px; padding: 8px 16px; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}}; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}};">Bundles</a>
-        <a href="{{tokens.brand.url}}/gifts" class="dm-card dm-text" style="display: inline-block; margin: 0 4px; padding: 8px 16px; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}}; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}};">Gifts Under $50</a>
-      </p>
+      <table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+        <tr>
+          <td align="center" class="stack-col" style="padding: 4px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}};">
+                  <a href="{{tokens.brand.url}}/best-sellers" target="_blank" class="dm-text" style="display: inline-block; padding: 9px 16px; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}}; border-radius: {{tokens.layout.radius_badge}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:12pt" hidden>&emsp;</i><span style="mso-text-raise:6pt;"><![endif]-->Best Sellers<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td align="center" class="stack-col" style="padding: 4px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}};">
+                  <a href="{{tokens.brand.url}}/new" target="_blank" class="dm-text" style="display: inline-block; padding: 9px 16px; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}}; border-radius: {{tokens.layout.radius_badge}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:12pt" hidden>&emsp;</i><span style="mso-text-raise:6pt;"><![endif]-->New Releases<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td align="center" class="stack-col" style="padding: 4px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}};">
+                  <a href="{{tokens.brand.url}}/bundles" target="_blank" class="dm-text" style="display: inline-block; padding: 9px 16px; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}}; border-radius: {{tokens.layout.radius_badge}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:12pt" hidden>&emsp;</i><span style="mso-text-raise:6pt;"><![endif]-->Bundles<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td align="center" class="stack-col" style="padding: 4px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_badge}};">
+                  <a href="{{tokens.brand.url}}/gifts" target="_blank" class="dm-text" style="display: inline-block; padding: 9px 16px; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 600; color: {{tokens.colors.text_primary}}; border-radius: {{tokens.layout.radius_badge}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:12pt" hidden>&emsp;</i><span style="mso-text-raise:6pt;"><![endif]-->Gifts Under $50<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
     </div>
   </td>
 </tr>

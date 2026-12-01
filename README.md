@@ -3,65 +3,69 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
-    <img alt="email-design-system — Klaviyo drag-and-drop emails your designer won't hate." src="docs/assets/hero-light.png" width="900">
+    <img alt="Email Design System — 100 modular Klaviyo drag-and-drop email blocks, 1-click Brand DNA themes, and native USER_DRAGGABLE editing" src="docs/assets/hero-light.png" width="960">
   </picture>
 </h1>
 
-**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 96 modular email blocks benchmarked across 70+ top DTC brands.**
+**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 100 modular email blocks · 10 turnkey flow recipes · 5 WCAG-AA brand themes.**
 
 [![GitHub stars](https://img.shields.io/github/stars/flowcandy/email-design-system?style=flat-square&color=111111)](https://github.com/flowcandy/email-design-system/stargazers)
-[![Modular Blocks](https://img.shields.io/badge/blocks-96%20modular%20blocks-111111?style=flat-square)](#what-it-makes)
-[![skills.sh](https://img.shields.io/badge/skills.sh-flowcandy%2Femail--design--system-111111?style=flat-square)](https://skills.sh)
-[![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-111111?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
+[![Modular Blocks](https://img.shields.io/badge/blocks-100%20modular%20blocks-111111?style=flat-square)](#100-modular-blocks-across-16-categories)
+[![skills.sh](https://img.shields.io/badge/skills.sh-flowcandy%2Femail--design--system-111111?style=flat-square)](https://skills.sh/flowcandy/email-design-system)
+[![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-1D63ED?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
 [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)
 
-**[Live Block Gallery](https://flowcandy.github.io/email-design-system/) · [FlowCandy Systems Library](https://flowcandy.com/systems-library) · [Changelog](CHANGELOG.md)**
+**[Live Block Gallery & Theme Playground](https://flowcandy.github.io/email-design-system/) · [Prompt Cookbook](PROMPTS.md) · [Flow Recipes](skills/email-design-system/references/flow-recipes.md) · [FlowCandy Systems Library](https://flowcandy.com/systems-library) · [Changelog](CHANGELOG.md)**
 
-[Install](#install) · [Why I Built It](#why-i-built-it) · [What It Makes](#what-it-makes) · [Make It Look Like Your Brand](#how-to-make-it-look-like-your-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export)
-
-<br>
-
-<code>npx skills add flowcandy/email-design-system</code>
-
-<br><br>
-
-An agent skill that creates email designs directly for **Klaviyo's drag-and-drop editor** using **96 modular email blocks across 16 categories**.
+[Why EDS](#why-email-design-system) · [Install](#install) · [Flow Recipes & Themes](#10-turnkey-flow-recipes--5-brand-themes) · [Make It Look Like Your Brand](#how-to-make-it-look-like-your-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export) · [All 100 Blocks](#100-modular-blocks-across-16-categories)
 
 <br>
 
-<img src="docs/assets/workflow-strip.png" alt="Start with 96 clean black-and-white blocks, layer your Brand DNA, and edit natively inside Klaviyo's drag-and-drop editor" width="900" />
+```bash
+npx skills add flowcandy/email-design-system
+```
+
+<br>
+
+<img src="docs/assets/demo.gif" alt="15-second workflow: onboard Brand DNA from a URL, snap modular blocks across 3 DTC themes, and edit natively in Klaviyo's drag-and-drop editor" width="880" />
 
 </div>
 
 <br>
 
-## Ask your agent in plain words
+## Why Email Design System?
 
-- *"Make me a promotional email with a live countdown bar, 3-SKU comparison matrix, dual Subscribe-vs-One-Time offer, and footer."*
-- *"Create an Abandoned Cart email with Klaviyo dynamic cart line items, an HSA/FSA + 0% APR financing strip, a 5-star review card, and a 30-day guarantee."*
-- *"Build our Upcoming Subscription Refill email with 1-click Swap / Skip / Add-On actions, a Day 1 to Month 3 results timeline, and FDA compliance footer."*
-- *"Build a Post-Purchase Review Request email with a 1-click 5-star rating block, care & maintenance card, and referral callout."*
-- *"Onboard email-design-system to https://yoursite.com"*
+Most AI-generated emails fail in production for the same five reasons: they lock you into raw HTML (no drag-and-drop edits), look like generic walls of slop, vanish in Dark Mode, collapse in Outlook Windows, and bloat past Gmail's **102 KB** clip ceiling (cutting off your unsubscribe footer).
 
----
+<div align="center">
+  <img src="docs/assets/ai-vs-eds.png" alt="Comparison: Typical AI-generated locked raw HTML email with broken dark mode and Gmail clipping vs. Email Design System modular Klaviyo USER_DRAGGABLE email under 35 KB" width="900" />
+</div>
 
-## Why an Email Design System?
+<br>
 
-Most AI-generated emails fail in production for the same five reasons:
+**Email Design System** gives your AI agent the exact modular Lego-brick architecture **[FlowCandy](https://flowcandy.com)** has built for hundreds of DTC brands — benchmarked across **70+ category leaders** in Supplements, Skincare, Apparel, Wearables, and Carry.
 
-1. **They lock you into raw HTML.** Changing one headline or swapping a product photo means going back to AI or calling a developer.
-2. **They look like AI slop.** Walls of text inside 3-column cards, four competing CTAs, no visual pacing, and generic stock vibes.
-3. **They break in real inboxes.** Outlook Word-engine table collapse, vanished transparent logos in dark mode, and Gmail clipping your unsubscribe footer past 102KB.
-4. **They break across devices and clients.** Designs might look fine on mobile, only to break on desktop or render inconsistently across Gmail, Apple Mail, and Outlook.
-5. **Nothing saves as reusable blocks.** Every email is a one-off instead of saving into reusable blocks you can mix and match across your entire account.
+### EDS vs. Alternatives
 
-**Email Design System** gives your AI agent the exact modular architecture my agency **[FlowCandy](https://flowcandy.com)** has built for hundreds of DTC brands — benchmarked directly against **70+ category leaders** across Supplements & Longevity, Hydration & CPG Beverage, Wearables & Recovery Tech, Grooming & Telehealth, Apparel & Basics, and Carry & Drinkware.
+| Capability | **Email Design System** | React Email / MJML | Stripo / Beefree | Raw AI Prompts |
+| :--- | :---: | :---: | :---: | :---: |
+| **Native Klaviyo `USER_DRAGGABLE` editability** | **Yes (1st-class)** | No (locked HTML) | Partial export | No (locked HTML) |
+| **1:1 Klaviyo Universal Content blocks** | **Yes (100 blocks)** | Manual | Manual | No |
+| **AI Agent Skill (`npx skills add`)** | **Yes (URL → Brand DNA)** | Code-first only | GUI-only | Ad-hoc / inconsistent |
+| **WCAG AA + Dark Mode + Outlook MSO linted** | **Yes (`npm test`)** | Manual QA | Varies | Frequently breaks |
+| **Turnkey DTC Flows & Klaviyo Django tags** | **10 recipes built-in** | Build from scratch | Generic templates | Hallucinates tags |
+| **Price & License** | **Free · MIT** | Free · MIT | Paid SaaS | Token cost |
+
+<div align="center">
+  <br>
+  <img src="docs/assets/workflow-strip.png" alt="3-step workflow: 100 blocks and 10 flow recipes, 5 WCAG-AA themes or URL Brand DNA onboarding, and native Klaviyo drag-and-drop editing" width="900" />
+</div>
 
 ---
 
 ## Install
 
-Works with any agent host that supports [Agent Skills](https://skills.sh) — including **Antigravity**, **Claude Code**, **Codex**, **Gemini**, **Cursor**, **Grok**, **Windsurf**, and **GitHub Copilot**:
+Works with any agent host supporting [Agent Skills](https://skills.sh/flowcandy/email-design-system) — including **Antigravity**, **Claude Code**, **Codex**, **Gemini**, **Cursor**, **Grok**, **Windsurf**, and **GitHub Copilot**:
 
 ```bash
 npx skills add flowcandy/email-design-system
@@ -71,43 +75,153 @@ npx skills add flowcandy/email-design-system
 | :--- | :--- |
 | **Universal (`skills.sh`)** | `npx skills add flowcandy/email-design-system` |
 | **Claude Code Plugin** | `/plugin marketplace add flowcandy/email-design-system` → `/plugin install email-design-system@flowcandy-email-design-system` |
-| **No CLI / Marketers** | Open the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)** (or [`docs/index.html`](docs/index.html)) and click **Copy Klaviyo HTML** on any block |
+| **No CLI / Marketers** | Open the **[Live Block Gallery & Theme Playground](https://flowcandy.github.io/email-design-system/)** — switch between 5 live brand themes, preview full flows, and click **Copy Klaviyo HTML** |
+
+### Ask Your Agent in Plain Words
+
+- *"Onboard email-design-system to https://yoursite.com"*
+- *"Make me a promotional email with a live countdown bar, 3-SKU comparison matrix, Subscribe-vs-One-Time offer, and footer."*
+- *"Build our Abandoned Checkout flow with Klaviyo dynamic cart items, an HSA/FSA + 0% APR strip, a 5-star review, and a 30-day guarantee."*
+- *"Build our Upcoming Subscription Refill email with 1-click Swap / Skip / Add-On actions, VIP tier progress bar, and FDA compliance footer."*
+- *"Compile our full 6-flow Klaviyo lifecycle suite from `recipes/` using our `tokens.json` and lint every file."*
 
 ---
 
-## Why I Built It
+## 10 Turnkey Flow Recipes & 5 Brand Themes
 
-Design has been the hardest thing for my agency to replicate, and I've seen a lot of AI slop out there. Part of the problem is that there's been no open-source skill with deep foundational context on what it actually takes to build modular, inbox-safe emails at scale — **before** you even move into adding your brand DNA.
+Skip blank-canvas assembly. Mix and match any of the **10 production-ready Klaviyo flow recipes** (`skills/email-design-system/recipes/`) with any of the **5 WCAG-AA Brand DNA theme presets** (`skills/email-design-system/themes/`) — or your own `./tokens.json` — in one command:
 
-So we open-sourced the foundational Lego-brick system we use across eCommerce brands at FlowCandy. Start with clean, black-and-white modular blocks, layer your brand style on top, and drop the result straight into Klaviyo's drag-and-drop editor so your team can edit everything visually.
+```bash
+npm run build -- \
+  --config skills/email-design-system/recipes/abandoned-checkout.json \
+  --tokens skills/email-design-system/themes/clinical-longevity.json \
+  --out ./output/abandoned-checkout.html \
+  --universal-dir ./output/universal-blocks/
+```
+
+### 10 Klaviyo Flow Recipes
+
+| Recipe | Klaviyo Trigger | Included Block Stack |
+| :--- | :--- | :--- |
+| [`welcome-1.json`](skills/email-design-system/recipes/welcome-1.json) | Subscribed to List (Immediate) | `BAN-01`, `HDR-01`, `HERO-01`, `CPN-01`, `PROD-03`, `BRND-01`, `BRND-02`, `FTR-01` |
+| [`welcome-2.json`](skills/email-design-system/recipes/welcome-2.json) | Subscribed to List (Day 2–3) | `HDR-01`, `TEXT-02`, `BRND-04`, `REV-05`, `REV-02`, `CTA-04`, `FTR-01` |
+| [`abandoned-checkout.json`](skills/email-design-system/recipes/abandoned-checkout.json) | Started Checkout (1–4 hrs) | `BAN-01`, `HDR-03`, `HERO-03`, `DYN-01`, `REV-01`, `CTA-05`, `CTA-03`, `FTR-02` |
+| [`browse-abandonment.json`](skills/email-design-system/recipes/browse-abandonment.json) | Viewed Product (2 hrs) | `HDR-01`, `DYN-02`, `REV-02`, `PROD-07`, `SUP-02`, `CTA-03`, `FTR-02` |
+| [`post-purchase-confirm.json`](skills/email-design-system/recipes/post-purchase-confirm.json) | Placed / Fulfilled Order | `HDR-01`, `HERO-03`, `DYN-04`, `DYN-06`, `PROD-09`, `SUP-01`, `FTR-01` |
+| [`post-purchase-review.json`](skills/email-design-system/recipes/post-purchase-review.json) | Delivered + 10–14 Days | `HDR-01`, `REV-06`, `TEXT-08`, `KPF-01`, `RET-04`, `FTR-01` |
+| [`replenishment-reorder.json`](skills/email-design-system/recipes/replenishment-reorder.json) | Placed Order + 25–45d (Non-Sub) | `BAN-01`, `HDR-01`, `HERO-03`, `DYN-05`, `RET-09`, `CPN-04`, `RET-05`, `FTR-01` |
+| [`subscription-refill.json`](skills/email-design-system/recipes/subscription-refill.json) | Upcoming Charge (3–5d Out) | `HDR-03`, `SUB-01`, `RET-14`, `PROD-09`, `FTR-04`, `FTR-01` |
+| [`bfcm-flash-sale.json`](skills/email-design-system/recipes/bfcm-flash-sale.json) | Peak Promo / Flash Sale | `BAN-04`, `HDR-04`, `HERO-04`, `CPN-06`, `BAN-05`, `CAT-05`, `CPN-07`, `TEXT-09`, `FTR-01` |
+| [`winback-reactivation.json`](skills/email-design-system/recipes/winback-reactivation.json) | Cancelled Sub / 60–90d Lapsed | `HDR-01`, `HERO-03`, `SUB-03`, `CPN-05`, `CTA-02`, `FTR-02` |
+
+### 5 WCAG-AA Brand DNA Theme Presets
+
+Every preset is mathematically verified at **≥ 4.5:1 WCAG AA contrast** across all 27 foreground/background color pairs — preview them live in the **[Theme Playground](https://flowcandy.github.io/email-design-system/)** or read the full guide in [`references/flow-recipes.md`](skills/email-design-system/references/flow-recipes.md):
+
+| Theme Preset | Vibe & Vertical | Typography | Button Radius | Min Contrast |
+| :--- | :--- | :--- | :---: | :---: |
+| [`bw-base.json`](skills/email-design-system/themes/bw-base.json) | Clean B&W Editorial (Neutral Base) | Georgia / System Sans | `4px` | `5.88:1` |
+| [`clinical-longevity.json`](skills/email-design-system/themes/clinical-longevity.json) | Deep Navy & Slate (Supplements / Biotech) | Source Serif 4 / Inter | `4px` | `5.46:1` |
+| [`botanical-skincare.json`](skills/email-design-system/themes/botanical-skincare.json) | Warm Cream & Forest Moss (Skincare / Wellness) | Playfair Display / DM Sans | `999px` | `5.74:1` |
+| [`bold-streetwear.json`](skills/email-design-system/themes/bold-streetwear.json) | High-Contrast Ink & Crimson (Apparel / Drops) | Space Grotesk / Inter | `0px` | `5.34:1` |
+| [`luxury-carry.json`](skills/email-design-system/themes/luxury-carry.json) | Warm Sand, Espresso & Charcoal (Carry / Craft) | Libre Baskerville / Inter | `6px` | `5.61:1` |
 
 ---
 
-## What It Makes
+## How to Make It Look Like Your Brand
 
-**96 modular blocks across 16 categories** covering every major DTC campaign, Klaviyo lifecycle flow, transactional receipt, subscription retention touchpoint, and peak-season promo (plus 5 atomic primitives: preheader hack, bulletproof button, eyebrow pill, Outlook spacer, and dark-mode-safe logo).
+Out of the box, blocks ship in clean **black and white** so they never look like someone else's template. Onboard your brand once and every future email inherits your exact palette, fonts, radii, logos, and voice automatically.
+
+### The 2-Minute Flow
+
+> **You:** *"Onboard email-design-system to https://yoursite.com"*
+>
+> **Agent:**
+> 1. Inspects your homepage, best-seller product pages, and About/FAQ pages
+> 2. Extracts your color palette (verified WCAG AA ≥ 4.5:1), display/body fonts + email-safe fallbacks, button radius, light/dark logos, and voice rules
+> 3. Saves reusable `brand-dna.md` and `tokens.json` — every block and recipe compiled afterward matches your brand automatically
+
+Want even tighter brand fidelity? Grab our copy-paste workflows in **[PROMPTS.md](PROMPTS.md)** (and [`references/brand-rules-and-dna.md`](skills/email-design-system/references/brand-rules-and-dna.md)):
+- **Meta Ad Library Onboarding** — feed screenshots/links of your highest-ROAS static ads so email creative matches your acquisition hooks.
+- **Klaviyo MCP Past-Winner Extraction** — pull your top-converting historical sends via Klaviyo MCP and rebuild them into modular drag-and-drop templates.
+- **Figma MCP Brand Sync** — point the agent at your Figma brand book or email frames for exact spacing, type scales, and hex codes.
+- **Full 6-Flow Lifecycle Sprint** — generate Welcome, Cart, Browse, Post-Purchase, Replenishment, and Winback in one pass.
+
+### For Klaviyo Agencies (Multi-Client Setup)
+
+Running retention for 5–50 DTC clients? Keep one shared EDS engine and isolate every client's Brand DNA, flow configs, and compiled HTML under `brands/<client-slug>/`:
+
+```text
+agency-workspace/
+└── brands/
+    ├── helix-labs/
+    │   ├── brand-dna.md         # Client voice, offers, top SKUs
+    │   ├── tokens.json          # Client palette, fonts, logos, radii (WCAG AA)
+    │   ├── emails/              # Customized recipe JSONs
+    │   └── output/              # Compiled Hybrid HTML + universal-blocks/
+    └── verdant-apothecary/
+        └── ...
+```
+
+Build and push per client with inline scoped API keys (never stored in git) — see the full agency onboarding playbook in **[PROMPTS.md](PROMPTS.md#5-for-klaviyo-agencies-multi-client-architecture)**.
+
+---
+
+## Klaviyo Drag-and-Drop Export
+
+Every compiled email is engineered so non-technical marketers can edit visually inside **Klaviyo** without going back to AI or a developer:
+
+- **Hybrid Drag-and-Drop Templates (`USER_DRAGGABLE`):** Uses `data-klaviyo-region="true"` drop zones and `.klaviyo-text-block` / `.klaviyo-image-block` wrappers so your team can click-edit headlines, copy, CTAs, and swap product photos right inside Klaviyo.
+- **1:1 Universal Content Blocks:** Export each block individually (`HDR-01.html`, `HERO-01.html`, `SUB-01.html`, `DYN-05.html`) so saved Universal Content inside Klaviyo stays modular and reusable across campaigns and flows.
+
+### Compose, Lint & Push Locally
+
+```bash
+# Build any combination of blocks (or pass --config recipe.json)
+node skills/email-design-system/scripts/build-email.mjs \
+  --blocks BAN-04,HDR-01,HERO-01,PROD-07,REV-05,FTR-04,FTR-01 \
+  --title "Your Email Subject" \
+  --tokens ./tokens.json \
+  --out ./output/email.html \
+  --universal-dir ./output/universal-blocks/
+
+# Verify 102 KB ceiling, WCAG AA contrast, dark mode, Outlook MSO & Klaviyo tags
+node skills/email-design-system/scripts/lint-email.mjs ./output/email.html
+
+# Optional: push directly to Klaviyo via API (add --dry-run to preview first)
+KLAVIYO_API_KEY=pk_... node skills/email-design-system/scripts/push-klaviyo.mjs ./output/email.html --mode hybrid --name "EDS | Promo Email"
+KLAVIYO_API_KEY=pk_... node skills/email-design-system/scripts/push-klaviyo.mjs ./output/universal-blocks/ --mode universal
+```
+
+Or upload `./output/email.html` directly in **Klaviyo → Content → Templates → Import**.
+
+---
+
+## 100 Modular Blocks Across 16 Categories
+
+Every major DTC campaign, Klaviyo lifecycle flow, transactional receipt, subscription retention touchpoint, and peak-season promo is covered out of the box (plus 5 atomic primitives: preheader hack, solid + outline bulletproof buttons, eyebrow pill, Outlook spacer, and light/dark logo swap).
 
 | Vertical / Lifecycle Need | Built-In Modular Coverage |
 | :--- | :--- |
-| **Supplements, Longevity & Hydration** | `SUB-01`, `SUB-02`, `RET-09` (90-day timeline), `REV-05` (Medical Board), `TEXT-05` (Spec/Macro panel), `TEXT-07` (AM-to-PM stack), `BRND-04` (NSF/Traceability), `FTR-04` (FDA compliance) |
+| **Supplements, Longevity & Hydration** | `SUB-01`, `SUB-02`, `SUB-03` (Sub winback), `DYN-05` (1-click reorder), `RET-09` (90-day timeline), `REV-05` (Medical Board), `TEXT-05` (Spec/Macro panel), `TEXT-07` (AM-to-PM stack), `BRND-04` (NSF/Traceability), `FTR-04` (FDA compliance) |
 | **Apparel, Athleisure & Basics** | `CAT-04` (Story-bubble nav), `CTA-06` (Women/Men/Kids split), `PROD-10` (Fit spectrum & model stats), `PROD-06` (Colorway swatches), `BRND-06` (1-for-1 impact counter), `TEXT-08` (Wash/care) |
 | **Wearables, Hardware & Carry** | `CTA-05` (HSA/FSA + 0% APR), `RET-12` (Biometric app recap), `PROD-09` (Ecosystem compatibility), `PROD-11` (Custom engraving/monogram), `PROD-07` (Own-SKU matrix) |
-| **Peak Promo, Retention & Transactional** | `BAN-04` (Countdown), `BAN-05` (Marquee ticker), `CPN-05` (Mystery reveal), `CPN-06` (Sub vs. One-Time), `CPN-07` (Daily Deal + jump-list), `DYN-04` (Order receipt), `REV-06` (1-click star review), `CAT-05` (Shop by budget), `PROD-12` (E-Gift Card), `TEXT-09` (Shipping cutoffs) |
+| **Peak Promo, Retention & Transactional** | `BAN-04` (Countdown), `BAN-05` (Ticker), `CPN-05` (Mystery reveal), `CPN-06` (Sub vs. One-Time), `CPN-07` (Daily Deal + jump-list), `DYN-04` (Order receipt), `DYN-06` (Shipping tracker), `RET-14` (VIP tier progress), `REV-06` (1-click star review), `CAT-05` (Shop by budget), `PROD-12` (E-Gift Card), `TEXT-09` (Shipping cutoffs) |
 
-Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, ships in clean black-and-white out of the box, and renders cleanly across Desktop (600px), Mobile (375px), Dark Mode, Gmail, Apple Mail, and Outlook.
+Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, renders cleanly across Desktop (600px), Mobile (375px), Dark Mode, Gmail, Apple Mail, and Outlook, and links straight into the **[Live Block Gallery & Theme Playground](https://flowcandy.github.io/email-design-system/)**.
 
-Click any category below to preview every single block (or browse all 96 interactively with Desktop/Mobile and Light/Dark toggles in the **[Live Block Gallery](https://flowcandy.github.io/email-design-system/)**):
+Click any category below to expand all 100 rendered previews (showing **Subscription & Billing** expanded by default):
 
-<details open>
+<details>
 <summary><b>Headers</b> (4 blocks — <code>HDR-01</code>, <code>HDR-02</code>, <code>HDR-03</code>, <code>HDR-04</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-01"><img src="docs/assets/blocks/HDR-01.png" alt="HDR-01 — Minimal Centered Logo Header" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-02"><img src="docs/assets/blocks/HDR-02.png" alt="HDR-02 — Logo + Navigation Links Header" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-03"><img src="docs/assets/blocks/HDR-03.png" alt="HDR-03 — Split Logo + Utility CTA Header" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HDR-01"><img src="docs/assets/blocks/HDR-01.png" alt="HDR-01 — Minimal Centered Logo Header" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HDR-02"><img src="docs/assets/blocks/HDR-02.png" alt="HDR-02 — Logo + Navigation Links Header" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HDR-03"><img src="docs/assets/blocks/HDR-03.png" alt="HDR-03 — Split Logo + Utility CTA Header" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>HDR-01</code> <b>Minimal Centered Logo Header</b><br/><sub>Clean centered brand wordmark/logo with bottom hairline rule. Ideal for welcome, cart, and editorial emails.</sub></td>
@@ -115,27 +229,29 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>HDR-03</code> <b>Split Logo + Utility CTA Header</b><br/><sub>Left-aligned logo with right-aligned compact utility link (Account, Shop, or Cart). Stacks cleanly on mobile.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HDR-04"><img src="docs/assets/blocks/HDR-04.png" alt="HDR-04 — Promo-Pill & Co-Branded Collab Header" width="280" /></a></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HDR-04"><img src="docs/assets/blocks/HDR-04.png" alt="HDR-04 — Promo-Pill &amp; Co-Branded Collab Header" width="280" /></a></td>
+    <td width="33.33%"></td>
+    <td width="33.33%"></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>HDR-04</code> <b>Promo-Pill & Co-Branded Collab Header</b><br/><sub>Header combining wordmark, scannable nav, and a highlighted right-aligned promo pill or co-branded limited-edition partner lockup.</sub></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>HDR-04</code> <b>Promo-Pill &amp; Co-Branded Collab Header</b><br/><sub>Header combining wordmark, scannable nav, and a highlighted right-aligned promo pill or co-branded limited-edition partner lockup.</sub></td>
+    <td width="33.33%"></td>
+    <td width="33.33%"></td>
   </tr>
 </table>
 
 </details>
 
-<details open>
+<details>
 <summary><b>Banners</b> (5 blocks — <code>BAN-01</code>, <code>BAN-02</code>, <code>BAN-03</code>, <code>BAN-04</code>, <code>BAN-05</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-01"><img src="docs/assets/blocks/BAN-01.png" alt="BAN-01 — Free Shipping Threshold Strip" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-02"><img src="docs/assets/blocks/BAN-02.png" alt="BAN-02 — Urgency Promo Notification Bar" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-03"><img src="docs/assets/blocks/BAN-03.png" alt="BAN-03 — VIP / Store Credit Alert Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BAN-01"><img src="docs/assets/blocks/BAN-01.png" alt="BAN-01 — Free Shipping Threshold Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BAN-02"><img src="docs/assets/blocks/BAN-02.png" alt="BAN-02 — Urgency Promo Notification Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BAN-03"><img src="docs/assets/blocks/BAN-03.png" alt="BAN-03 — VIP / Store Credit Alert Bar" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>BAN-01</code> <b>Free Shipping Threshold Strip</b><br/><sub>High-contrast top utility bar communicating free shipping threshold or core store perk.</sub></td>
@@ -143,8 +259,8 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>BAN-03</code> <b>VIP / Store Credit Alert Bar</b><br/><sub>Personalized top bar surfacing dynamic Klaviyo loyalty points or expiring store credit balance.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-04"><img src="docs/assets/blocks/BAN-04.png" alt="BAN-04 — Live Countdown Timer Top Bar" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BAN-05"><img src="docs/assets/blocks/BAN-05.png" alt="BAN-05 — Marquee / Repeating Ticker Divider Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BAN-04"><img src="docs/assets/blocks/BAN-04.png" alt="BAN-04 — Live Countdown Timer Top Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BAN-05"><img src="docs/assets/blocks/BAN-05.png" alt="BAN-05 — Marquee / Repeating Ticker Divider Strip" width="280" /></a></td>
     <td width="33.33%"></td>
   </tr>
   <tr>
@@ -156,16 +272,16 @@ Click any category below to preview every single block (or browse all 96 interac
 
 </details>
 
-<details open>
+<details>
 <summary><b>Heroes</b> (5 blocks — <code>HERO-01</code>, <code>HERO-02</code>, <code>HERO-03</code>, <code>HERO-04</code>, <code>HERO-05</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-01"><img src="docs/assets/blocks/HERO-01.png" alt="HERO-01 — Full-Bleed Image + Live-Text Hero" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-02"><img src="docs/assets/blocks/HERO-02.png" alt="HERO-02 — Split 50/50 Editorial Hero" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-03"><img src="docs/assets/blocks/HERO-03.png" alt="HERO-03 — Typography-First Hero (Image-Blocked Safe)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HERO-01"><img src="docs/assets/blocks/HERO-01.png" alt="HERO-01 — Full-Bleed Image + Live-Text Hero" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HERO-02"><img src="docs/assets/blocks/HERO-02.png" alt="HERO-02 — Split 50/50 Editorial Hero" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HERO-03"><img src="docs/assets/blocks/HERO-03.png" alt="HERO-03 — Typography-First Hero (Image-Blocked Safe)" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>HERO-01</code> <b>Full-Bleed Image + Live-Text Hero</b><br/><sub>Flagship DTC hero: edge-to-edge swappable image above live editable eyebrow, serif headline, subhead, and bulletproof CTA.</sub></td>
@@ -173,8 +289,8 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>HERO-03</code> <b>Typography-First Hero (Image-Blocked Safe)</b><br/><sub>High-deliverability editorial hero with zero hero image dependency. Ideal for Cart, Post-Purchase, Active on Site, and Winback.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-04"><img src="docs/assets/blocks/HERO-04.png" alt="HERO-04 — Dark Accent Launch Hero" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#HERO-05"><img src="docs/assets/blocks/HERO-05.png" alt="HERO-05 — Back-in-Stock Restock Alert Hero" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HERO-04"><img src="docs/assets/blocks/HERO-04.png" alt="HERO-04 — Dark Accent Launch Hero" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#HERO-05"><img src="docs/assets/blocks/HERO-05.png" alt="HERO-05 — Back-in-Stock Restock Alert Hero" width="280" /></a></td>
     <td width="33.33%"></td>
   </tr>
   <tr>
@@ -187,15 +303,15 @@ Click any category below to preview every single block (or browse all 96 interac
 </details>
 
 <details>
-<summary><b>Text & Editorial</b> (9 blocks — <code>TEXT-01</code>, <code>TEXT-02</code>, <code>TEXT-03</code>, <code>TEXT-04</code>, <code>TEXT-05</code>, <code>TEXT-06</code>, <code>TEXT-07</code>, <code>TEXT-08</code>, <code>TEXT-09</code>)</summary>
+<summary><b>Text &amp; Editorial</b> (9 blocks — <code>TEXT-01</code>, <code>TEXT-02</code>, <code>TEXT-03</code>, <code>TEXT-04</code>, <code>TEXT-05</code>, <code>TEXT-06</code>, <code>TEXT-07</code>, <code>TEXT-08</code>, <code>TEXT-09</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-01"><img src="docs/assets/blocks/TEXT-01.png" alt="TEXT-01 — Single-Column Editorial Block" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-02"><img src="docs/assets/blocks/TEXT-02.png" alt="TEXT-02 — Founder Letter / Brand Note Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-03"><img src="docs/assets/blocks/TEXT-03.png" alt="TEXT-03 — Numbered 3-Step "How It Works"" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-01"><img src="docs/assets/blocks/TEXT-01.png" alt="TEXT-01 — Single-Column Editorial Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-02"><img src="docs/assets/blocks/TEXT-02.png" alt="TEXT-02 — Founder Letter / Brand Note Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-03"><img src="docs/assets/blocks/TEXT-03.png" alt="TEXT-03 — Numbered 3-Step &quot;How It Works&quot;" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>TEXT-01</code> <b>Single-Column Editorial Block</b><br/><sub>Clean, centered editorial section for brand story, education, or newsletter essays.</sub></td>
@@ -203,23 +319,23 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>TEXT-03</code> <b>Numbered 3-Step "How It Works"</b><br/><sub>Three crisp numbered steps for post-purchase onboarding, usage education, or quiz routine breakdowns.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-04"><img src="docs/assets/blocks/TEXT-04.png" alt="TEXT-04 — Ingredient / Material Anatomy Breakdown" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-05"><img src="docs/assets/blocks/TEXT-05.png" alt="TEXT-05 — Nutrition Facts / Hardware Spec Sheet Table" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-06"><img src="docs/assets/blocks/TEXT-06.png" alt="TEXT-06 — Newsletter Masthead & 3-Col Article Feed" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-04"><img src="docs/assets/blocks/TEXT-04.png" alt="TEXT-04 — Ingredient / Material Anatomy Breakdown" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-05"><img src="docs/assets/blocks/TEXT-05.png" alt="TEXT-05 — Nutrition Facts / Hardware Spec Sheet Table" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-06"><img src="docs/assets/blocks/TEXT-06.png" alt="TEXT-06 — Newsletter Masthead &amp; 3-Col Article Feed" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>TEXT-04</code> <b>Ingredient / Material Anatomy Breakdown</b><br/><sub>2×2 clean specification grid highlighting active ingredients, fabrics, or craft details.</sub></td>
     <td width="33.33%" valign="top"><code>TEXT-05</code> <b>Nutrition Facts / Hardware Spec Sheet Table</b><br/><sub>Structured high-trust tabular readout for active supplement dosages and macros, or hardware dimensions, capacity, and device compatibility.</sub></td>
-    <td width="33.33%" valign="top"><code>TEXT-06</code> <b>Newsletter Masthead & 3-Col Article Feed</b><br/><sub>Editorial issue masthead (publication title + volume/date) paired with a 3-column photo article digest for weekly content-led retention sends.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-06</code> <b>Newsletter Masthead &amp; 3-Col Article Feed</b><br/><sub>Editorial issue masthead (publication title + volume/date) paired with a 3-column photo article digest for weekly content-led retention sends.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-07"><img src="docs/assets/blocks/TEXT-07.png" alt="TEXT-07 — Daily Routine / AM-to-PM Protocol & Recipe Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-08"><img src="docs/assets/blocks/TEXT-08.png" alt="TEXT-08 — Care, Wash & Product Maintenance Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#TEXT-09"><img src="docs/assets/blocks/TEXT-09.png" alt="TEXT-09 — Peak-Season Shipping Cutoff Calendar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-07"><img src="docs/assets/blocks/TEXT-07.png" alt="TEXT-07 — Daily Routine / AM-to-PM Protocol &amp; Recipe Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-08"><img src="docs/assets/blocks/TEXT-08.png" alt="TEXT-08 — Care, Wash &amp; Product Maintenance Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#TEXT-09"><img src="docs/assets/blocks/TEXT-09.png" alt="TEXT-09 — Peak-Season Shipping Cutoff Calendar" width="280" /></a></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>TEXT-07</code> <b>Daily Routine / AM-to-PM Protocol & Recipe Card</b><br/><sub>Time-of-day modular schedule mapping multi-SKU regimens (Morning, Midday, Evening) or 3-step consumable recipes into one sticky habit loop.</sub></td>
-    <td width="33.33%" valign="top"><code>TEXT-08</code> <b>Care, Wash & Product Maintenance Card</b><br/><sub>Post-purchase Day 7–14 longevity and care block reducing preventable returns and support tickets across apparel, carry, and drinkware.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-07</code> <b>Daily Routine / AM-to-PM Protocol &amp; Recipe Card</b><br/><sub>Time-of-day modular schedule mapping multi-SKU regimens (Morning, Midday, Evening) or 3-step consumable recipes into one sticky habit loop.</sub></td>
+    <td width="33.33%" valign="top"><code>TEXT-08</code> <b>Care, Wash &amp; Product Maintenance Card</b><br/><sub>Post-purchase Day 7–14 longevity and care block reducing preventable returns and support tickets across apparel, carry, and drinkware.</sub></td>
     <td width="33.33%" valign="top"><code>TEXT-09</code> <b>Peak-Season Shipping Cutoff Calendar</b><br/><sub>Clean order-by deadline table (Standard, Express, Overnight, Digital Gift Card) driving urgency before holiday and peak gifting cutoffs.</sub></td>
   </tr>
 </table>
@@ -233,9 +349,9 @@ Click any category below to preview every single block (or browse all 96 interac
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-01"><img src="docs/assets/blocks/PROD-01.png" alt="PROD-01 — Single Product Spotlight" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-02"><img src="docs/assets/blocks/PROD-02.png" alt="PROD-02 — 2-Column Product Grid" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-03"><img src="docs/assets/blocks/PROD-03.png" alt="PROD-03 — 3-Column Best Sellers Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-01"><img src="docs/assets/blocks/PROD-01.png" alt="PROD-01 — Single Product Spotlight" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-02"><img src="docs/assets/blocks/PROD-02.png" alt="PROD-02 — 2-Column Product Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-03"><img src="docs/assets/blocks/PROD-03.png" alt="PROD-03 — 3-Column Best Sellers Grid" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>PROD-01</code> <b>Single Product Spotlight</b><br/><sub>High-focus 50/50 product card with badge, title, price, 1-line benefit, and single CTA.</sub></td>
@@ -243,19 +359,19 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>PROD-03</code> <b>3-Column Best Sellers Grid</b><br/><sub>High-converting 3-SKU showcase with tight 4-word title ceiling, price, and MSO ghost table.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-04"><img src="docs/assets/blocks/PROD-04.png" alt="PROD-04 — Alternating Z-Pattern Feature Rows" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-05"><img src="docs/assets/blocks/PROD-05.png" alt="PROD-05 — Bundle & Save Tiered Card (AOV Booster)" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-06"><img src="docs/assets/blocks/PROD-06.png" alt="PROD-06 — Flavor / Colorway Swatch Selector Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-04"><img src="docs/assets/blocks/PROD-04.png" alt="PROD-04 — Alternating Z-Pattern Feature Rows" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-05"><img src="docs/assets/blocks/PROD-05.png" alt="PROD-05 — Bundle &amp; Save Tiered Card (AOV Booster)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-06"><img src="docs/assets/blocks/PROD-06.png" alt="PROD-06 — Flavor / Colorway Swatch Selector Strip" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>PROD-04</code> <b>Alternating Z-Pattern Feature Rows</b><br/><sub>Two alternating image+copy rows (left then right) for storytelling around product features.</sub></td>
-    <td width="33.33%" valign="top"><code>PROD-05</code> <b>Bundle & Save Tiered Card (AOV Booster)</b><br/><sub>High-AOV bundle block showing crossed-out value price, savings badge, included items, and single bundle CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-05</code> <b>Bundle &amp; Save Tiered Card (AOV Booster)</b><br/><sub>High-AOV bundle block showing crossed-out value price, savings badge, included items, and single bundle CTA.</sub></td>
     <td width="33.33%" valign="top"><code>PROD-06</code> <b>Flavor / Colorway Swatch Selector Strip</b><br/><sub>Compact 6-swatch horizontal palette showcasing flavor varieties or product colorways without bloating email height.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-07"><img src="docs/assets/blocks/PROD-07.png" alt="PROD-07 — Own-SKU / Use-Case Comparison Matrix" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-08"><img src="docs/assets/blocks/PROD-08.png" alt="PROD-08 — Spend-Threshold GWP / Starter Kit Unboxing" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-09"><img src="docs/assets/blocks/PROD-09.png" alt="PROD-09 — Ecosystem Compatibility / "Pairs Well With" Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-07"><img src="docs/assets/blocks/PROD-07.png" alt="PROD-07 — Own-SKU / Use-Case Comparison Matrix" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-08"><img src="docs/assets/blocks/PROD-08.png" alt="PROD-08 — Spend-Threshold GWP / Starter Kit Unboxing" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-09"><img src="docs/assets/blocks/PROD-09.png" alt="PROD-09 — Ecosystem Compatibility / &quot;Pairs Well With&quot; Strip" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>PROD-07</code> <b>Own-SKU / Use-Case Comparison Matrix</b><br/><sub>3-column side-by-side comparison of your own flagship SKUs or tiers by occasion, key specs, and price with per-column shop links.</sub></td>
@@ -263,12 +379,12 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>PROD-09</code> <b>Ecosystem Compatibility / "Pairs Well With" Strip</b><br/><sub>Compact horizontal cross-sell rows tagged with device or system compatibility (MagSafe, Fits 20L/30L, Stack Pairing) and quick-add pricing.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-10"><img src="docs/assets/blocks/PROD-10.png" alt="PROD-10 — Apparel Fit Spectrum & Model Stats Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-11"><img src="docs/assets/blocks/PROD-11.png" alt="PROD-11 — Custom Monogram / Engraving / Formula Label Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PROD-12"><img src="docs/assets/blocks/PROD-12.png" alt="PROD-12 — Digital E-Gift Card Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-10"><img src="docs/assets/blocks/PROD-10.png" alt="PROD-10 — Apparel Fit Spectrum &amp; Model Stats Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-11"><img src="docs/assets/blocks/PROD-11.png" alt="PROD-11 — Custom Monogram / Engraving / Formula Label Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PROD-12"><img src="docs/assets/blocks/PROD-12.png" alt="PROD-12 — Digital E-Gift Card Block" width="280" /></a></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>PROD-10</code> <b>Apparel Fit Spectrum & Model Stats Card</b><br/><sub>Eliminates sizing anxiety with a 3-point fit spectrum (Slim / Athletic / Relaxed), model height/weight stats, and a direct Size Finder CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>PROD-10</code> <b>Apparel Fit Spectrum &amp; Model Stats Card</b><br/><sub>Eliminates sizing anxiety with a 3-point fit spectrum (Slim / Athletic / Relaxed), model height/weight stats, and a direct Size Finder CTA.</sub></td>
     <td width="33.33%" valign="top"><code>PROD-11</code> <b>Custom Monogram / Engraving / Formula Label Card</b><br/><sub>Split 50/50 personalization feature highlighting laser engraving, luggage monograms, or custom-blended formula bottle labels.</sub></td>
     <td width="33.33%" valign="top"><code>PROD-12</code> <b>Digital E-Gift Card Block</b><br/><sub>High-converting post-cutoff gifting module with a clean monochrome digital gift card graphic, denomination pills, and instant delivery messaging.</sub></td>
   </tr>
@@ -277,15 +393,15 @@ Click any category below to preview every single block (or browse all 96 interac
 </details>
 
 <details>
-<summary><b>Dynamic Product Blocks</b> (4 blocks — <code>DYN-01</code>, <code>DYN-02</code>, <code>DYN-03</code>, <code>DYN-04</code>)</summary>
+<summary><b>Dynamic Product Blocks</b> (6 blocks — <code>DYN-01</code>, <code>DYN-02</code>, <code>DYN-03</code>, <code>DYN-04</code>, <code>DYN-05</code>, <code>DYN-06</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-01"><img src="docs/assets/blocks/DYN-01.png" alt="DYN-01 — Dynamic Abandoned Cart / Checkout Line Items" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-02"><img src="docs/assets/blocks/DYN-02.png" alt="DYN-02 — Dynamic Browse Abandonment Viewed Item" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-03"><img src="docs/assets/blocks/DYN-03.png" alt="DYN-03 — Dynamic Back-in-Stock / Price Drop Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#DYN-01"><img src="docs/assets/blocks/DYN-01.png" alt="DYN-01 — Dynamic Abandoned Cart / Checkout Line Items" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#DYN-02"><img src="docs/assets/blocks/DYN-02.png" alt="DYN-02 — Dynamic Browse Abandonment Viewed Item" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#DYN-03"><img src="docs/assets/blocks/DYN-03.png" alt="DYN-03 — Dynamic Back-in-Stock / Price Drop Card" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>DYN-01</code> <b>Dynamic Abandoned Cart / Checkout Line Items</b><br/><sub>Klaviyo Django loop iterating over event.extra.line_items with product photo, title, qty, price, and checkout resume CTA.</sub></td>
@@ -293,12 +409,14 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>DYN-03</code> <b>Dynamic Back-in-Stock / Price Drop Card</b><br/><sub>Dynamic alert card for Price Drop or Back-in-Stock triggers showing item image, updated price, and direct buy CTA.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#DYN-04"><img src="docs/assets/blocks/DYN-04.png" alt="DYN-04 — Transactional Order & Shipping Summary Card" width="280" /></a></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#DYN-04"><img src="docs/assets/blocks/DYN-04.png" alt="DYN-04 — Transactional Order &amp; Shipping Summary Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#DYN-05"><img src="docs/assets/blocks/DYN-05.png" alt="DYN-05 — Dynamic Replenishment / 1-Click Reorder Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#DYN-06"><img src="docs/assets/blocks/DYN-06.png" alt="DYN-06 — Transactional Shipping &amp; Delivery Status Card" width="280" /></a></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>DYN-04</code> <b>Transactional Order & Shipping Summary Card</b><br/><sub>Clean Klaviyo transactional receipt card showing order number, dynamic line items, subtotal, shipping address, and track-order CTA.</sub></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>DYN-04</code> <b>Transactional Order &amp; Shipping Summary Card</b><br/><sub>Clean Klaviyo transactional receipt card showing order number, dynamic line items, subtotal, shipping address, and track-order CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>DYN-05</code> <b>Dynamic Replenishment / 1-Click Reorder Card</b><br/><sub>Non-subscriber replenishment card triggered 25–60 days post-purchase with dynamic SKU, days-since-order badge, 1-click reorder CTA, and Subscribe &amp; Save upgrade CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>DYN-06</code> <b>Transactional Shipping &amp; Delivery Status Card</b><br/><sub>High-open-rate shipping tracker with 4-step Outlook-safe progress bar, carrier, monospace tracking number, ETA, shipping address, and Track Package CTA for Shopify, Malomo, Wonderment, and AfterShip.</sub></td>
   </tr>
 </table>
 
@@ -311,8 +429,8 @@ Click any category below to preview every single block (or browse all 96 interac
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#KPF-01"><img src="docs/assets/blocks/KPF-01.png" alt="KPF-01 — 2-Column Klaviyo Catalog Feed" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#KPF-02"><img src="docs/assets/blocks/KPF-02.png" alt="KPF-02 — 3-Column Klaviyo Catalog Feed" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#KPF-01"><img src="docs/assets/blocks/KPF-01.png" alt="KPF-01 — 2-Column Klaviyo Catalog Feed" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#KPF-02"><img src="docs/assets/blocks/KPF-02.png" alt="KPF-02 — 3-Column Klaviyo Catalog Feed" width="280" /></a></td>
     <td width="33.33%"></td>
   </tr>
   <tr>
@@ -331,9 +449,9 @@ Click any category below to preview every single block (or browse all 96 interac
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-01"><img src="docs/assets/blocks/CAT-01.png" alt="CAT-01 — 2×2 Visual Category Grid" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-02"><img src="docs/assets/blocks/CAT-02.png" alt="CAT-02 — Horizontal 3-Tile Category Strip" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-03"><img src="docs/assets/blocks/CAT-03.png" alt="CAT-03 — Category Pill / Button Nav Row" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CAT-01"><img src="docs/assets/blocks/CAT-01.png" alt="CAT-01 — 2×2 Visual Category Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CAT-02"><img src="docs/assets/blocks/CAT-02.png" alt="CAT-02 — Horizontal 3-Tile Category Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CAT-03"><img src="docs/assets/blocks/CAT-03.png" alt="CAT-03 — Category Pill / Button Nav Row" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>CAT-01</code> <b>2×2 Visual Category Grid</b><br/><sub>Four clickable collection cards guiding browsers to their preferred category.</sub></td>
@@ -341,8 +459,8 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>CAT-03</code> <b>Category Pill / Button Nav Row</b><br/><sub>Clean full-width stacked or inline category links for high-click-rate mobile browsing.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-04"><img src="docs/assets/blocks/CAT-04.png" alt="CAT-04 — Story-Bubble Circular Category Nav Strip" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CAT-05"><img src="docs/assets/blocks/CAT-05.png" alt="CAT-05 — Shop-by-Price / Gift Guide Tier Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CAT-04"><img src="docs/assets/blocks/CAT-04.png" alt="CAT-04 — Story-Bubble Circular Category Nav Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CAT-05"><img src="docs/assets/blocks/CAT-05.png" alt="CAT-05 — Shop-by-Price / Gift Guide Tier Grid" width="280" /></a></td>
     <td width="33.33%"></td>
   </tr>
   <tr>
@@ -355,15 +473,15 @@ Click any category below to preview every single block (or browse all 96 interac
 </details>
 
 <details>
-<summary><b>Coupon & Offer Blocks</b> (7 blocks — <code>CPN-01</code>, <code>CPN-02</code>, <code>CPN-03</code>, <code>CPN-04</code>, <code>CPN-05</code>, <code>CPN-06</code>, <code>CPN-07</code>)</summary>
+<summary><b>Coupon &amp; Offer Blocks</b> (7 blocks — <code>CPN-01</code>, <code>CPN-02</code>, <code>CPN-03</code>, <code>CPN-04</code>, <code>CPN-05</code>, <code>CPN-06</code>, <code>CPN-07</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-01"><img src="docs/assets/blocks/CPN-01.png" alt="CPN-01 — Dynamic Klaviyo Coupon Dashed Box" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-02"><img src="docs/assets/blocks/CPN-02.png" alt="CPN-02 — Tiered Savings Breakdown" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-03"><img src="docs/assets/blocks/CPN-03.png" alt="CPN-03 — Secondary Dark Promo Banner" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CPN-01"><img src="docs/assets/blocks/CPN-01.png" alt="CPN-01 — Dynamic Klaviyo Coupon Dashed Box" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CPN-02"><img src="docs/assets/blocks/CPN-02.png" alt="CPN-02 — Tiered Savings Breakdown" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CPN-03"><img src="docs/assets/blocks/CPN-03.png" alt="CPN-03 — Secondary Dark Promo Banner" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>CPN-01</code> <b>Dynamic Klaviyo Coupon Dashed Box</b><br/><sub>High-clarity offer callout featuring Klaviyo unique coupon code tag, monospace code display, expiry note, and CTA.</sub></td>
@@ -371,9 +489,9 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>CPN-03</code> <b>Secondary Dark Promo Banner</b><br/><sub>Compact high-contrast mid-email promo callout for secondary perks or free gift with purchase.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-04"><img src="docs/assets/blocks/CPN-04.png" alt="CPN-04 — Cost-Per-Serving / Itemized Receipt Savings Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-05"><img src="docs/assets/blocks/CPN-05.png" alt="CPN-05 — Gamified "Click to Reveal" Mystery Gift Block" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-06"><img src="docs/assets/blocks/CPN-06.png" alt="CPN-06 — Dual-Offer Comparison (Subscribe vs. One-Time)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CPN-04"><img src="docs/assets/blocks/CPN-04.png" alt="CPN-04 — Cost-Per-Serving / Itemized Receipt Savings Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CPN-05"><img src="docs/assets/blocks/CPN-05.png" alt="CPN-05 — Gamified &quot;Click to Reveal&quot; Mystery Gift Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CPN-06"><img src="docs/assets/blocks/CPN-06.png" alt="CPN-06 — Dual-Offer Comparison (Subscribe vs. One-Time)" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>CPN-04</code> <b>Cost-Per-Serving / Itemized Receipt Savings Card</b><br/><sub>Monospace itemized-receipt value anchor contrasting daily cost against status-quo alternatives ($1.33/day vs $6.25 coffee shop).</sub></td>
@@ -381,71 +499,73 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>CPN-06</code> <b>Dual-Offer Comparison (Subscribe vs. One-Time)</b><br/><sub>Side-by-side sale offer box contrasting subscription savings (40% OFF) against one-time purchase discounts (20% OFF) to maximize LTV.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CPN-07"><img src="docs/assets/blocks/CPN-07.png" alt="CPN-07 — Daily Deal Strip & Stacked Promo Jump-List" width="280" /></a></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CPN-07"><img src="docs/assets/blocks/CPN-07.png" alt="CPN-07 — Daily Deal Strip &amp; Stacked Promo Jump-List" width="280" /></a></td>
+    <td width="33.33%"></td>
+    <td width="33.33%"></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>CPN-07</code> <b>Daily Deal Strip & Stacked Promo Jump-List</b><br/><sub>Featured Deal-of-the-Day spotlight strip paired with a high-contrast dark stacked promo index with right-aligned chevron links.</sub></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>CPN-07</code> <b>Daily Deal Strip &amp; Stacked Promo Jump-List</b><br/><sub>Featured Deal-of-the-Day spotlight strip paired with a high-contrast dark stacked promo index with right-aligned chevron links.</sub></td>
+    <td width="33.33%"></td>
+    <td width="33.33%"></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>CTA & Conversion</b> (6 blocks — <code>CTA-01</code>, <code>CTA-02</code>, <code>CTA-03</code>, <code>CTA-04</code>, <code>CTA-05</code>, <code>CTA-06</code>)</summary>
+<summary><b>CTA &amp; Conversion</b> (6 blocks — <code>CTA-01</code>, <code>CTA-02</code>, <code>CTA-03</code>, <code>CTA-04</code>, <code>CTA-05</code>, <code>CTA-06</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-01"><img src="docs/assets/blocks/CTA-01.png" alt="CTA-01 — High-Contrast Centered CTA Band" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-02"><img src="docs/assets/blocks/CTA-02.png" alt="CTA-02 — Dual-Path Split CTA (Stay vs. Opt-Down)" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-03"><img src="docs/assets/blocks/CTA-03.png" alt="CTA-03 — Risk-Reversal 30-Day Guarantee Seal" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CTA-01"><img src="docs/assets/blocks/CTA-01.png" alt="CTA-01 — High-Contrast Centered CTA Band" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CTA-02"><img src="docs/assets/blocks/CTA-02.png" alt="CTA-02 — Dual-Path Split CTA (Stay vs. Opt-Down)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CTA-03"><img src="docs/assets/blocks/CTA-03.png" alt="CTA-03 — Risk-Reversal 30-Day Guarantee Seal" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>CTA-01</code> <b>High-Contrast Centered CTA Band</b><br/><sub>Clean closing conversion band with short nudge and single bulletproof CTA.</sub></td>
-    <td width="33.33%" valign="top"><code>CTA-02</code> <b>Dual-Path Split CTA (Stay vs. Opt-Down)</b><br/><sub>Two clean actions (Primary Keep Me In + Secondary Unsubscribe/Less Often) ideal for Sunset & Winback flows.</sub></td>
-    <td width="33.33%" valign="top"><code>CTA-03</code> <b>Risk-Reversal 30-Day Guarantee Seal</b><br/><sub>High-trust guarantee & concierge block placed near cart/checkout CTAs to eliminate purchase anxiety.</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-02</code> <b>Dual-Path Split CTA (Stay vs. Opt-Down)</b><br/><sub>Two clean actions (Primary Keep Me In + Secondary Unsubscribe/Less Often) ideal for Sunset &amp; Winback flows.</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-03</code> <b>Risk-Reversal 30-Day Guarantee Seal</b><br/><sub>High-trust guarantee &amp; concierge block placed near cart/checkout CTAs to eliminate purchase anxiety.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-04"><img src="docs/assets/blocks/CTA-04.png" alt="CTA-04 — Quiz / Protocol Finder Entry Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-05"><img src="docs/assets/blocks/CTA-05.png" alt="CTA-05 — HSA/FSA Eligibility & 0% APR BNPL Strip" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#CTA-06"><img src="docs/assets/blocks/CTA-06.png" alt="CTA-06 — Multi-Audience Split CTA Row & Dual-Intent CTAs" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CTA-04"><img src="docs/assets/blocks/CTA-04.png" alt="CTA-04 — Quiz / Protocol Finder Entry Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CTA-05"><img src="docs/assets/blocks/CTA-05.png" alt="CTA-05 — HSA/FSA Eligibility &amp; 0% APR BNPL Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#CTA-06"><img src="docs/assets/blocks/CTA-06.png" alt="CTA-06 — Multi-Audience Split CTA Row &amp; Dual-Intent CTAs" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>CTA-04</code> <b>Quiz / Protocol Finder Entry Card</b><br/><sub>Framed card-in-canvas driving undecided subscribers into a 60-second Product Quiz, Supplement Stack Builder, or Carry Finder.</sub></td>
-    <td width="33.33%" valign="top"><code>CTA-05</code> <b>HSA/FSA Eligibility & 0% APR BNPL Strip</b><br/><sub>High-AOV purchase-friction reducer combining pre-tax HSA/FSA eligibility (Truemed) with 0% APR monthly financing (Affirm / Shop Pay).</sub></td>
-    <td width="33.33%" valign="top"><code>CTA-06</code> <b>Multi-Audience Split CTA Row & Dual-Intent CTAs</b><br/><sub>3-button horizontal audience splitter (Shop Women / Shop Men / Shop Kids) plus dual-intent hero routing (Get Started / Learn More).</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-05</code> <b>HSA/FSA Eligibility &amp; 0% APR BNPL Strip</b><br/><sub>High-AOV purchase-friction reducer combining pre-tax HSA/FSA eligibility (Truemed) with 0% APR monthly financing (Affirm / Shop Pay).</sub></td>
+    <td width="33.33%" valign="top"><code>CTA-06</code> <b>Multi-Audience Split CTA Row &amp; Dual-Intent CTAs</b><br/><sub>3-button horizontal audience splitter (Shop Women / Shop Men / Shop Kids) plus dual-intent hero routing (Get Started / Learn More).</sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Brand & Comparison</b> (6 blocks — <code>BRND-01</code>, <code>BRND-02</code>, <code>BRND-03</code>, <code>BRND-04</code>, <code>BRND-05</code>, <code>BRND-06</code>)</summary>
+<summary><b>Brand &amp; Comparison</b> (6 blocks — <code>BRND-01</code>, <code>BRND-02</code>, <code>BRND-03</code>, <code>BRND-04</code>, <code>BRND-05</code>, <code>BRND-06</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-01"><img src="docs/assets/blocks/BRND-01.png" alt="BRND-01 — 3-Column USP Value Prop Bar" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-02"><img src="docs/assets/blocks/BRND-02.png" alt="BRND-02 — "Us vs. Them" Comparison Table" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-03"><img src="docs/assets/blocks/BRND-03.png" alt="BRND-03 — Brand Mission / Values Manifesto Callout" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BRND-01"><img src="docs/assets/blocks/BRND-01.png" alt="BRND-01 — 3-Column USP Value Prop Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BRND-02"><img src="docs/assets/blocks/BRND-02.png" alt="BRND-02 — &quot;Us vs. Them&quot; Comparison Table" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BRND-03"><img src="docs/assets/blocks/BRND-03.png" alt="BRND-03 — Brand Mission / Values Manifesto Callout" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>BRND-01</code> <b>3-Column USP Value Prop Bar</b><br/><sub>Three crisp trust pillars with clean typographic icons (no broken icon PNGs) and concise 2-line captions.</sub></td>
     <td width="33.33%" valign="top"><code>BRND-02</code> <b>"Us vs. Them" Comparison Table</b><br/><sub>High-converting DTC objection-buster contrasting your brand against conventional alternatives.</sub></td>
-    <td width="33.33%" valign="top"><code>BRND-03</code> <b>Brand Mission / Values Manifesto Callout</b><br/><sub>Editorial dark-accent manifesto block anchoring brand identity in Welcome & Storytelling sends.</sub></td>
+    <td width="33.33%" valign="top"><code>BRND-03</code> <b>Brand Mission / Values Manifesto Callout</b><br/><sub>Editorial dark-accent manifesto block anchoring brand identity in Welcome &amp; Storytelling sends.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-04"><img src="docs/assets/blocks/BRND-04.png" alt="BRND-04 — Certifications & Ingredient Traceability Module" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-05"><img src="docs/assets/blocks/BRND-05.png" alt="BRND-05 — Omnichannel Retail & Marketplace Locator Strip" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#BRND-06"><img src="docs/assets/blocks/BRND-06.png" alt="BRND-06 — Social Impact / 1-for-1 Give-Back Counter Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BRND-04"><img src="docs/assets/blocks/BRND-04.png" alt="BRND-04 — Certifications &amp; Ingredient Traceability Module" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BRND-05"><img src="docs/assets/blocks/BRND-05.png" alt="BRND-05 — Omnichannel Retail &amp; Marketplace Locator Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#BRND-06"><img src="docs/assets/blocks/BRND-06.png" alt="BRND-06 — Social Impact / 1-for-1 Give-Back Counter Block" width="280" /></a></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>BRND-04</code> <b>Certifications & Ingredient Traceability Module</b><br/><sub>Third-party testing badge strip (NSF Certified, GMP, B-Corp, Lab Tested) paired with an ingredient origin traceability table.</sub></td>
-    <td width="33.33%" valign="top"><code>BRND-05</code> <b>Omnichannel Retail & Marketplace Locator Strip</b><br/><sub>Retail credibility strip showcasing brick-and-mortar and marketplace availability (Target, Whole Foods, Amazon Prime) with a Store Locator CTA.</sub></td>
+    <td width="33.33%" valign="top"><code>BRND-04</code> <b>Certifications &amp; Ingredient Traceability Module</b><br/><sub>Third-party testing badge strip (NSF Certified, GMP, B-Corp, Lab Tested) paired with an ingredient origin traceability table.</sub></td>
+    <td width="33.33%" valign="top"><code>BRND-05</code> <b>Omnichannel Retail &amp; Marketplace Locator Strip</b><br/><sub>Retail credibility strip showcasing brick-and-mortar and marketplace availability (Target, Whole Foods, Amazon Prime) with a Store Locator CTA.</sub></td>
     <td width="33.33%" valign="top"><code>BRND-06</code> <b>Social Impact / 1-for-1 Give-Back Counter Block</b><br/><sub>Mission-driven impact milestone block (e.g., 100M+ donated) with a 3-step You Buy → We Match → Impact Grows visual breakdown.</sub></td>
   </tr>
 </table>
@@ -453,65 +573,65 @@ Click any category below to preview every single block (or browse all 96 interac
 </details>
 
 <details>
-<summary><b>Testimonials & Reviews</b> (6 blocks — <code>REV-01</code>, <code>REV-02</code>, <code>REV-03</code>, <code>REV-04</code>, <code>REV-05</code>, <code>REV-06</code>)</summary>
+<summary><b>Testimonials &amp; Reviews</b> (6 blocks — <code>REV-01</code>, <code>REV-02</code>, <code>REV-03</code>, <code>REV-04</code>, <code>REV-05</code>, <code>REV-06</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-01"><img src="docs/assets/blocks/REV-01.png" alt="REV-01 — 5-Star Featured Quote Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-02"><img src="docs/assets/blocks/REV-02.png" alt="REV-02 — 2-Column Verified Customer Reviews" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-03"><img src="docs/assets/blocks/REV-03.png" alt="REV-03 — Before & After Visual Proof Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#REV-01"><img src="docs/assets/blocks/REV-01.png" alt="REV-01 — 5-Star Featured Quote Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#REV-02"><img src="docs/assets/blocks/REV-02.png" alt="REV-02 — 2-Column Verified Customer Reviews" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#REV-03"><img src="docs/assets/blocks/REV-03.png" alt="REV-03 — Before &amp; After Visual Proof Block" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>REV-01</code> <b>5-Star Featured Quote Card</b><br/><sub>High-impact verified customer review with 5-star rating, pull-quote, and reviewer attribution.</sub></td>
     <td width="33.33%" valign="top"><code>REV-02</code> <b>2-Column Verified Customer Reviews</b><br/><sub>Side-by-side customer reviews stacking cleanly on mobile for social proof density.</sub></td>
-    <td width="33.33%" valign="top"><code>REV-03</code> <b>Before & After Visual Proof Block</b><br/><sub>Side-by-side transformation card with timeframe labels and honest clinical/customer caption.</sub></td>
+    <td width="33.33%" valign="top"><code>REV-03</code> <b>Before &amp; After Visual Proof Block</b><br/><sub>Side-by-side transformation card with timeframe labels and honest clinical/customer caption.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-04"><img src="docs/assets/blocks/REV-04.png" alt="REV-04 — UGC 3-Photo Community Strip" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-05"><img src="docs/assets/blocks/REV-05.png" alt="REV-05 — Expert / Medical Advisory / Author Spotlight Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#REV-06"><img src="docs/assets/blocks/REV-06.png" alt="REV-06 — 1-Click Star Rating / Review Request & NPS Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#REV-04"><img src="docs/assets/blocks/REV-04.png" alt="REV-04 — UGC 3-Photo Community Strip" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#REV-05"><img src="docs/assets/blocks/REV-05.png" alt="REV-05 — Expert / Medical Advisory / Author Spotlight Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#REV-06"><img src="docs/assets/blocks/REV-06.png" alt="REV-06 — 1-Click Star Rating / Review Request &amp; NPS Block" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>REV-04</code> <b>UGC 3-Photo Community Strip</b><br/><sub>Three square lifestyle/UGC tiles with social handle CTA for community warmth.</sub></td>
     <td width="33.33%" valign="top"><code>REV-05</code> <b>Expert / Medical Advisory / Author Spotlight Card</b><br/><sub>Credentialed authority card featuring a circular portrait, MD/PhD/CEO/Athlete credentials, and scientific endorsement pull-quote.</sub></td>
-    <td width="33.33%" valign="top"><code>REV-06</code> <b>1-Click Star Rating / Review Request & NPS Block</b><br/><sub>Post-purchase review collection block with 5 clickable star rating tiles wired for Klaviyo Reviews, Okendo, Junip, or Yotpo.</sub></td>
+    <td width="33.33%" valign="top"><code>REV-06</code> <b>1-Click Star Rating / Review Request &amp; NPS Block</b><br/><sub>Post-purchase review collection block with 5 clickable star rating tiles wired for Klaviyo Reviews, Okendo, Junip, or Yotpo.</sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Social Proof & Retention</b> (14 blocks — <code>RET-01</code>, <code>RET-02</code>, <code>RET-03</code>, <code>RET-04</code>, <code>RET-05</code>, <code>RET-05B</code>, <code>RET-06</code>, <code>RET-07</code>, <code>RET-08</code>, <code>RET-09</code>, <code>RET-10</code>, <code>RET-11</code>, <code>RET-12</code>, <code>RET-13</code>)</summary>
+<summary><b>Social Proof &amp; Retention</b> (15 blocks — <code>RET-01</code>, <code>RET-02</code>, <code>RET-03</code>, <code>RET-04</code>, <code>RET-05</code>, <code>RET-05B</code>, <code>RET-06</code>, <code>RET-07</code>, <code>RET-08</code>, <code>RET-09</code>, <code>RET-10</code>, <code>RET-11</code>, <code>RET-12</code>, <code>RET-13</code>, <code>RET-14</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-01"><img src="docs/assets/blocks/RET-01.png" alt="RET-01 — "As Seen In" Press Logo Bar + Pull Quote" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-02"><img src="docs/assets/blocks/RET-02.png" alt="RET-02 — Proof-Stat 3-Metric Counter Bar" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-03"><img src="docs/assets/blocks/RET-03.png" alt="RET-03 — SMS Cross-Promotion Block (Tap-to-Text)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-01"><img src="docs/assets/blocks/RET-01.png" alt="RET-01 — &quot;As Seen In&quot; Press Logo Bar + Pull Quote" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-02"><img src="docs/assets/blocks/RET-02.png" alt="RET-02 — Proof-Stat 3-Metric Counter Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-03"><img src="docs/assets/blocks/RET-03.png" alt="RET-03 — SMS Cross-Promotion Block (Tap-to-Text)" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>RET-01</code> <b>"As Seen In" Press Logo Bar + Pull Quote</b><br/><sub>Editorial third-party press validation strip with clean live-text typographic mastheads + featured quote.</sub></td>
     <td width="33.33%" valign="top"><code>RET-02</code> <b>Proof-Stat 3-Metric Counter Bar</b><br/><sub>Three bold clinical or customer metrics arranged horizontally for instant visual credibility.</sub></td>
-    <td width="33.33%" valign="top"><code>RET-03</code> <b>SMS Cross-Promotion Block (Tap-to-Text)</b><br/><sub>Migrates email subscribers onto owned SMS using mobile sms:// tap-to-text CTA for VIP drops & instant credit.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-03</code> <b>SMS Cross-Promotion Block (Tap-to-Text)</b><br/><sub>Migrates email subscribers onto owned SMS using mobile sms:// tap-to-text CTA for VIP drops &amp; instant credit.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-04"><img src="docs/assets/blocks/RET-04.png" alt="RET-04 — Referral Block ("Give $20, Get $20")" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-05"><img src="docs/assets/blocks/RET-05.png" alt="RET-05 — Subscribe & Save Auto-Delivery Perks" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-05B"><img src="docs/assets/blocks/RET-05B.png" alt="RET-05B — Loyalty Points & Store Credit Balance Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-04"><img src="docs/assets/blocks/RET-04.png" alt="RET-04 — Referral Block (&quot;Give $20, Get $20&quot;)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-05"><img src="docs/assets/blocks/RET-05.png" alt="RET-05 — Subscribe &amp; Save Auto-Delivery Perks" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-05B"><img src="docs/assets/blocks/RET-05B.png" alt="RET-05B — Loyalty Points &amp; Store Credit Balance Card" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>RET-04</code> <b>Referral Block ("Give $20, Get $20")</b><br/><sub>High-LTV post-purchase referral block with 3-step breakdown and referral link CTA.</sub></td>
-    <td width="33.33%" valign="top"><code>RET-05</code> <b>Subscribe & Save Auto-Delivery Perks</b><br/><sub>Converts repeat buyers onto recurring subscriptions (Recharge / Skio / Stay AI) with flexibility callouts.</sub></td>
-    <td width="33.33%" valign="top"><code>RET-05B</code> <b>Loyalty Points & Store Credit Balance Card</b><br/><sub>Dynamic rewards & expiring store credit card for Rise.ai, Yotpo, or Smile.io Klaviyo flows.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-05</code> <b>Subscribe &amp; Save Auto-Delivery Perks</b><br/><sub>Converts repeat buyers onto recurring subscriptions (Recharge / Skio / Stay AI) with flexibility callouts.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-05B</code> <b>Loyalty Points &amp; Store Credit Balance Card</b><br/><sub>Dynamic rewards &amp; expiring store credit card for Rise.ai, Yotpo, or Smile.io Klaviyo flows.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-06"><img src="docs/assets/blocks/RET-06.png" alt="RET-06 — 1-Click Zero-Party Data Poll (Klaviyo Property Link)" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-07"><img src="docs/assets/blocks/RET-07.png" alt="RET-07 — Video Thumbnail Block with Play Overlay" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-08"><img src="docs/assets/blocks/RET-08.png" alt="RET-08 — Order / Shipping Milestone Progress Bar" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-06"><img src="docs/assets/blocks/RET-06.png" alt="RET-06 — 1-Click Zero-Party Data Poll (Klaviyo Property Link)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-07"><img src="docs/assets/blocks/RET-07.png" alt="RET-07 — Video Thumbnail Block with Play Overlay" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-08"><img src="docs/assets/blocks/RET-08.png" alt="RET-08 — Order / Shipping Milestone Progress Bar" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>RET-06</code> <b>1-Click Zero-Party Data Poll (Klaviyo Property Link)</b><br/><sub>Works in EVERY inbox without AMP: clicking any option updates a Klaviyo profile property via {% update_property_link %}.</sub></td>
@@ -519,101 +639,103 @@ Click any category below to preview every single block (or browse all 96 interac
     <td width="33.33%" valign="top"><code>RET-08</code> <b>Order / Shipping Milestone Progress Bar</b><br/><sub>Clean 3-step visual tracker (Ordered → Packed → On The Way) for Post-Purchase onboarding emails.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-09"><img src="docs/assets/blocks/RET-09.png" alt="RET-09 — Results / Habit Milestone Timeline (Day 1 to Month 3)" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-10"><img src="docs/assets/blocks/RET-10.png" alt="RET-10 — Interactive Visual Product Poll Grid" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-11"><img src="docs/assets/blocks/RET-11.png" alt="RET-11 — Early-Access SMS Mockup & Mobile App Drop Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-09"><img src="docs/assets/blocks/RET-09.png" alt="RET-09 — Results / Habit Milestone Timeline (Day 1 to Month 3)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-10"><img src="docs/assets/blocks/RET-10.png" alt="RET-10 — Interactive Visual Product Poll Grid" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-11"><img src="docs/assets/blocks/RET-11.png" alt="RET-11 — Early-Access SMS Mockup &amp; Mobile App Drop Card" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>RET-09</code> <b>Results / Habit Milestone Timeline (Day 1 to Month 3)</b><br/><sub>Sets realistic expectations and builds subscription retention by mapping biological or habit milestones across Day 1, Month 1, and Month 3.</sub></td>
     <td width="33.33%" valign="top"><code>RET-10</code> <b>Interactive Visual Product Poll Grid</b><br/><sub>3-tile visual SKU poll wired to Klaviyo {% update_property_link %} so tapping any product records subscriber buying intent automatically.</sub></td>
-    <td width="33.33%" valign="top"><code>RET-11</code> <b>Early-Access SMS Mockup & Mobile App Drop Card</b><br/><sub>High-converting simulated phone-input SMS early-access box paired with an app-exclusive drop and raffle callout.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-11</code> <b>Early-Access SMS Mockup &amp; Mobile App Drop Card</b><br/><sub>High-converting simulated phone-input SMS early-access box paired with an app-exclusive drop and raffle callout.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-12"><img src="docs/assets/blocks/RET-12.png" alt="RET-12 — Personal Data / Biometric App Recap Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#RET-13"><img src="docs/assets/blocks/RET-13.png" alt="RET-13 — VIP Club Gate & Challenge / Giveaway Card" width="280" /></a></td>
-    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-12"><img src="docs/assets/blocks/RET-12.png" alt="RET-12 — Personal Data / Biometric App Recap Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-13"><img src="docs/assets/blocks/RET-13.png" alt="RET-13 — VIP Club Gate &amp; Challenge / Giveaway Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#RET-14"><img src="docs/assets/blocks/RET-14.png" alt="RET-14 — Loyalty VIP Tier Status &amp; Progress Bar Card" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>RET-12</code> <b>Personal Data / Biometric App Recap Card</b><br/><sub>Dark-surface personal KPI dashboard (Monthly Wrapped, Sleep Score, Strain, Streak) driving companion app re-engagement and retention.</sub></td>
-    <td width="33.33%" valign="top"><code>RET-13</code> <b>VIP Club Gate & Challenge / Giveaway Card</b><br/><sub>High-contrast membership signup gate or sweepstakes/challenge entry block complete with official No Purchase Necessary fine-print bar.</sub></td>
-    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>RET-13</code> <b>VIP Club Gate &amp; Challenge / Giveaway Card</b><br/><sub>High-contrast membership signup gate or sweepstakes/challenge entry block complete with official No Purchase Necessary fine-print bar.</sub></td>
+    <td width="33.33%" valign="top"><code>RET-14</code> <b>Loyalty VIP Tier Status &amp; Progress Bar Card</b><br/><sub>VIP tier status card with current tier pill, points balance, Outlook-safe HTML progress bar to next tier, and 3-column perks matrix for Yotpo Loyalty, Smile.io, LoyaltyLion, and Rivo.</sub></td>
   </tr>
 </table>
 
 </details>
 
 <details open>
-<summary><b>Subscription & Billing</b> (2 blocks — <code>SUB-01</code>, <code>SUB-02</code>)</summary>
+<summary><b>Subscription &amp; Billing</b> (3 blocks — <code>SUB-01</code>, <code>SUB-02</code>, <code>SUB-03</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUB-01"><img src="docs/assets/blocks/SUB-01.png" alt="SUB-01 — Upcoming Subscription Action Card" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUB-02"><img src="docs/assets/blocks/SUB-02.png" alt="SUB-02 — Failed Payment / Expiring Card Dunning Card" width="280" /></a></td>
-    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#SUB-01"><img src="docs/assets/blocks/SUB-01.png" alt="SUB-01 — Upcoming Subscription Action Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#SUB-02"><img src="docs/assets/blocks/SUB-02.png" alt="SUB-02 — Failed Payment / Expiring Card Dunning Card" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#SUB-03"><img src="docs/assets/blocks/SUB-03.png" alt="SUB-03 — Cancelled Subscription Winback &amp; 1-Click Reactivation Card" width="280" /></a></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>SUB-01</code> <b>Upcoming Subscription Action Card</b><br/><sub>Active-subscriber retention card (Recharge / Skio / Stay AI) showing next refill date, SKU, and 1-click Swap, Skip, Delay, or Add-On CTAs.</sub></td>
     <td width="33.33%" valign="top"><code>SUB-02</code> <b>Failed Payment / Expiring Card Dunning Card</b><br/><sub>High-trust billing recovery alert for failed payments or expiring cards to prevent involuntary Recharge / Skio / Stay AI subscription churn.</sub></td>
-    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>SUB-03</code> <b>Cancelled Subscription Winback &amp; 1-Click Reactivation Card</b><br/><sub>Churned-subscriber winback card featuring cancelled SKU, comeback offer callout, 1-click magic-link reactivation CTA, cadence swap link, and Klaviyo update_property_link churn-reason tap for Recharge, Skio, Loop, and Stay AI.</sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Footers & Plain-Text</b> (7 blocks — <code>FTR-01</code>, <code>FTR-02</code>, <code>FTR-03</code>, <code>FTR-04</code>, <code>FTR-05</code>, <code>PLAIN-01</code>, <code>PLAIN-02</code>)</summary>
+<summary><b>Footers &amp; Plain-Text</b> (7 blocks — <code>FTR-01</code>, <code>FTR-02</code>, <code>FTR-03</code>, <code>FTR-04</code>, <code>FTR-05</code>, <code>PLAIN-01</code>, <code>PLAIN-02</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-01"><img src="docs/assets/blocks/FTR-01.png" alt="FTR-01 — Full DTC Footer (Nav, Social & Klaviyo Compliance)" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-02"><img src="docs/assets/blocks/FTR-02.png" alt="FTR-02 — Minimal Editorial Footer" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-03"><img src="docs/assets/blocks/FTR-03.png" alt="FTR-03 — Plain-Text Compliance Sign-Off Footer" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#FTR-01"><img src="docs/assets/blocks/FTR-01.png" alt="FTR-01 — Full DTC Footer (Nav, Social &amp; Klaviyo Compliance)" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#FTR-02"><img src="docs/assets/blocks/FTR-02.png" alt="FTR-02 — Minimal Editorial Footer" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#FTR-03"><img src="docs/assets/blocks/FTR-03.png" alt="FTR-03 — Plain-Text Compliance Sign-Off Footer" width="280" /></a></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>FTR-01</code> <b>Full DTC Footer (Nav, Social & Klaviyo Compliance)</b><br/><sub>Complete dark-band DTC footer with nav links, social links, reason-for-receiving, org address, and required Klaviyo unsubscribe tags.</sub></td>
+    <td width="33.33%" valign="top"><code>FTR-01</code> <b>Full DTC Footer (Nav, Social &amp; Klaviyo Compliance)</b><br/><sub>Complete dark-band DTC footer with nav links, social links, reason-for-receiving, org address, and required Klaviyo unsubscribe tags.</sub></td>
     <td width="33.33%" valign="top"><code>FTR-02</code> <b>Minimal Editorial Footer</b><br/><sub>Lightweight surface-tinted footer for newsletters, sunset flows, and clean editorial sends.</sub></td>
     <td width="33.33%" valign="top"><code>FTR-03</code> <b>Plain-Text Compliance Sign-Off Footer</b><br/><sub>Left-aligned minimal compliance line paired with PLAIN-01 personal founder notes.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-04"><img src="docs/assets/blocks/FTR-04.png" alt="FTR-04 — FDA & Clinical Footnote Compliance Band" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#FTR-05"><img src="docs/assets/blocks/FTR-05.png" alt="FTR-05 — Mobile-First Stacked Chevron Nav Footer" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PLAIN-01"><img src="docs/assets/blocks/PLAIN-01.png" alt="PLAIN-01 — 1:1 Plain-Text Personal Founder Email" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#FTR-04"><img src="docs/assets/blocks/FTR-04.png" alt="FTR-04 — FDA &amp; Clinical Footnote Compliance Band" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#FTR-05"><img src="docs/assets/blocks/FTR-05.png" alt="FTR-05 — Mobile-First Stacked Chevron Nav Footer" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PLAIN-01"><img src="docs/assets/blocks/PLAIN-01.png" alt="PLAIN-01 — 1:1 Plain-Text Personal Founder Email" width="280" /></a></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>FTR-04</code> <b>FDA & Clinical Footnote Compliance Band</b><br/><sub>Mandatory US supplement & wellness compliance module featuring the bordered FDA disclaimer box and numbered clinical citation footnotes.</sub></td>
+    <td width="33.33%" valign="top"><code>FTR-04</code> <b>FDA &amp; Clinical Footnote Compliance Band</b><br/><sub>Mandatory US supplement &amp; wellness compliance module featuring the bordered FDA disclaimer box and numbered clinical citation footnotes.</sub></td>
     <td width="33.33%" valign="top"><code>FTR-05</code> <b>Mobile-First Stacked Chevron Nav Footer</b><br/><sub>App-style dark footer with full-width tap-friendly stacked navigation rows, right chevrons, and required Klaviyo compliance tags.</sub></td>
     <td width="33.33%" valign="top"><code>PLAIN-01</code> <b>1:1 Plain-Text Personal Founder Email</b><br/><sub>Zero-chrome personal email layout for ultra-high deliverability, reply rates, and VIP/Welcome #3/Winback.</sub></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#PLAIN-02"><img src="docs/assets/blocks/PLAIN-02.png" alt="PLAIN-02 — Research-TOC & Linked Directory Hybrid Letter" width="280" /></a></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#PLAIN-02"><img src="docs/assets/blocks/PLAIN-02.png" alt="PLAIN-02 — Research-TOC &amp; Linked Directory Hybrid Letter" width="280" /></a></td>
+    <td width="33.33%"></td>
+    <td width="33.33%"></td>
   </tr>
   <tr>
-    <td width="33.33%" valign="top"><code>PLAIN-02</code> <b>Research-TOC & Linked Directory Hybrid Letter</b><br/><sub>High-deliverability personal or research letter featuring a thin masthead, "In this email:" bulleted summary box, and direct SKU links.</sub></td>
-    <td width="33.33%"></td>    <td width="33.33%"></td>
+    <td width="33.33%" valign="top"><code>PLAIN-02</code> <b>Research-TOC &amp; Linked Directory Hybrid Letter</b><br/><sub>High-deliverability personal or research letter featuring a thin masthead, "In this email:" bulleted summary box, and direct SKU links.</sub></td>
+    <td width="33.33%"></td>
+    <td width="33.33%"></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>Support & FAQ</b> (2 blocks — <code>SUP-01</code>, <code>SUP-02</code>)</summary>
+<summary><b>Support &amp; FAQ</b> (2 blocks — <code>SUP-01</code>, <code>SUP-02</code>)</summary>
 
 <br>
 
 <table>
   <tr>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUP-01"><img src="docs/assets/blocks/SUP-01.png" alt="SUP-01 — Customer Care / Concierge Block" width="280" /></a></td>
-    <td width="33.33%" valign="top" align="center"><a href="docs/index.html#SUP-02"><img src="docs/assets/blocks/SUP-02.png" alt="SUP-02 — Compact FAQ Q&A Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#SUP-01"><img src="docs/assets/blocks/SUP-01.png" alt="SUP-01 — Customer Care / Concierge Block" width="280" /></a></td>
+    <td width="33.33%" valign="top" align="center"><a href="https://flowcandy.github.io/email-design-system/#SUP-02"><img src="docs/assets/blocks/SUP-02.png" alt="SUP-02 — Compact FAQ Q&amp;A Block" width="280" /></a></td>
     <td width="33.33%"></td>
   </tr>
   <tr>
     <td width="33.33%" valign="top"><code>SUP-01</code> <b>Customer Care / Concierge Block</b><br/><sub>Friendly human-support block encouraging replies for shade matching, sizing, or order help.</sub></td>
-    <td width="33.33%" valign="top"><code>SUP-02</code> <b>Compact FAQ Q&A Block</b><br/><sub>Three crisp Q&A items answering top purchase objections (shipping, sensitive skin, returns).</sub></td>
+    <td width="33.33%" valign="top"><code>SUP-02</code> <b>Compact FAQ Q&amp;A Block</b><br/><sub>Three crisp Q&amp;A items answering top purchase objections (shipping, sensitive skin, returns).</sub></td>
     <td width="33.33%"></td>
   </tr>
 </table>
@@ -622,60 +744,17 @@ Click any category below to preview every single block (or browse all 96 interac
 
 ---
 
-## How to Make It Look Like Your Brand
+## Why I Built It
 
-The whole point is to take these modular blocks and design them around **your** brand. Out of the box, they're intentionally just **black and white** so they never look like someone else's template.
+Design has been the hardest thing for my agency to replicate with AI, and I've seen a lot of AI slop out there. Part of the problem is that there's been no open-source skill with deep foundational context on what it actually takes to build modular, inbox-safe emails at scale — **before** you even move into adding your brand DNA.
 
-### The Flow
-
-> **You:** *"Onboard email-design-system to https://yoursite.com"*
->
-> **Agent:**
-> 1. Fetches your homepage (and key product / about pages)
-> 2. Extracts your color palette, typography + email-safe fallback fonts, button radius, logo, and voice
-> 3. Saves your reusable `brand-dna.md` and `tokens.json` — every block you generate after that inherits your brand automatically
-
-See the full 2-minute guide in [`references/brand-rules-and-dna.md`](skills/email-design-system/references/brand-rules-and-dna.md) and the starter template in [`tokens/brand-dna.template.md`](skills/email-design-system/tokens/brand-dna.template.md).
-
-### Other Pro Tips
-
-Want even closer brand fidelity? Feed your agent any of these alongside your site URL:
-- **Share your ad URLs** — drop in Meta Ad Library links or screenshots of your top-performing static ads so the agent mirrors your winning creative hierarchy and hooks.
-- **Pull previous emails via MCP** — connect your Klaviyo account or email archive via MCP so the agent learns from your best-performing past sends.
-- **Link your Figma boards** — point the agent at your brand book, moodboard, or existing email frames via Figma MCP to pull exact spacing, type scales, and hex values.
-
----
-
-## Klaviyo Drag-and-Drop Export
-
-Every generated email is built to be edited visually inside **Klaviyo** without going back to AI:
-
-- **Hybrid Drag-and-Drop Templates (`USER_DRAGGABLE`):** Uses `data-klaviyo-region="true"` drop zones and `.klaviyo-text-block` / `.klaviyo-image-block` wrappers so anyone on your team can click-edit headlines, copy, CTAs, and swap product photos right inside Klaviyo.
-- **1:1 Universal Content Blocks:** Export each block individually (`HDR-01.html`, `HERO-01.html`, `SUB-01.html`) so your saved blocks inside Klaviyo stay organized and reusable.
-
-### Compose & Export Locally
-
-```bash
-# Build any combination of blocks into a Klaviyo Hybrid template + Universal Content blocks
-node skills/email-design-system/scripts/build-email.mjs \
-  --blocks BAN-04,HDR-01,HERO-01,PROD-07,REV-05,FTR-04,FTR-01 \
-  --title "Your Email Subject" \
-  --tokens ./tokens.json \
-  --out ./output/email.html \
-  --universal-dir ./output/universal-blocks/
-
-# Optional: push directly to Klaviyo via API (add --dry-run to preview first)
-KLAVIYO_API_KEY=pk_... node skills/email-design-system/scripts/push-klaviyo.mjs ./output/email.html --mode hybrid --name "Promo Email"
-KLAVIYO_API_KEY=pk_... node skills/email-design-system/scripts/push-klaviyo.mjs ./output/universal-blocks/ --mode universal
-```
-
-Or upload `./output/email.html` directly in **Klaviyo → Content → Templates → Import**.
+So we open-sourced the foundational Lego-brick system we use across eCommerce brands at FlowCandy. Start with clean, black-and-white modular blocks, layer your brand style on top, and drop the result straight into Klaviyo's drag-and-drop editor so your team can edit everything visually.
 
 ---
 
 ## Contributing & License
 
-Contributions are welcome — new modular blocks, CRM adapters (Omnisend, Mailchimp, HubSpot), and rendering improvements. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome — new modular blocks, Brand DNA themes, CRM adapters (Omnisend, Mailchimp, HubSpot), and rendering improvements. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **MIT License** — use it, fork it, ship it for your brand or your clients.
 

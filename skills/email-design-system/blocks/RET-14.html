@@ -1,0 +1,83 @@
+<!-- EDS | RET-14 — Loyalty VIP Tier Status & Progress Bar Card -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_muted}}; padding: 32px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+      <tr>
+        <td style="padding: 28px 24px;">
+          <div class="klaviyo-block klaviyo-text-block">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 14px;">
+              <tr>
+                <td align="left" valign="middle">
+                  <span class="dm-btn" style="display: inline-block; background-color: {{tokens.colors.accent_primary}}; color: {{tokens.colors.accent_text}}; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 10px; border-radius: {{tokens.layout.radius_badge}};">&#9733; {{ person|lookup:'loyalty_tier'|default:'SILVER VIP' }}</span>
+                </td>
+                <td align="right" valign="middle" class="dm-text" style="font-family: {{tokens.typography.font_mono}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ person|lookup:'loyalty_points'|default:'750' }} PTS</td>
+              </tr>
+            </table>
+            <h2 class="dm-text" style="margin: 0 0 6px 0; font-family: {{tokens.typography.font_display}}; font-size: 24px; line-height: 1.22; font-weight: 400; color: {{tokens.colors.text_primary}};">{{headline}}</h2>
+            <p class="dm-sub" style="margin: 0 0 18px 0; font-family: {{tokens.typography.font_body}}; font-size: 14px; line-height: 1.55; color: {{tokens.colors.text_secondary}};">{{subcopy}}</p>
+
+            <!-- Outlook-Safe HTML Progress Meter -->
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_accent_soft}}" class="dm-muted" style="background-color: {{tokens.colors.bg_accent_soft}}; border-radius: 999px; margin-bottom: 8px;">
+              <tr>
+                <td width="{{progress_pct}}" height="10" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="height: 10px; font-size: 1px; line-height: 1px; background-color: {{tokens.colors.accent_primary}}; border-radius: 999px;">&nbsp;</td>
+                <td height="10" style="height: 10px; font-size: 1px; line-height: 1px;">&nbsp;</td>
+              </tr>
+            </table>
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 22px;">
+              <tr>
+                <td align="left" class="dm-sub" style="font-family: {{tokens.typography.font_mono}}; font-size: 11px; color: {{tokens.colors.text_muted}};">{{current_tier_label}}</td>
+                <td align="right" class="dm-text" style="font-family: {{tokens.typography.font_mono}}; font-size: 11px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{next_tier_label}}</td>
+              </tr>
+            </table>
+
+            <!-- 3-Column Tier Perks Matrix -->
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 22px;">
+              <tr>
+                <td width="33.33%" valign="top" class="stack-col stack-gap" style="padding: 0 4px 0 0;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted dm-border" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+                    <tr>
+                      <td align="center" style="padding: 14px 8px;">
+                        <p class="dm-text" style="margin: 0 0 3px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{perk_1_title}}</p>
+                        <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; color: {{tokens.colors.text_secondary}};">{{perk_1_desc}}</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="33.33%" valign="top" class="stack-col stack-gap" style="padding: 0 4px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted dm-border" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+                    <tr>
+                      <td align="center" style="padding: 14px 8px;">
+                        <p class="dm-text" style="margin: 0 0 3px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{perk_2_title}}</p>
+                        <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; color: {{tokens.colors.text_secondary}};">{{perk_2_desc}}</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="33.33%" valign="top" class="stack-col" style="padding: 0 0 0 4px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted dm-border" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+                    <tr>
+                      <td align="center" style="padding: 14px 8px;">
+                        <p class="dm-text" style="margin: 0 0 3px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{perk_3_title}}</p>
+                        <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; color: {{tokens.colors.text_secondary}};">{{perk_3_desc}}</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+                  <a href="{{cta_url}}" target="_blank" class="dm-btn" style="display: inline-block; padding: 13px 26px; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:18pt" hidden>&emsp;</i><span style="mso-text-raise:9pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>

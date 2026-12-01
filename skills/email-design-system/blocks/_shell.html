@@ -79,18 +79,22 @@
       .dm-border { border-color: #34332F !important; }
       .dm-text { color: #F5F4F0 !important; }
       .dm-sub { color: #C2BFB7 !important; }
-      .dm-btn { background-color: #F5F4F0 !important; color: #141413 !important; border-color: #F5F4F0 !important; }
+      .dm-btn { background-color: {{tokens.colors.accent_primary}} !important; color: {{tokens.colors.accent_text}} !important; border-color: #55544E !important; }
       .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
       .light-only { display: none !important; max-height: 0 !important; overflow: hidden !important; }
       .dark-only { display: block !important; max-height: none !important; overflow: visible !important; }
     }
-    [data-ogsc] .dm-canvas { background-color: #0E0E0D !important; }
-    [data-ogsc] .dm-surface { background-color: #181816 !important; }
-    [data-ogsc] .dm-muted { background-color: #22221F !important; }
-    [data-ogsc] .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
-    [data-ogsc] .dm-text { color: #F5F4F0 !important; }
-    [data-ogsc] .dm-sub { color: #C2BFB7 !important; }
-    [data-ogsc] .dm-btn { background-color: #F5F4F0 !important; color: #141413 !important; border-color: #F5F4F0 !important; }
+    [data-ogsc] .dm-canvas, [data-ogsb] .dm-canvas { background-color: #0E0E0D !important; }
+    [data-ogsc] .dm-surface, [data-ogsb] .dm-surface { background-color: #181816 !important; }
+    [data-ogsc] .dm-muted, [data-ogsb] .dm-muted { background-color: #22221F !important; }
+    [data-ogsc] .dm-card, [data-ogsb] .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
+    [data-ogsc] .dm-border, [data-ogsb] .dm-border { border-color: #34332F !important; }
+    [data-ogsc] .dm-text, [data-ogsb] .dm-text { color: #F5F4F0 !important; }
+    [data-ogsc] .dm-sub, [data-ogsb] .dm-sub { color: #C2BFB7 !important; }
+    [data-ogsc] .dm-btn, [data-ogsb] .dm-btn { background-color: {{tokens.colors.accent_primary}} !important; color: {{tokens.colors.accent_text}} !important; border-color: #55544E !important; }
+    [data-ogsc] .dm-btn-outline, [data-ogsb] .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
+    [data-ogsc] .light-only, [data-ogsb] .light-only { display: none !important; max-height: 0 !important; overflow: hidden !important; }
+    [data-ogsc] .dark-only, [data-ogsb] .dark-only { display: block !important; max-height: none !important; overflow: visible !important; }
   </style>
 </head>
 <body width="100%" bgcolor="{{tokens.colors.bg_canvas}}" class="dm-canvas" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: {{tokens.colors.bg_canvas}};">

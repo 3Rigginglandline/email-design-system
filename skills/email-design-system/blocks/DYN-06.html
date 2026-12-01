@@ -1,0 +1,81 @@
+<!-- EDS | DYN-06 — Transactional Shipping & Delivery Status Card -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_muted}}; padding: 32px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+      <tr>
+        <td style="padding: 28px 24px;">
+          <div class="klaviyo-block klaviyo-text-block">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 14px;">
+              <tr>
+                <td align="left" valign="middle">
+                  <span class="dm-btn" style="display: inline-block; background-color: {{tokens.colors.accent_primary}}; color: {{tokens.colors.accent_text}}; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 10px; border-radius: {{tokens.layout.radius_badge}};">{{ event.shipment_status|default:'IN TRANSIT' }}</span>
+                </td>
+                <td align="right" valign="middle" class="dm-sub" style="font-family: {{tokens.typography.font_mono}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_secondary}};">Order #{{ event.order_number|default:'10482' }}</td>
+              </tr>
+            </table>
+            <h2 class="dm-text" style="margin: 0 0 6px 0; font-family: {{tokens.typography.font_display}}; font-size: 24px; line-height: 1.22; font-weight: 400; color: {{tokens.colors.text_primary}};">{{headline}}</h2>
+            <p class="dm-sub" style="margin: 0 0 20px 0; font-family: {{tokens.typography.font_body}}; font-size: 14px; color: {{tokens.colors.text_secondary}};">Estimated arrival: <strong class="dm-text" style="color: {{tokens.colors.text_primary}};">{{ event.estimated_delivery|default:'Thursday, Dec 5' }}</strong></p>
+
+            <!-- 4-Step Outlook-Safe Shipment Progress Bar -->
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 10px;">
+              <tr>
+                <td width="25%" style="padding-right: 3px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr><td height="6" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="height: 6px; font-size: 1px; line-height: 1px; background-color: {{tokens.colors.accent_primary}}; border-radius: 3px;">&nbsp;</td></tr></table>
+                </td>
+                <td width="25%" style="padding: 0 3px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr><td height="6" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="height: 6px; font-size: 1px; line-height: 1px; background-color: {{tokens.colors.accent_primary}}; border-radius: 3px;">&nbsp;</td></tr></table>
+                </td>
+                <td width="25%" style="padding: 0 3px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr><td height="6" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="height: 6px; font-size: 1px; line-height: 1px; background-color: {{tokens.colors.accent_primary}}; border-radius: 3px;">&nbsp;</td></tr></table>
+                </td>
+                <td width="25%" style="padding-left: 3px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr><td height="6" bgcolor="{{tokens.colors.bg_accent_soft}}" class="dm-muted" style="height: 6px; font-size: 1px; line-height: 1px; background-color: {{tokens.colors.bg_accent_soft}}; border-radius: 3px;">&nbsp;</td></tr></table>
+                </td>
+              </tr>
+            </table>
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 22px;">
+              <tr>
+                <td width="25%" align="left" class="dm-text" style="font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; color: {{tokens.colors.text_primary}};">&#10003; Ordered</td>
+                <td width="25%" align="center" class="dm-text" style="font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; color: {{tokens.colors.text_primary}};">&#10003; Shipped</td>
+                <td width="25%" align="center" class="dm-text" style="font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; color: {{tokens.colors.accent_highlight}};">&#9679; Out Today</td>
+                <td width="25%" align="right" class="dm-sub" style="font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 600; color: {{tokens.colors.text_muted}};">&#9675; Delivered</td>
+              </tr>
+            </table>
+
+            <!-- Carrier, Tracking Number & Shipping Address -->
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-muted dm-border" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}}; margin-bottom: 22px;">
+              <tr>
+                <td style="padding: 16px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                    <tr>
+                      <td width="50%" valign="top" class="stack-col stack-gap" style="padding-right: 10px;">
+                        <p class="dm-sub" style="margin: 0 0 3px 0; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{tokens.colors.text_muted}};">CARRIER &amp; TRACKING</p>
+                        <p class="dm-text" style="margin: 0 0 2px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ event.carrier|default:'UPS Ground' }}</p>
+                        <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_mono}}; font-size: 12px; color: {{tokens.colors.text_secondary}}; word-break: break-all;">{{ event.tracking_number|default:'1Z999AA10123456784' }}</p>
+                      </td>
+                      <td width="50%" valign="top" class="stack-col" style="padding-left: 10px;">
+                        <p class="dm-sub" style="margin: 0 0 3px 0; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{tokens.colors.text_muted}};">SHIPPING TO</p>
+                        <p class="dm-text" style="margin: 0 0 2px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ event.shipping_address.name|default:'Alex Rivera' }}</p>
+                        <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; line-height: 1.45; color: {{tokens.colors.text_secondary}};">{{ event.shipping_address.address1|default:'415 Howard St' }}, {{ event.shipping_address.city|default:'San Francisco' }}, {{ event.shipping_address.province_code|default:'CA' }} {{ event.shipping_address.zip|default:'94105' }}</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+                  <a href="{{ event.tracking_url|default:'{{tracking_url}}' }}" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:20pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>

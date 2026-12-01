@@ -4,35 +4,57 @@
     <div class="klaviyo-block klaviyo-text-block">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 14px;">
         <tr>
-          <td align="left"><span style="display: inline-block; background-color: {{tokens.colors.accent_primary}}; color: {{tokens.colors.accent_text}}; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; padding: 4px 10px; border-radius: 999px;">{{badge}}</span></td>
-          <td align="right" class="dm-sub" style="font-family: {{tokens.typography.font_mono}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_secondary}};">{{ event.next_charge_date|default:'Dec 2' }} &middot; $48.00</td>
+          <td align="left"><span class="dm-btn" style="display: inline-block; background-color: {{tokens.colors.accent_primary}}; color: {{tokens.colors.accent_text}}; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; padding: 4px 10px; border-radius: 999px;">{{badge}}</span></td>
+          <td align="right" class="dm-sub" style="font-family: {{tokens.typography.font_mono}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_secondary}};">{{ event.next_charge_date|default:'Dec 2' }} &middot; {{ event.price|default:'$48.00' }}</td>
         </tr>
       </table>
-      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-card" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}}; margin-bottom: 18px;">
-        <tr>
-          <td width="82" valign="middle" style="padding: 14px;">
-            <img src="./assets/placeholders/product-1.png" alt="Upcoming subscription item" width="64" style="width: 64px; height: auto; border-radius: 4px;" />
-          </td>
-          <td valign="middle" style="padding: 14px 16px 14px 4px;">
+    </div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-card" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}}; margin-bottom: 18px;">
+      <tr>
+        <td width="82" valign="middle" style="padding: 14px;">
+          <div class="klaviyo-block klaviyo-image-block">
+            <img src="{{ event.product_image|default:'./assets/placeholders/product-1.png' }}" alt="{{ event.product_title|default:'Upcoming subscription item' }}" width="64" style="width: 64px; height: auto; border-radius: 4px; background-color: {{tokens.colors.bg_accent_soft}};" />
+          </div>
+        </td>
+        <td valign="middle" style="padding: 14px 16px 14px 4px;">
+          <div class="klaviyo-block klaviyo-text-block">
             <p class="dm-text" style="margin: 0 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ event.product_title|default:'Daily Synbiotic Refill Pouch' }}</p>
-            <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">30-Day Supply &middot; Qty 1 &middot; Free Member Shipping</p>
-          </td>
-        </tr>
-      </table>
+            <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">30-Day Supply &middot; Qty {{ event.quantity|default:'1' }} &middot; Free Member Shipping</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+    <div class="klaviyo-block klaviyo-text-block">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 14px;">
         <tr>
           <td width="50%" class="stack-col stack-gap" style="padding-right: 6px;">
-            <a href="{{ event.portal_url|default:tokens.brand.url }}?action=addon" target="_blank" class="dm-btn" style="display: block; text-align: center; padding: 12px 10px; background-color: {{tokens.colors.accent_primary}}; color: {{tokens.colors.accent_text}}; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; border-radius: {{tokens.layout.radius_button}};">+ ADD ONE-TIME ITEM</a>
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+                  <a href="{{ event.addon_url|default:'{{addon_url}}' }}" target="_blank" class="dm-btn" style="display: block; text-align: center; padding: 12px 10px; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:17pt" hidden>&emsp;</i><span style="mso-text-raise:8pt;"><![endif]-->+ ADD ONE-TIME ITEM<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
           </td>
           <td width="50%" class="stack-col" style="padding-left: 6px;">
-            <a href="{{ event.portal_url|default:tokens.brand.url }}?action=swap" target="_blank" class="dm-btn-outline" style="display: block; text-align: center; padding: 11px 10px; background-color: {{tokens.colors.bg_surface}}; color: {{tokens.colors.text_primary}}; border: 1px solid {{tokens.colors.accent_primary}}; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; border-radius: {{tokens.layout.radius_button}};">SWAP FLAVOR</a>
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-btn-outline" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.accent_primary}};">
+                  <a href="{{ event.swap_url|default:'{{swap_url}}' }}" target="_blank" class="dm-btn-outline" style="display: block; text-align: center; padding: 11px 10px; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.text_primary}}; border-radius: {{tokens.layout.radius_button}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:17pt" hidden>&emsp;</i><span style="mso-text-raise:8pt;"><![endif]-->SWAP FLAVOR<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
           </td>
         </tr>
       </table>
       <p class="dm-sub" style="margin: 0; text-align: center; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_secondary}};">
-        <a href="{{ event.portal_url|default:tokens.brand.url }}?action=skip" style="color: inherit; text-decoration: underline;">Skip this delivery</a> &nbsp;&middot;&nbsp;
-        <a href="{{ event.portal_url|default:tokens.brand.url }}?action=delay" style="color: inherit; text-decoration: underline;">Delay 2 weeks</a> &nbsp;&middot;&nbsp;
-        <a href="{{ event.portal_url|default:tokens.brand.url }}" style="color: inherit; text-decoration: underline;">Manage portal</a>
+        <a href="{{ event.skip_url|default:'{{skip_url}}' }}" target="_blank" style="color: inherit; text-decoration: underline;">Skip this delivery</a> &nbsp;&middot;&nbsp;
+        <a href="{{ event.delay_url|default:'{{delay_url}}' }}" target="_blank" style="color: inherit; text-decoration: underline;">Delay 2 weeks</a> &nbsp;&middot;&nbsp;
+        <a href="{{ event.portal_url|default:'{{portal_url}}' }}" target="_blank" style="color: inherit; text-decoration: underline;">Manage portal</a>
       </p>
     </div>
   </td>

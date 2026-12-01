@@ -3,15 +3,51 @@
   <td align="center" bgcolor="{{tokens.colors.bg_dark}}" class="mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_dark}}; padding: 26px 32px 32px 32px;">
     <div class="klaviyo-block klaviyo-text-block">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 22px;">
-        <tr><td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};"><a href="{{tokens.brand.url}}/shop" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link1}}<span style="float: right;">&rsaquo;</span></a></td></tr>
-        <tr><td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};"><a href="{{tokens.brand.url}}/portal" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link2}}<span style="float: right;">&rsaquo;</span></a></td></tr>
-        <tr><td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};"><a href="{{tokens.brand.url}}/quiz" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link3}}<span style="float: right;">&rsaquo;</span></a></td></tr>
-        <tr><td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};"><a href="{{tokens.brand.url}}/help" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link4}}<span style="float: right;">&rsaquo;</span></a></td></tr>
+        <tr>
+          <td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td align="left" valign="middle"><a href="{{tokens.brand.url}}/shop" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link1}}</a></td>
+                <td width="20" align="right" valign="middle"><a href="{{tokens.brand.url}}/shop" target="_blank" style="text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 16px; font-weight: 600; color: {{tokens.colors.text_inverse}};">&rsaquo;</a></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td align="left" valign="middle"><a href="{{tokens.brand.url}}/portal" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link2}}</a></td>
+                <td width="20" align="right" valign="middle"><a href="{{tokens.brand.url}}/portal" target="_blank" style="text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 16px; font-weight: 600; color: {{tokens.colors.text_inverse}};">&rsaquo;</a></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td align="left" valign="middle"><a href="{{tokens.brand.url}}/quiz" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link3}}</a></td>
+                <td width="20" align="right" valign="middle"><a href="{{tokens.brand.url}}/quiz" target="_blank" style="text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 16px; font-weight: 600; color: {{tokens.colors.text_inverse}};">&rsaquo;</a></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding: 13px 0; border-bottom: 1px solid {{tokens.colors.border_dark}};">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td align="left" valign="middle"><a href="{{tokens.brand.url}}/help" target="_blank" style="text-decoration: none; display: block; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 600; color: {{tokens.colors.text_inverse}};">{{link4}}</a></td>
+                <td width="20" align="right" valign="middle"><a href="{{tokens.brand.url}}/help" target="_blank" style="text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 16px; font-weight: 600; color: {{tokens.colors.text_inverse}};">&rsaquo;</a></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
       </table>
       <p style="margin: 0 0 10px 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_inverse_muted}}; text-align: center;">{{ organization.name }} &middot; {{ organization.full_address }}</p>
       <p style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_inverse_muted}}; text-align: center;">
         <a href="{% manage_preferences_link %}" style="color: {{tokens.colors.text_inverse}}; text-decoration: underline;">Manage Preferences</a> &nbsp;&middot;&nbsp;
-        <a href="{% unsubscribe_link %}" style="color: {{tokens.colors.text_inverse}}; text-decoration: underline;">{% unsubscribe 'Unsubscribe' %}</a>
+        <a href="{% unsubscribe_link %}" style="color: {{tokens.colors.text_inverse}}; text-decoration: underline;">Unsubscribe</a>
       </p>
     </div>
   </td>

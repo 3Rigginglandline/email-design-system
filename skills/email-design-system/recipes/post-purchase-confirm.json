@@ -1,0 +1,42 @@
+{
+  "id": "post-purchase-confirm",
+  "name": "Post-Purchase — Order & Shipping Confirmation",
+  "category": "Post-Purchase & Transactional",
+  "email_title": "Order confirmed — we're packing your gear, {{ first_name|default:'friend' }}",
+  "preheader": "View your order summary, live shipping status, and curated add-ons.",
+  "description": "High-open-rate Placed Order / Fulfilled Order transactional flow combining a warm confirmation hero, dynamic order receipt (DYN-04), 4-step shipping & tracking card (DYN-06), ecosystem cross-sell strip (PROD-09), and concierge support.",
+  "blocks": [
+    {
+      "id": "HDR-01"
+    },
+    {
+      "id": "HERO-03",
+      "overrides": {
+        "eyebrow": "ORDER CONFIRMED",
+        "headline": "Thank you, {{ first_name|default:'friend' }} — it's on the way.",
+        "body": "Our fulfillment studio has your order in hand. Below is your full summary, tracking details, and everything you need while it travels.",
+        "cta_label": "Track My Order",
+        "cta_url": "{{ event.tracking_url|default:tokens.brand.url }}"
+      }
+    },
+    {
+      "id": "DYN-04"
+    },
+    {
+      "id": "DYN-06"
+    },
+    {
+      "id": "PROD-09",
+      "overrides": {
+        "eyebrow": "COMPLETE YOUR SETUP",
+        "headline": "Pairs seamlessly with your order"
+      }
+    },
+    {
+      "id": "SUP-01"
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "name": "flowcandy",
+  "name": "flowcandy-email-design-system",
   "owner": {
     "name": "FlowCandy",
     "url": "https://flowcandy.com"
@@ -8,8 +8,8 @@
     {
       "name": "email-design-system",
       "source": "./",
-      "description": "Open-source Email Design System & Klaviyo Hybrid drag-and-drop block catalog.",
-      "version": "1.0.0"
+      "description": "100 modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks across 16 categories, 10 flow recipes, 5 WCAG-AA Brand DNA themes, and 1:1 Universal Content export.",
+      "version": "1.2.0"
     }
   ]
 }

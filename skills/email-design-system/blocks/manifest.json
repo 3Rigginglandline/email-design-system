@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "generated_at": "2026-11-30T00:26:52.209Z",
   "atom_count": 5,
-  "block_count": 96,
+  "block_count": 100,
   "atoms": [
     {
       "id": "ATOM-PREHEADER",
@@ -50,12 +50,12 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 708,
+      "byte_size": 1570,
       "file": "blocks/HDR-01.html",
       "slots": {
         "logo_alt": {
           "max_words": 4,
-          "default": "Atelier Studio"
+          "default": "{{tokens.brand.name}}"
         }
       },
       "preview_image": "docs/assets/blocks/HDR-01.png"
@@ -69,7 +69,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1834,
+      "byte_size": 2723,
       "file": "blocks/HDR-02.html",
       "slots": {
         "nav_1": {
@@ -100,7 +100,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1800,
+      "byte_size": 2383,
       "file": "blocks/HDR-03.html",
       "slots": {
         "utility_label": {
@@ -123,7 +123,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1574,
+      "byte_size": 3327,
       "file": "blocks/HDR-04.html",
       "slots": {
         "partner_label": {
@@ -138,7 +138,8 @@
           "type": "url",
           "default": "https://yourstore.example/sale"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/HDR-04.png"
     },
     {
       "id": "BAN-01",
@@ -232,7 +233,8 @@
           "max_words": 1,
           "default": "22"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BAN-04.png"
     },
     {
       "id": "BAN-05",
@@ -250,7 +252,8 @@
           "max_words": 12,
           "default": "LIMITED TIME &nbsp;&bull;&nbsp; 25% OFF SITEWIDE &nbsp;&bull;&nbsp; FREE SHIPPING $50+ &nbsp;&bull;&nbsp; 25% OFF SITEWIDE"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BAN-05.png"
     },
     {
       "id": "HERO-01",
@@ -261,7 +264,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3049,
+      "byte_size": 3065,
       "file": "blocks/HERO-01.html",
       "slots": {
         "hero_image_url": {
@@ -305,7 +308,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2850,
+      "byte_size": 2946,
       "file": "blocks/HERO-02.html",
       "slots": {
         "hero_image_url": {
@@ -351,7 +354,7 @@
       "dynamic_vars": [
         "{{ first_name|default:'friend' }}"
       ],
-      "byte_size": 2128,
+      "byte_size": 2144,
       "file": "blocks/HERO-03.html",
       "slots": {
         "eyebrow": {
@@ -386,7 +389,7 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1811,
+      "byte_size": 2110,
       "file": "blocks/HERO-04.html",
       "slots": {
         "eyebrow": {
@@ -423,7 +426,7 @@
       "dynamic_vars": [
         "{{ event.ProductName|default:'Our #1 Best Seller' }}"
       ],
-      "byte_size": 2282,
+      "byte_size": 2319,
       "file": "blocks/HERO-05.html",
       "slots": {
         "badge": {
@@ -458,7 +461,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1362,
+      "byte_size": 1378,
       "file": "blocks/TEXT-01.html",
       "slots": {
         "eyebrow": {
@@ -495,7 +498,7 @@
       "dynamic_vars": [
         "{{ first_name|default:'friend' }}"
       ],
-      "byte_size": 1784,
+      "byte_size": 1800,
       "file": "blocks/TEXT-02.html",
       "slots": {
         "eyebrow": {
@@ -530,7 +533,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2939,
+      "byte_size": 2987,
       "file": "blocks/TEXT-03.html",
       "slots": {
         "headline": {
@@ -573,7 +576,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 5690,
+      "byte_size": 5182,
       "file": "blocks/TEXT-04.html",
       "slots": {
         "eyebrow": {
@@ -643,7 +646,8 @@
           "max_words": 6,
           "default": "Per 1 Stick &middot; Mix with 16oz Water"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-05.png"
     },
     {
       "id": "TEXT-06",
@@ -654,7 +658,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3922,
+      "byte_size": 4703,
       "file": "blocks/TEXT-06.html",
       "slots": {
         "publication": {
@@ -677,7 +681,8 @@
           "max_words": 7,
           "default": "Protein targets without tracking"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-06.png"
     },
     {
       "id": "TEXT-07",
@@ -707,7 +712,8 @@
           "type": "url",
           "default": "https://yourstore.example/stack"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-07.png"
     },
     {
       "id": "TEXT-08",
@@ -729,7 +735,8 @@
           "max_words": 7,
           "default": "Keep your gear looking day-one fresh"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-08.png"
     },
     {
       "id": "TEXT-09",
@@ -751,7 +758,8 @@
           "max_words": 6,
           "default": "Order by these dates to arrive on time"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/TEXT-09.png"
     },
     {
       "id": "PROD-01",
@@ -762,7 +770,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3509,
+      "byte_size": 3635,
       "file": "blocks/PROD-01.html",
       "slots": {
         "product_image": {
@@ -806,7 +814,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 4824,
+      "byte_size": 5438,
       "file": "blocks/PROD-02.html",
       "slots": {
         "section_title": {
@@ -859,7 +867,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 6662,
+      "byte_size": 7649,
       "file": "blocks/PROD-03.html",
       "slots": {
         "section_title": {
@@ -917,7 +925,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3900,
+      "byte_size": 3400,
       "file": "blocks/PROD-04.html",
       "slots": {
         "row_1_img": {
@@ -958,7 +966,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3454,
+      "byte_size": 3479,
       "file": "blocks/PROD-05.html",
       "slots": {
         "badge": {
@@ -1006,7 +1014,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 6196,
+      "byte_size": 6748,
       "file": "blocks/PROD-06.html",
       "slots": {
         "eyebrow": {
@@ -1025,7 +1033,8 @@
           "type": "url",
           "default": "https://yourstore.example/shop"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-06.png"
     },
     {
       "id": "PROD-07",
@@ -1036,14 +1045,15 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 6428,
+      "byte_size": 6771,
       "file": "blocks/PROD-07.html",
       "slots": {
         "headline": {
           "max_words": 6,
           "default": "Which option fits your routine?"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-07.png"
     },
     {
       "id": "PROD-08",
@@ -1054,7 +1064,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 5681,
+      "byte_size": 6396,
       "file": "blocks/PROD-08.html",
       "slots": {
         "eyebrow": {
@@ -1073,7 +1083,8 @@
           "type": "url",
           "default": "https://yourstore.example/starter-kit"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-08.png"
     },
     {
       "id": "PROD-09",
@@ -1084,7 +1095,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3908,
+      "byte_size": 5594,
       "file": "blocks/PROD-09.html",
       "slots": {
         "eyebrow": {
@@ -1095,7 +1106,8 @@
           "max_words": 5,
           "default": "Complete your everyday setup"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-09.png"
     },
     {
       "id": "PROD-10",
@@ -1106,7 +1118,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2714,
+      "byte_size": 2728,
       "file": "blocks/PROD-10.html",
       "slots": {
         "headline": {
@@ -1121,7 +1133,8 @@
           "type": "url",
           "default": "https://yourstore.example/size-guide"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-10.png"
     },
     {
       "id": "PROD-11",
@@ -1132,7 +1145,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2670,
+      "byte_size": 3173,
       "file": "blocks/PROD-11.html",
       "slots": {
         "badge": {
@@ -1155,7 +1168,8 @@
           "type": "url",
           "default": "https://yourstore.example/customize"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-11.png"
     },
     {
       "id": "PROD-12",
@@ -1185,7 +1199,8 @@
           "type": "url",
           "default": "https://yourstore.example/gift-cards"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PROD-12.png"
     },
     {
       "id": "DYN-01",
@@ -1201,7 +1216,7 @@
         "{{ item.line_price }}",
         "{{ event.extra.checkout_url }}"
       ],
-      "byte_size": 3177,
+      "byte_size": 3464,
       "file": "blocks/DYN-01.html",
       "slots": {
         "section_title": {
@@ -1234,7 +1249,7 @@
         "{{ event.ImageURL }}",
         "{{ event.URL }}"
       ],
-      "byte_size": 3173,
+      "byte_size": 3189,
       "file": "blocks/DYN-02.html",
       "slots": {
         "eyebrow": {
@@ -1263,7 +1278,7 @@
         "{{ event.ImageURL }}",
         "{{ event.URL }}"
       ],
-      "byte_size": 3556,
+      "byte_size": 3624,
       "file": "blocks/DYN-03.html",
       "slots": {
         "badge": {
@@ -1288,10 +1303,15 @@
       "dynamic_vars": [
         "event.extra.order_number",
         "event.extra.line_items",
+        "item.product.images.0.src",
+        "item.line_price",
+        "event.extra.subtotal_price",
+        "event.extra.shipping_price",
         "event.extra.total_price",
+        "event.extra.shipping_address",
         "event.extra.tracking_url"
       ],
-      "byte_size": 4350,
+      "byte_size": 6535,
       "file": "blocks/DYN-04.html",
       "slots": {
         "eyebrow": {
@@ -1306,7 +1326,93 @@
           "max_words": 3,
           "default": "TRACK YOUR ORDER"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/DYN-04.png"
+    },
+    {
+      "id": "DYN-05",
+      "name": "Dynamic Replenishment / 1-Click Reorder Card",
+      "category": "Dynamic Product Blocks",
+      "klaviyo_name": "EDS | DYN-05 — Dynamic Replenishment / 1-Click Reorder Card",
+      "description": "Non-subscriber replenishment card triggered 25–60 days post-purchase with dynamic SKU, days-since-order badge, 1-click reorder CTA, and Subscribe & Save upgrade CTA.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "event.days_since_order",
+        "event.extra.line_items.0.product.images.0.src",
+        "event.extra.line_items.0.product.title",
+        "event.extra.line_items.0.line_price",
+        "event.reorder_url",
+        "event.subscribe_url"
+      ],
+      "byte_size": 6926,
+      "file": "blocks/DYN-05.html",
+      "slots": {
+        "badge": {
+          "max_words": 3,
+          "default": "TIME TO RESTOCK"
+        },
+        "supply_note": {
+          "max_words": 10,
+          "default": "30-Day Supply · Most customers restock around week four"
+        },
+        "primary_cta_label": {
+          "max_words": 4,
+          "default": "REORDER IN 1 CLICK"
+        },
+        "reorder_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/reorder"
+        },
+        "secondary_cta_label": {
+          "max_words": 4,
+          "default": "SUBSCRIBE & SAVE 20%"
+        },
+        "subscribe_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/subscribe"
+        },
+        "footnote": {
+          "max_words": 12,
+          "default": "One tap pre-fills your cart. Free shipping on orders over $50."
+        }
+      },
+      "preview_image": "docs/assets/blocks/DYN-05.png"
+    },
+    {
+      "id": "DYN-06",
+      "name": "Transactional Shipping & Delivery Status Card",
+      "category": "Dynamic Product Blocks",
+      "klaviyo_name": "EDS | DYN-06 — Transactional Shipping & Delivery Status Card",
+      "description": "High-open-rate shipping tracker with 4-step Outlook-safe progress bar, carrier, monospace tracking number, ETA, shipping address, and Track Package CTA for Shopify, Malomo, Wonderment, and AfterShip.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "event.shipment_status",
+        "event.order_number",
+        "event.estimated_delivery",
+        "event.carrier",
+        "event.tracking_number",
+        "event.shipping_address",
+        "event.tracking_url"
+      ],
+      "byte_size": 8941,
+      "file": "blocks/DYN-06.html",
+      "slots": {
+        "headline": {
+          "max_words": 7,
+          "default": "Your package is on its way"
+        },
+        "cta_label": {
+          "max_words": 3,
+          "default": "TRACK PACKAGE"
+        },
+        "tracking_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/track"
+        }
+      },
+      "preview_image": "docs/assets/blocks/DYN-06.png"
     },
     {
       "id": "KPF-01",
@@ -1321,7 +1427,7 @@
         "{{ item.title }}",
         "{{ item.price }}"
       ],
-      "byte_size": 4991,
+      "byte_size": 5725,
       "file": "blocks/KPF-01.html",
       "slots": {
         "section_title": {
@@ -1342,7 +1448,7 @@
       "dynamic_vars": [
         "feeds.Recommended_Products.0..2"
       ],
-      "byte_size": 3948,
+      "byte_size": 5196,
       "file": "blocks/KPF-02.html",
       "slots": {
         "section_title": {
@@ -1361,7 +1467,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 4914,
+      "byte_size": 6559,
       "file": "blocks/CAT-01.html",
       "slots": {
         "section_title": {
@@ -1396,7 +1502,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2747,
+      "byte_size": 4289,
       "file": "blocks/CAT-02.html",
       "slots": {
         "cat_1": {
@@ -1423,7 +1529,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2259,
+      "byte_size": 5347,
       "file": "blocks/CAT-03.html",
       "slots": {
         "title": {
@@ -1442,7 +1548,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3408,
+      "byte_size": 4362,
       "file": "blocks/CAT-04.html",
       "slots": {
         "c1": {
@@ -1461,7 +1567,8 @@
           "max_words": 2,
           "default": "New Drops"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CAT-04.png"
     },
     {
       "id": "CAT-05",
@@ -1472,7 +1579,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 5108,
+      "byte_size": 5496,
       "file": "blocks/CAT-05.html",
       "slots": {
         "eyebrow": {
@@ -1483,7 +1590,8 @@
           "max_words": 5,
           "default": "Shop gifts by budget"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CAT-05.png"
     },
     {
       "id": "CPN-01",
@@ -1496,7 +1604,7 @@
       "dynamic_vars": [
         "{% coupon_code 'WELCOME15' %}"
       ],
-      "byte_size": 2797,
+      "byte_size": 2813,
       "file": "blocks/CPN-01.html",
       "slots": {
         "eyebrow": {
@@ -1535,7 +1643,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3569,
+      "byte_size": 3239,
       "file": "blocks/CPN-02.html",
       "slots": {
         "headline": {
@@ -1578,7 +1686,7 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1440,
+      "byte_size": 1739,
       "file": "blocks/CPN-03.html",
       "slots": {
         "headline": {
@@ -1605,7 +1713,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3763,
+      "byte_size": 3788,
       "file": "blocks/CPN-04.html",
       "slots": {
         "receipt_title": {
@@ -1620,7 +1728,8 @@
           "type": "url",
           "default": "https://yourstore.example/starter-kit"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CPN-04.png"
     },
     {
       "id": "CPN-05",
@@ -1631,7 +1740,7 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 4478,
+      "byte_size": 4805,
       "file": "blocks/CPN-05.html",
       "slots": {
         "eyebrow": {
@@ -1649,8 +1758,21 @@
         "cta_url": {
           "type": "url",
           "default": "https://yourstore.example/mystery"
+        },
+        "pick_1_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/mystery?pick=1"
+        },
+        "pick_2_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/mystery?pick=2"
+        },
+        "pick_3_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/mystery?pick=3"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CPN-05.png"
     },
     {
       "id": "CPN-06",
@@ -1684,7 +1806,8 @@
           "type": "url",
           "default": "https://yourstore.example/shop"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CPN-06.png"
     },
     {
       "id": "CPN-07",
@@ -1695,7 +1818,7 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3105,
+      "byte_size": 4431,
       "file": "blocks/CPN-07.html",
       "slots": {
         "day_badge": {
@@ -1706,7 +1829,8 @@
           "max_words": 7,
           "default": "$50 Off Recovery Mini &middot; Code: DEAL4"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CPN-07.png"
     },
     {
       "id": "CTA-01",
@@ -1782,7 +1906,7 @@
       "surface": "bg_accent_soft",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1189,
+      "byte_size": 1205,
       "file": "blocks/CTA-03.html",
       "slots": {
         "headline": {
@@ -1832,7 +1956,8 @@
           "type": "url",
           "default": "https://yourstore.example/quiz"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CTA-04.png"
     },
     {
       "id": "CTA-05",
@@ -1854,7 +1979,8 @@
           "max_words": 10,
           "default": "Starting at $29/mo at 0% APR with Affirm or Shop Pay."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CTA-05.png"
     },
     {
       "id": "CTA-06",
@@ -1865,7 +1991,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2353,
+      "byte_size": 4336,
       "file": "blocks/CTA-06.html",
       "slots": {
         "headline": {
@@ -1884,7 +2010,8 @@
           "max_words": 2,
           "default": "SHOP KIDS"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/CTA-06.png"
     },
     {
       "id": "BRND-01",
@@ -1895,7 +2022,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 3251,
+      "byte_size": 2921,
       "file": "blocks/BRND-01.html",
       "slots": {
         "u1_title": {
@@ -1934,7 +2061,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 5080,
+      "byte_size": 5112,
       "file": "blocks/BRND-02.html",
       "slots": {
         "headline": {
@@ -2007,7 +2134,8 @@
           "max_words": 6,
           "default": "Every batch third-party tested"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BRND-04.png"
     },
     {
       "id": "BRND-05",
@@ -2037,7 +2165,8 @@
           "type": "url",
           "default": "https://yourstore.example/stores"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BRND-05.png"
     },
     {
       "id": "BRND-06",
@@ -2063,7 +2192,8 @@
           "max_words": 12,
           "default": "essential items donated to community shelters nationwide."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/BRND-06.png"
     },
     {
       "id": "REV-01",
@@ -2074,7 +2204,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1436,
+      "byte_size": 1452,
       "file": "blocks/REV-01.html",
       "slots": {
         "quote": {
@@ -2101,7 +2231,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2977,
+      "byte_size": 2747,
       "file": "blocks/REV-02.html",
       "slots": {
         "headline": {
@@ -2136,7 +2266,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2711,
+      "byte_size": 2477,
       "file": "blocks/REV-03.html",
       "slots": {
         "eyebrow": {
@@ -2173,7 +2303,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2286,
+      "byte_size": 1956,
       "file": "blocks/REV-04.html",
       "slots": {
         "headline": {
@@ -2182,7 +2312,7 @@
         },
         "handle": {
           "max_words": 4,
-          "default": "Tag @atelierstudio to be featured"
+          "default": "Tag @yourbrand to be featured"
         }
       },
       "preview_image": "docs/assets/blocks/REV-04.png"
@@ -2196,7 +2326,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1724,
+      "byte_size": 1857,
       "file": "blocks/REV-05.html",
       "slots": {
         "eyebrow": {
@@ -2215,7 +2345,8 @@
           "max_words": 7,
           "default": "Director of Clinical Nutrition &middot; Chief Advisor"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/REV-05.png"
     },
     {
       "id": "REV-06",
@@ -2226,10 +2357,13 @@
       "surface": "bg_surface",
       "supports_dynamic_data": true,
       "dynamic_vars": [
-        "event.extra.product_name",
-        "event.extra.review_url"
+        "event.extra.review_url_1",
+        "event.extra.review_url_2",
+        "event.extra.review_url_3",
+        "event.extra.review_url_4",
+        "event.extra.review_url_5"
       ],
-      "byte_size": 3461,
+      "byte_size": 5399,
       "file": "blocks/REV-06.html",
       "slots": {
         "eyebrow": {
@@ -2243,8 +2377,29 @@
         "subcopy": {
           "max_words": 12,
           "default": "Tap a star below to share your honest feedback."
+        },
+        "rating_1_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/review?rating=1"
+        },
+        "rating_2_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/review?rating=2"
+        },
+        "rating_3_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/review?rating=3"
+        },
+        "rating_4_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/review?rating=4"
+        },
+        "rating_5_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/review?rating=5"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/REV-06.png"
     },
     {
       "id": "RET-01",
@@ -2290,7 +2445,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2320,
+      "byte_size": 1990,
       "file": "blocks/RET-02.html",
       "slots": {
         "s1_num": {
@@ -2329,7 +2484,7 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1726,
+      "byte_size": 2025,
       "file": "blocks/RET-03.html",
       "slots": {
         "eyebrow": {
@@ -2360,7 +2515,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2755,
+      "byte_size": 2771,
       "file": "blocks/RET-04.html",
       "slots": {
         "eyebrow": {
@@ -2395,7 +2550,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2849,
+      "byte_size": 2913,
       "file": "blocks/RET-05.html",
       "slots": {
         "eyebrow": {
@@ -2438,7 +2593,7 @@
         "{{ person|lookup:'store_credit'|default:'$15.00' }}",
         "{{ person|lookup:'loyalty_points'|default:'300' }}"
       ],
-      "byte_size": 2575,
+      "byte_size": 2923,
       "file": "blocks/RET-05B.html",
       "slots": {
         "eyebrow": {
@@ -2471,7 +2626,7 @@
       "dynamic_vars": [
         "{% update_property_link 'primary_goal' 'hydration' ... %}"
       ],
-      "byte_size": 2587,
+      "byte_size": 4409,
       "file": "blocks/RET-06.html",
       "slots": {
         "eyebrow": {
@@ -2506,7 +2661,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1269,
+      "byte_size": 1285,
       "file": "blocks/RET-07.html",
       "slots": {
         "eyebrow": {
@@ -2538,7 +2693,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1458,
+      "byte_size": 1578,
       "file": "blocks/RET-08.html",
       "slots": {
         "step_1": {
@@ -2576,7 +2731,8 @@
           "max_words": 6,
           "default": "Your 90-day baseline shift"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-09.png"
     },
     {
       "id": "RET-10",
@@ -2589,7 +2745,7 @@
       "dynamic_vars": [
         "update_property_link"
       ],
-      "byte_size": 4164,
+      "byte_size": 5316,
       "file": "blocks/RET-10.html",
       "slots": {
         "eyebrow": {
@@ -2600,7 +2756,8 @@
           "max_words": 7,
           "default": "What's on your wishlist? Tap one"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-10.png"
     },
     {
       "id": "RET-11",
@@ -2611,7 +2768,7 @@
       "surface": "bg_surface",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2310,
+      "byte_size": 2676,
       "file": "blocks/RET-11.html",
       "slots": {
         "eyebrow": {
@@ -2630,7 +2787,8 @@
           "type": "url",
           "default": "https://yourstore.example/app"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-11.png"
     },
     {
       "id": "RET-12",
@@ -2664,7 +2822,8 @@
           "type": "url",
           "default": "https://yourstore.example/app"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-12.png"
     },
     {
       "id": "RET-13",
@@ -2698,7 +2857,78 @@
           "type": "url",
           "default": "https://yourstore.example/club"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/RET-13.png"
+    },
+    {
+      "id": "RET-14",
+      "name": "Loyalty VIP Tier Status & Progress Bar Card",
+      "category": "Social Proof & Retention",
+      "klaviyo_name": "EDS | RET-14 — Loyalty VIP Tier Status & Progress Bar Card",
+      "description": "VIP tier status card with current tier pill, points balance, Outlook-safe HTML progress bar to next tier, and 3-column perks matrix for Yotpo Loyalty, Smile.io, LoyaltyLion, and Rivo.",
+      "surface": "bg_muted",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "person|lookup:'loyalty_tier'",
+        "person|lookup:'loyalty_points'"
+      ],
+      "byte_size": 7795,
+      "file": "blocks/RET-14.html",
+      "slots": {
+        "headline": {
+          "max_words": 9,
+          "default": "You are 250 pts away from Gold VIP"
+        },
+        "subcopy": {
+          "max_words": 18,
+          "default": "Unlock free express shipping, 48-hour early drop access, and 2x points on every refill."
+        },
+        "progress_pct": {
+          "max_words": 1,
+          "default": "75%"
+        },
+        "current_tier_label": {
+          "max_words": 3,
+          "default": "SILVER · 750 PTS"
+        },
+        "next_tier_label": {
+          "max_words": 3,
+          "default": "GOLD · 1,000 PTS"
+        },
+        "perk_1_title": {
+          "max_words": 3,
+          "default": "2x Points"
+        },
+        "perk_1_desc": {
+          "max_words": 5,
+          "default": "On every refill"
+        },
+        "perk_2_title": {
+          "max_words": 3,
+          "default": "Free Express"
+        },
+        "perk_2_desc": {
+          "max_words": 5,
+          "default": "No minimum spend"
+        },
+        "perk_3_title": {
+          "max_words": 3,
+          "default": "Early Access"
+        },
+        "perk_3_desc": {
+          "max_words": 5,
+          "default": "48h before drops"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "VIEW MY VIP PERKS"
+        },
+        "cta_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/account/rewards"
+        }
+      },
+      "preview_image": "docs/assets/blocks/RET-14.png"
     },
     {
       "id": "SUB-01",
@@ -2710,21 +2940,45 @@
       "supports_dynamic_data": true,
       "dynamic_vars": [
         "event.next_charge_date",
+        "event.price",
+        "event.product_image",
         "event.product_title",
+        "event.quantity",
+        "event.addon_url",
+        "event.swap_url",
+        "event.skip_url",
+        "event.delay_url",
         "event.portal_url"
       ],
-      "byte_size": 4282,
+      "byte_size": 5935,
       "file": "blocks/SUB-01.html",
       "slots": {
         "badge": {
           "max_words": 3,
           "default": "REFILLS IN 3 DAYS"
         },
+        "addon_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/portal/addon"
+        },
+        "swap_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/portal/swap"
+        },
+        "skip_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/portal/skip"
+        },
+        "delay_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/portal/delay"
+        },
         "portal_url": {
           "type": "url",
-          "default": "https://yourstore.example/portal"
+          "default": "{{tokens.brand.url}}/portal"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/SUB-01.png"
     },
     {
       "id": "SUB-02",
@@ -2757,7 +3011,54 @@
           "max_words": 4,
           "default": "UPDATE PAYMENT METHOD"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/SUB-02.png"
+    },
+    {
+      "id": "SUB-03",
+      "name": "Cancelled Subscription Winback & 1-Click Reactivation Card",
+      "category": "Subscription & Billing",
+      "klaviyo_name": "EDS | SUB-03 — Cancelled Subscription Winback & 1-Click Reactivation Card",
+      "description": "Churned-subscriber winback card featuring cancelled SKU, comeback offer callout, 1-click magic-link reactivation CTA, cadence swap link, and Klaviyo update_property_link churn-reason tap for Recharge, Skio, Loop, and Stay AI.",
+      "surface": "bg_surface",
+      "supports_dynamic_data": true,
+      "dynamic_vars": [
+        "event.product_image",
+        "event.product_title",
+        "event.cancelled_at",
+        "event.cadence",
+        "event.reactivate_url",
+        "event.cadence_url"
+      ],
+      "byte_size": 5525,
+      "file": "blocks/SUB-03.html",
+      "slots": {
+        "eyebrow": {
+          "max_words": 4,
+          "default": "WELCOME BACK OFFER"
+        },
+        "headline": {
+          "max_words": 7,
+          "default": "Restart your ritual in one click"
+        },
+        "offer_callout": {
+          "max_words": 12,
+          "default": "25% OFF YOUR NEXT BOX · APPLIED AUTOMATICALLY"
+        },
+        "cta_label": {
+          "max_words": 4,
+          "default": "REACTIVATE SUBSCRIPTION"
+        },
+        "reactivate_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/portal/reactivate"
+        },
+        "cadence_url": {
+          "type": "url",
+          "default": "{{tokens.brand.url}}/portal/cadence"
+        }
+      },
+      "preview_image": "docs/assets/blocks/SUB-03.png"
     },
     {
       "id": "FTR-01",
@@ -2770,15 +3071,15 @@
       "dynamic_vars": [
         "{{ organization.name }}",
         "{{ organization.full_address }}",
-        "{% manage_preferences %}",
-        "{% unsubscribe %}"
+        "{% manage_preferences_link %}",
+        "{% unsubscribe_link %}"
       ],
-      "byte_size": 2920,
+      "byte_size": 3291,
       "file": "blocks/FTR-01.html",
       "slots": {
         "reason_text": {
           "max_words": 18,
-          "default": "You are receiving this email because you subscribed at {{ organization.name }}."
+          "default": "{{tokens.footer.reason_text}}"
         }
       },
       "preview_image": "docs/assets/blocks/FTR-01.png"
@@ -2796,7 +3097,7 @@
         "{{ organization.full_address }}",
         "{% unsubscribe %}"
       ],
-      "byte_size": 1150,
+      "byte_size": 1130,
       "file": "blocks/FTR-02.html",
       "slots": {},
       "preview_image": "docs/assets/blocks/FTR-02.png"
@@ -2813,7 +3114,7 @@
         "{{ organization.full_address }}",
         "{% unsubscribe %}"
       ],
-      "byte_size": 943,
+      "byte_size": 923,
       "file": "blocks/FTR-03.html",
       "slots": {},
       "preview_image": "docs/assets/blocks/FTR-03.png"
@@ -2838,7 +3139,8 @@
           "max_words": 22,
           "default": "&dagger;Based on a 12-week double-blind, placebo-controlled human clinical study (n=104). Individual results may vary."
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/FTR-04.png"
     },
     {
       "id": "FTR-05",
@@ -2849,7 +3151,7 @@
       "surface": "bg_dark",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 2762,
+      "byte_size": 4668,
       "file": "blocks/FTR-05.html",
       "slots": {
         "link1": {
@@ -2868,7 +3170,8 @@
           "max_words": 3,
           "default": "Help &amp; FAQ"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/FTR-05.png"
     },
     {
       "id": "PLAIN-01",
@@ -2931,7 +3234,8 @@
           "max_words": 5,
           "default": "To your health, &mdash; Founder"
         }
-      }
+      },
+      "preview_image": "docs/assets/blocks/PLAIN-02.png"
     },
     {
       "id": "SUP-01",
@@ -2942,7 +3246,7 @@
       "surface": "bg_muted",
       "supports_dynamic_data": false,
       "dynamic_vars": [],
-      "byte_size": 1708,
+      "byte_size": 2029,
       "file": "blocks/SUP-01.html",
       "slots": {
         "headline": {

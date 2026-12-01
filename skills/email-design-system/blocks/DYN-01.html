@@ -4,31 +4,37 @@
 
     <div class="klaviyo-block klaviyo-text-block">
       <h2 class="dm-text" style="margin: 0 0 20px 0; text-align: center; font-family: {{tokens.typography.font_display}}; font-size: 22px; font-weight: 400; color: {{tokens.colors.text_primary}};">{{section_title}}</h2>
-      <!-- Klaviyo Dynamic Cart Loop -->
-      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-top: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
-        <!-- {% for item in event.extra.line_items %} -->
-        <tr>
-          <td width="110" valign="middle" style="padding: 16px 16px 16px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
-            <img src="{{ item.product.images.0.src|default:'./assets/placeholders/product-1.png' }}" alt="{{ item.product.title|default:'Daily Barrier Serum' }}" width="96" style="width: 96px; height: auto; border-radius: {{tokens.layout.radius_card}}; background-color: {{tokens.colors.bg_accent_soft}};" />
-          </td>
-          <td valign="middle" style="padding: 16px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
+    </div>
+    <!-- Klaviyo Dynamic Cart Loop -->
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-top: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
+      {% for item in event.extra.line_items %}
+      <tr>
+        <td width="110" valign="middle" style="padding: 16px 16px 16px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
+          <div class="klaviyo-block klaviyo-image-block">
+            <a href="{{ event.extra.checkout_url|default:tokens.brand.url }}" target="_blank">
+              <img src="{{ item.product.images.0.src|default:'{{fallback_img}}' }}" alt="{{ item.product.title|default:'Daily Barrier Serum' }}" width="96" style="width: 96px; height: auto; border-radius: {{tokens.layout.radius_card}}; background-color: {{tokens.colors.bg_accent_soft}};" />
+            </a>
+          </div>
+        </td>
+        <td valign="middle" style="padding: 16px 0; border-bottom: 1px solid {{tokens.colors.border_subtle}};" class="dm-border">
+          <div class="klaviyo-block klaviyo-text-block">
             <p class="dm-text" style="margin: 0 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ item.product.title|default:'Daily Barrier Serum (30ml)' }}</p>
             <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">Qty: {{ item.quantity|default:'1' }} &middot; <strong>&#36;{{ item.line_price|default:'48.00' }}</strong></p>
+          </div>
+        </td>
+      </tr>
+      {% endfor %}
+    </table>
+    <div class="klaviyo-block klaviyo-text-block" style="padding-top: 26px; text-align: center;">
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+        <tr>
+          <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+            <a href="{{ event.extra.checkout_url|default:tokens.brand.url }}" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: {{tokens.typography.font_body}}; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+              <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:21pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+            </a>
           </td>
         </tr>
-        <!-- {% endfor %} -->
       </table>
-      <div style="padding-top: 26px; text-align: center;">
-        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
-  <tr>
-    <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
-      <a href="{{ event.extra.checkout_url|default:tokens.brand.url }}" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: {{tokens.typography.font_body}}; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
-        <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:21pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
-      </a>
-    </td>
-  </tr>
-</table>
-      </div>
     </div>
   </td>
 </tr>

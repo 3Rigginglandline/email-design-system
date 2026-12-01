@@ -1,0 +1,69 @@
+<!-- EDS | DYN-05 — Dynamic Replenishment / 1-Click Reorder Card -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_surface}}; padding: 32px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-card" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+      <tr>
+        <td style="padding: 24px;">
+          <div class="klaviyo-block klaviyo-text-block">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 16px;">
+              <tr>
+                <td align="left" valign="middle">
+                  <span class="dm-btn" style="display: inline-block; background-color: {{tokens.colors.accent_primary}}; color: {{tokens.colors.accent_text}}; font-family: {{tokens.typography.font_body}}; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 10px; border-radius: {{tokens.layout.radius_badge}};">{{badge}}</span>
+                </td>
+                <td align="right" valign="middle" class="dm-sub" style="font-family: {{tokens.typography.font_mono}}; font-size: 11px; font-weight: 700; color: {{tokens.colors.text_secondary}};">Ordered {{ event.days_since_order|default:'30' }} days ago</td>
+              </tr>
+            </table>
+          </div>
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface dm-border" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}}; margin-bottom: 18px;">
+            <tr>
+              <td width="112" valign="middle" class="stack-col stack-gap" style="padding: 16px;">
+                <div class="klaviyo-block klaviyo-image-block">
+                  <a href="{{ event.reorder_url|default:'{{reorder_url}}' }}" target="_blank">
+                    <img src="{{ event.extra.line_items.0.product.images.0.src|default:'./assets/placeholders/product-1.png' }}" alt="{{ event.extra.line_items.0.product.title|default:'Daily Barrier Serum' }}" width="96" style="width: 96px; height: auto; border-radius: 4px; background-color: {{tokens.colors.bg_accent_soft}};" />
+                  </a>
+                </div>
+              </td>
+              <td valign="middle" class="stack-col" style="padding: 16px 18px 16px 4px;">
+                <div class="klaviyo-block klaviyo-text-block">
+                  <p class="dm-sub" style="margin: 0 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{tokens.colors.text_muted}};">YOUR LAST ORDER</p>
+                  <p class="dm-text" style="margin: 0 0 4px 0; font-family: {{tokens.typography.font_display}}; font-size: 20px; line-height: 1.25; color: {{tokens.colors.text_primary}};">{{ event.extra.line_items.0.product.title|default:'Daily Barrier Serum (30ml)' }}</p>
+                  <p class="dm-sub" style="margin: 0 0 8px 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">{{supply_note}}</p>
+                  <p class="dm-text" style="margin: 0; font-family: {{tokens.typography.font_mono}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ event.extra.line_items.0.line_price|default:'$48.00' }}</p>
+                </div>
+              </td>
+            </tr>
+          </table>
+          <div class="klaviyo-block klaviyo-text-block">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom: 12px;">
+              <tr>
+                <td width="50%" class="stack-col stack-gap" style="padding-right: 6px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                    <tr>
+                      <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+                        <a href="{{ event.reorder_url|default:'{{reorder_url}}' }}" target="_blank" class="dm-btn" style="display: block; text-align: center; padding: 13px 12px; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+                          <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:18pt" hidden>&emsp;</i><span style="mso-text-raise:9pt;"><![endif]-->{{primary_cta_label}}<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                        </a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="50%" class="stack-col" style="padding-left: 6px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                    <tr>
+                      <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-btn-outline" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.accent_primary}};">
+                        <a href="{{ event.subscribe_url|default:'{{subscribe_url}}' }}" target="_blank" class="dm-btn-outline" style="display: block; text-align: center; padding: 12px 12px; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.text_primary}}; border-radius: {{tokens.layout.radius_button}}; mso-padding-alt: 0;">
+                          <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:18pt" hidden>&emsp;</i><span style="mso-text-raise:9pt;"><![endif]-->{{secondary_cta_label}}<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                        </a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+            <p class="dm-sub" style="margin: 0; text-align: center; font-family: {{tokens.typography.font_body}}; font-size: 12px; color: {{tokens.colors.text_muted}};">{{footnote}}</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>

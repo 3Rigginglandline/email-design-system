@@ -1,0 +1,67 @@
+{
+  "id": "bfcm-flash-sale",
+  "name": "BFCM Flash Sale — Countdown, Dual Offer & Jump-List",
+  "category": "Campaigns & Peak Promo",
+  "email_title": "Black Friday is LIVE — up to 35% off sitewide",
+  "preheader": "Our biggest offer of the year is open: compare Subscribe vs. One-Time savings and shop by budget.",
+  "description": "High-urgency BFCM / Flash Sale campaign blueprint: live countdown bar (BAN-04), promo-pill header (HDR-04), dark launch hero (HERO-04), Subscribe vs. One-Time dual offer (CPN-06), ticker divider (BAN-05), shop-by-budget tiers (CAT-05), stacked deal jump-list (CPN-07), shipping cutoff calendar (TEXT-09), and footer.",
+  "blocks": [
+    {
+      "id": "BAN-04",
+      "overrides": {
+        "eyebrow": "BFCM FLASH SALE ENDS IN",
+        "days": "00",
+        "hours": "11",
+        "minutes": "42",
+        "seconds": "18"
+      }
+    },
+    {
+      "id": "HDR-04",
+      "overrides": {
+        "partner_label": "BLACK FRIDAY EVENT",
+        "promo_pill": "UP TO 35% OFF",
+        "cta_url": "{{tokens.brand.url}}/sale"
+      }
+    },
+    {
+      "id": "HERO-04",
+      "overrides": {
+        "eyebrow": "BIGGEST SALE OF THE YEAR",
+        "headline": "Up to 35% off sitewide. No code required.",
+        "body": "Every best seller, bundle, and starter kit is marked down until midnight — plus complimentary shipping on orders $65+.",
+        "cta_label": "Shop Black Friday",
+        "cta_url": "{{tokens.brand.url}}/sale"
+      }
+    },
+    {
+      "id": "CPN-06"
+    },
+    {
+      "id": "BAN-05",
+      "overrides": {
+        "ticker_text": "BFCM LIVE &nbsp;&bull;&nbsp; UP TO 35% OFF SITEWIDE &nbsp;&bull;&nbsp; FREE SHIPPING $65+ &nbsp;&bull;&nbsp; ENDS MIDNIGHT"
+      }
+    },
+    {
+      "id": "CAT-05",
+      "overrides": {
+        "eyebrow": "GIFTING MADE SIMPLE",
+        "headline": "Shop Black Friday by budget"
+      }
+    },
+    {
+      "id": "CPN-07",
+      "overrides": {
+        "day_badge": "TODAY'S DOORBUSTER",
+        "daily_deal": "Extra 15% off Starter Kits + Free Gift at $100+"
+      }
+    },
+    {
+      "id": "TEXT-09"
+    },
+    {
+      "id": "FTR-01"
+    }
+  ]
+}

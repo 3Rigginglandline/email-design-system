@@ -4,31 +4,58 @@
     <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
       <p class="dm-sub" style="margin: 0 0 6px 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{tokens.colors.text_muted}};">{{eyebrow}}</p>
       <h2 class="dm-text" style="margin: 0 0 20px 0; font-family: {{tokens.typography.font_display}}; font-size: 23px; font-weight: 400; color: {{tokens.colors.text_primary}};">{{headline}}</h2>
-      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
-        <tr>
-          <td width="33.33%" valign="top" class="stack-col stack-gap" style="padding: 0 6px;">
-            <a href="{% update_property_link 'wishlist_pick' 'ready_to_drink' 'https://yourstore.example/rtd' %}" target="_blank" style="text-decoration: none; display: block;">
-              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
-                <tr><td align="center" style="padding: 14px 10px;"><img src="./assets/placeholders/product-1.png" alt="Vote Ready-to-Drink" width="120" style="width: 100%; max-width: 120px; height: auto; margin: 0 auto 8px auto;" /><span class="dm-text" style="display: block; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_primary}};">Ready-to-Drink &rarr;</span></td></tr>
-              </table>
-            </a>
-          </td>
-          <td width="33.33%" valign="top" class="stack-col stack-gap" style="padding: 0 6px;">
-            <a href="{% update_property_link 'wishlist_pick' 'daily_greens' 'https://yourstore.example/greens' %}" target="_blank" style="text-decoration: none; display: block;">
-              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
-                <tr><td align="center" style="padding: 14px 10px;"><img src="./assets/placeholders/product-2.png" alt="Vote Daily Greens" width="120" style="width: 100%; max-width: 120px; height: auto; margin: 0 auto 8px auto;" /><span class="dm-text" style="display: block; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_primary}};">Daily Greens &rarr;</span></td></tr>
-              </table>
-            </a>
-          </td>
-          <td width="33.33%" valign="top" class="stack-col" style="padding: 0 6px;">
-            <a href="{% update_property_link 'wishlist_pick' 'black_edition' 'https://yourstore.example/black' %}" target="_blank" style="text-decoration: none; display: block;">
-              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
-                <tr><td align="center" style="padding: 14px 10px;"><img src="./assets/placeholders/product-3.png" alt="Vote Black Edition" width="120" style="width: 100%; max-width: 120px; height: auto; margin: 0 auto 8px auto;" /><span class="dm-text" style="display: block; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_primary}};">Black Edition &rarr;</span></td></tr>
-              </table>
-            </a>
-          </td>
-        </tr>
-      </table>
     </div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td width="33.33%" valign="top" class="stack-col stack-gap" style="padding: 0 6px;">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+            <tr>
+              <td align="center" style="padding: 14px 10px;">
+                <div class="klaviyo-block klaviyo-image-block">
+                  <a href="{% update_property_link 'wishlist_pick' 'ready_to_drink' '{{tokens.brand.url}}/rtd' %}" target="_blank" style="text-decoration: none;">
+                    <img src="./assets/placeholders/product-1.png" alt="Vote Ready-to-Drink" width="120" style="width: 100%; max-width: 120px; height: auto; margin: 0 auto 8px auto;" />
+                  </a>
+                </div>
+                <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+                  <a href="{% update_property_link 'wishlist_pick' 'ready_to_drink' '{{tokens.brand.url}}/rtd' %}" target="_blank" class="dm-text" style="display: block; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_primary}};">Ready-to-Drink &rarr;</a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td width="33.33%" valign="top" class="stack-col stack-gap" style="padding: 0 6px;">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+            <tr>
+              <td align="center" style="padding: 14px 10px;">
+                <div class="klaviyo-block klaviyo-image-block">
+                  <a href="{% update_property_link 'wishlist_pick' 'daily_greens' '{{tokens.brand.url}}/greens' %}" target="_blank" style="text-decoration: none;">
+                    <img src="./assets/placeholders/product-2.png" alt="Vote Daily Greens" width="120" style="width: 100%; max-width: 120px; height: auto; margin: 0 auto 8px auto;" />
+                  </a>
+                </div>
+                <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+                  <a href="{% update_property_link 'wishlist_pick' 'daily_greens' '{{tokens.brand.url}}/greens' %}" target="_blank" class="dm-text" style="display: block; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_primary}};">Daily Greens &rarr;</a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td width="33.33%" valign="top" class="stack-col" style="padding: 0 6px;">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+            <tr>
+              <td align="center" style="padding: 14px 10px;">
+                <div class="klaviyo-block klaviyo-image-block">
+                  <a href="{% update_property_link 'wishlist_pick' 'black_edition' '{{tokens.brand.url}}/black' %}" target="_blank" style="text-decoration: none;">
+                    <img src="./assets/placeholders/product-3.png" alt="Vote Black Edition" width="120" style="width: 100%; max-width: 120px; height: auto; margin: 0 auto 8px auto;" />
+                  </a>
+                </div>
+                <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+                  <a href="{% update_property_link 'wishlist_pick' 'black_edition' '{{tokens.brand.url}}/black' %}" target="_blank" class="dm-text" style="display: block; text-decoration: none; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.text_primary}};">Black Edition &rarr;</a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
   </td>
 </tr>

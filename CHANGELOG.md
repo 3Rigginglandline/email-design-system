@@ -2,6 +2,27 @@
 
 All notable changes to `flowcandy/email-design-system` are documented in this file.
 
+## [1.2.0] - 2026-12-01
+
+### Added
+- **4 new P0 modular Klaviyo Hybrid (`USER_DRAGGABLE`) email blocks** — completing the milestone catalog of **100 modular blocks across 16 categories**:
+  - `DYN-05` — Dynamic Replenishment / 1-Click Reorder Card (`Dynamic Product Blocks`)
+  - `DYN-06` — Transactional Shipping & Delivery Status Card (`Dynamic Product Blocks`)
+  - `SUB-03` — Cancelled Subscription Winback & 1-Click Reactivation Card (`Subscription & Billing`)
+  - `RET-14` — Loyalty VIP Tier Status & Progress Bar Card (`Social Proof & Retention`)
+- **10 turnkey Klaviyo flow recipes** (`skills/email-design-system/recipes/*.json` + `references/flow-recipes.md`) ready for one-command compilation via `--config`: Welcome #1 & #2, Abandoned Checkout, Browse Abandonment, Order & Shipping Confirmation, Post-Purchase Review & Care, Replenishment Reorder, Active Subscription Refill, BFCM Flash Sale, and Churn Winback.
+- **5 WCAG-AA-verified Brand DNA theme presets** (`skills/email-design-system/themes/*.json`): `bw-base`, `clinical-longevity`, `botanical-skincare`, `bold-streetwear`, and `luxury-carry`.
+- **Copy-paste Prompt Cookbook & Agency Setup** (`PROMPTS.md`) covering Website URL onboarding, Meta Ad Library onboarding, Klaviyo MCP winning-email extraction, full-flow sprints, and multi-client `brands/<client>/tokens.json` architecture.
+- **Gallery data upgrades (`build-gallery.mjs`):** Includes `themes`, `recipes`, `default_tokens`, `shell_html`, and raw block templates in `window.EDS_GALLERY_DATA` to power the Live 5-Theme Brand Switcher and Full-Flow Previewer in `docs/index.html`.
+
+### Fixed
+- **Production placeholder URLs (`build-email.mjs`, `build-gallery.mjs`):** Default production `assetPrefix` and gallery `klaviyo_html` now emit hosted GitHub Pages placeholder URLs (`https://flowcandy.github.io/email-design-system/assets/placeholders/`) instead of broken relative `./assets/placeholders/` paths while keeping `--preview` and `--asset-prefix` overrideable for local rendering.
+- **Template compiler (`build-email.mjs`):** Added nested `{{#if tokens.path}}...{{else}}...{{/if}}` conditional support for adaptive logo tokens, clean `previewMode` handling for Klaviyo tags (`{% unsubscribe_link %}`, `{% manage_preferences_link %}`, `{{ organization.* }}`, `{% for %}`/`{% endfor %}`, `{% if %}`/`{% endif %}`), and skill-relative resolution for `--config` and `--tokens`.
+- **HTML, Outlook, Dark Mode & Klaviyo editability across blocks & `_shell.html`:** Fixed nested `<a>` unsubscribe tags in `FTR-01..03,05`, corrupted MSO ghost-table interleaving across 17 multi-column blocks, unclickable `KPF-02` cards, dynamic line-item/shipping/portal URLs in `DYN-01/04`, `SUB-01`, `REV-06`, `CPN-05`, dark-mode contrast in `PROD-07` and 30 light/muted blocks, Outlook `<a>`-wrapping-`<table>` and `float: right` rules, `.klaviyo-image-block` editability across 13 blocks + `RET-08`, and `ATOM-BTN` / `ATOM-LOGO` parity.
+- **Linter hardening (`lint-email.mjs`, `lint-all.mjs`):** Added automated checks for nested `<a>` (including `{% unsubscribe '...' %}` inside `<a>`), relative `src="./"` in full builds, corrupted MSO ghost-table interleaving, `<a>` wrapping `<table>`, inline `float: right`, `--tokens` WCAG AA CLI validation, and full validation of `themes/*.json` and `recipes/*.json`.
+- **Klaviyo API push & preview scripts (`push-klaviyo.mjs`, `render-preview.mjs`):** Bumped Klaviyo API revision to `2025-10-15` (overrideable via `KLAVIYO_API_REVISION`), aligned Universal Content names with `manifest.json` `klaviyo_name`, fixed `/api/template-universal-content/` docs, added 429 retry backoff, and fixed `render-preview.mjs` CLI argument parsing, dynamic full-page height capture, and genuine `@media (prefers-color-scheme: dark)` emulation.
+- **Cross-agent install DX (`SKILL.md`, `references/*`, plugin manifests):** Replaced hardcoded repo-root paths with skill-relative paths for `npx skills add` installs, fixed `.dm-bg` → `.dm-canvas` in `klaviyo-hybrid-spec.md`, and synced `package.json`, `AGENTS.md`, `.claude-plugin/*`, `.codex-plugin/*`, and `.agents/plugins/marketplace.json` to `1.2.0`.
+
 ## [1.1.0] - 2026-11-29
 
 ### Added

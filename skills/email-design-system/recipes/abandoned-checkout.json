@@ -1,0 +1,45 @@
+{
+  "id": "abandoned-checkout",
+  "name": "Abandoned Checkout — Cart Recovery & Risk Reversal",
+  "category": "Cart & Checkout Recovery",
+  "email_title": "We saved your bag, {{ first_name|default:'friend' }}",
+  "preheader": "Pick up right where you left off — backed by our 30-day guarantee.",
+  "description": "High-converting Klaviyo Started Checkout flow email: distraction-free cart header, image-blocked-safe hero, dynamic Klaviyo checkout line items, 5-star review, HSA/FSA & 0% BNPL payment flexibility strip, and 30-day guarantee seal.",
+  "blocks": [
+    {
+      "id": "BAN-01"
+    },
+    {
+      "id": "HDR-03",
+      "overrides": {
+        "utility_label": "Return To Bag →",
+        "utility_url": "{{ event.extra.checkout_url|default:tokens.brand.url }}"
+      }
+    },
+    {
+      "id": "HERO-03",
+      "overrides": {
+        "eyebrow": "SAVED FOR YOU",
+        "headline": "Still thinking it over, {{ first_name|default:'friend' }}?",
+        "body": "We held the items in your bag so you can finish in two clicks — backed by free shipping and our 30-day risk-free guarantee.",
+        "cta_label": "Complete My Order",
+        "cta_url": "{{ event.extra.checkout_url|default:tokens.brand.url }}"
+      }
+    },
+    {
+      "id": "DYN-01"
+    },
+    {
+      "id": "REV-01"
+    },
+    {
+      "id": "CTA-05"
+    },
+    {
+      "id": "CTA-03"
+    },
+    {
+      "id": "FTR-02"
+    }
+  ]
+}

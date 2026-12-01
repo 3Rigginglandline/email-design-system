@@ -1,0 +1,71 @@
+{
+  "brand": {
+    "name": "VERDANT APOTHECARY",
+    "tagline": "Small-batch botanical essentials formulated for calm skin.",
+    "url": "https://yourstore.example",
+    "support_email": "concierge@yourstore.example",
+    "logo_light_url": "",
+    "logo_dark_url": "",
+    "logo_width": 160,
+    "sms_number": "35791",
+    "sms_keyword": "RITUAL"
+  },
+  "colors": {
+    "bg_canvas": "#EFECE3",
+    "bg_surface": "#FCFBF7",
+    "bg_muted": "#F4EFE4",
+    "bg_accent_soft": "#E6ECE2",
+    "bg_dark": "#1A2B22",
+    "text_primary": "#1B2820",
+    "text_secondary": "#3E4F44",
+    "text_muted": "#4D5E53",
+    "text_inverse": "#FCFBF7",
+    "text_inverse_muted": "#C4D1C7",
+    "accent_primary": "#234734",
+    "accent_text": "#FCFBF7",
+    "accent_highlight": "#2A553E",
+    "border_subtle": "#DDD7C8",
+    "border_dark": "#30473A",
+    "star_color": "#7A5012",
+    "success_color": "#23533A",
+    "danger_color": "#9C2F2B"
+  },
+  "typography": {
+    "font_display": "'Playfair Display', Georgia, 'Times New Roman', serif",
+    "font_body": "'DM Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif",
+    "font_mono": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace",
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@400;600&display=swap",
+    "size_h1": "34px",
+    "line_h1": "1.18",
+    "size_h2": "24px",
+    "line_h2": "1.24",
+    "size_h3": "17px",
+    "line_h3": "1.32",
+    "size_body": "16px",
+    "line_body": "1.62",
+    "size_small": "13px",
+    "size_micro": "12px"
+  },
+  "layout": {
+    "container_width": 600,
+    "padding_x": "32px",
+    "padding_y": "34px",
+    "radius_card": "10px",
+    "radius_button": "999px",
+    "radius_badge": "999px"
+  },
+  "footer": {
+    "reason_text": "You are receiving this email because you subscribed to {{ organization.name }} journals and launches.",
+    "nav_links": [
+      { "label": "Skincare", "url": "https://yourstore.example/shop" },
+      { "label": "Ritual Sets", "url": "https://yourstore.example/bundles" },
+      { "label": "Ingredients", "url": "https://yourstore.example/ingredients" },
+      { "label": "Skin Quiz", "url": "https://yourstore.example/quiz" }
+    ],
+    "social_links": [
+      { "label": "Instagram", "url": "https://instagram.com" },
+      { "label": "TikTok", "url": "https://tiktok.com" },
+      { "label": "Pinterest", "url": "https://pinterest.com" }
+    ]
+  }
+}

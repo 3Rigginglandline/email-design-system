@@ -1,15 +1,13 @@
 <!-- EDS | HDR-03 — Split Logo + Utility CTA -->
 <tr>
-  <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface mobile-pad" style="background-color: {{tokens.colors.bg_surface}}; padding: 20px 32px; border-bottom: 1px solid {{tokens.colors.border_subtle}};">
-    <!--[if mso]><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="60%" valign="middle"><![endif]-->
+  <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface dm-border mobile-pad" style="background-color: {{tokens.colors.bg_surface}}; padding: 20px 32px; border-bottom: 1px solid {{tokens.colors.border_subtle}};">
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
       <tr>
         <td width="60%" align="left" valign="middle" class="stack-col mobile-center" data-klaviyo-region="true" data-klaviyo-region-width-pixels="320">
           <div class="klaviyo-block klaviyo-text-block">
-            <a href="{{tokens.brand.url}}" target="_blank" class="dm-text" style="text-decoration: none; font-family: {{tokens.typography.font_display}}; font-size: 20px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: {{tokens.colors.text_primary}};">{{tokens.brand.name}}</a>
+            <a href="{{tokens.brand.url}}" target="_blank" class="dm-text" style="text-decoration: none; font-family: {{tokens.typography.font_display}}; font-size: 20px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: {{tokens.colors.text_primary}};">{{#if tokens.brand.logo_light_url}}{{#if tokens.brand.logo_dark_url}}<img src="{{tokens.brand.logo_light_url}}" alt="{{tokens.brand.name}}" width="{{tokens.brand.logo_width}}" class="light-only" style="display: block; width: {{tokens.brand.logo_width}}px; max-width: 100%; height: auto; border: 0;" /><!--[if !mso]><!--><img src="{{tokens.brand.logo_dark_url}}" alt="{{tokens.brand.name}}" width="{{tokens.brand.logo_width}}" class="dark-only" style="display: none; width: {{tokens.brand.logo_width}}px; max-width: 100%; height: auto; border: 0; max-height: 0; overflow: hidden;" /><!--<![endif]-->{{else}}<img src="{{tokens.brand.logo_light_url}}" alt="{{tokens.brand.name}}" width="{{tokens.brand.logo_width}}" style="display: block; width: {{tokens.brand.logo_width}}px; max-width: 100%; height: auto; border: 0;" />{{/if}}{{else}}{{tokens.brand.name}}{{/if}}</a>
           </div>
         </td>
-        <!--[if mso]></td><td width="40%" valign="middle"><![endif]-->
         <td width="40%" align="right" valign="middle" class="stack-col mobile-center" data-klaviyo-region="true" data-klaviyo-region-width-pixels="216" style="padding-top: 4px;">
           <div class="klaviyo-block klaviyo-text-block">
             <a href="{{utility_url}}" target="_blank" class="dm-sub" style="text-decoration: underline; font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: {{tokens.colors.text_secondary}};">{{utility_label}}</a>
@@ -17,6 +15,5 @@
         </td>
       </tr>
     </table>
-    <!--[if mso]></td></tr></table><![endif]-->
   </td>
 </tr>

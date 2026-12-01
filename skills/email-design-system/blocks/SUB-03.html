@@ -1,0 +1,54 @@
+<!-- EDS | SUB-03 — Cancelled Subscription Winback & 1-Click Reactivation Card -->
+<tr>
+  <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_surface}}; padding: 32px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-card" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+      <tr>
+        <td style="padding: 26px 24px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <p class="dm-text" style="margin: 0 0 8px 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{tokens.colors.accent_highlight}};">{{eyebrow}}</p>
+            <h2 class="dm-text" style="margin: 0 0 18px 0; font-family: {{tokens.typography.font_display}}; font-size: 24px; line-height: 1.22; font-weight: 400; color: {{tokens.colors.text_primary}};">{{headline}}</h2>
+          </div>
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface dm-border" style="background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}}; margin-bottom: 16px;">
+            <tr>
+              <td width="84" valign="middle" style="padding: 14px;">
+                <div class="klaviyo-block klaviyo-image-block">
+                  <img src="{{ event.product_image|default:'./assets/placeholders/product-2.png' }}" alt="{{ event.product_title|default:'Daily Synbiotic Refill Pouch' }}" width="64" style="width: 64px; height: auto; border-radius: 4px; background-color: {{tokens.colors.bg_accent_soft}};" />
+                </div>
+              </td>
+              <td valign="middle" style="padding: 14px 16px 14px 4px;">
+                <div class="klaviyo-block klaviyo-text-block">
+                  <p class="dm-text" style="margin: 0 0 4px 0; font-family: {{tokens.typography.font_body}}; font-size: 15px; font-weight: 700; color: {{tokens.colors.text_primary}};">{{ event.product_title|default:'Daily Synbiotic Refill Pouch' }}</p>
+                  <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 13px; color: {{tokens.colors.text_secondary}};">Paused {{ event.cancelled_at|default:'14 days ago' }} &middot; {{ event.cadence|default:'Every 30 Days' }}</p>
+                </div>
+              </td>
+            </tr>
+          </table>
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface dm-border" style="background-color: {{tokens.colors.bg_surface}}; border: 1px dashed {{tokens.colors.text_primary}}; border-radius: {{tokens.layout.radius_card}}; margin-bottom: 20px;">
+            <tr>
+              <td align="center" style="padding: 12px 16px;">
+                <div class="klaviyo-block klaviyo-text-block">
+                  <p class="dm-text" style="margin: 0; font-family: {{tokens.typography.font_mono}}; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: {{tokens.colors.text_primary}};">{{offer_callout}}</p>
+                </div>
+              </td>
+            </tr>
+          </table>
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto 14px auto;">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_button}}; background-color: {{tokens.colors.accent_primary}};">
+                  <a href="{{ event.reactivate_url|default:'{{reactivate_url}}' }}" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: {{tokens.typography.font_body}}; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_button}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:20pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->{{cta_label}}<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
+            <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 12px; line-height: 1.6; color: {{tokens.colors.text_secondary}};">
+              <a href="{{ event.cadence_url|default:'{{cadence_url}}' }}" target="_blank" class="dm-text" style="color: {{tokens.colors.text_primary}}; text-decoration: underline;">Change cadence instead</a> &nbsp;&middot;&nbsp;
+              <a href="{% update_property_link 'winback_reason' 'too_much_product' '{{tokens.brand.url}}/winback-feedback' %}" target="_blank" style="color: inherit; text-decoration: underline;">Still have plenty on hand</a>
+            </p>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>

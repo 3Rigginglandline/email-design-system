@@ -2,18 +2,20 @@
 <tr>
   <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_surface}}; padding: 20px 32px;">
 
-    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-card" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
-      <tr>
-        <td style="padding: 20px 16px;">
-          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
-            <tr>
-              <td width="33.33%" align="center" style="font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.success_color}};">&#10003; {{step_1}}</td>
-              <td width="33.33%" align="center" style="font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.accent_highlight}};">&#9679; {{step_2}}</td>
-              <td width="33.33%" align="center" class="dm-sub" style="font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 600; color: {{tokens.colors.text_muted}};">&#9675; {{step_3}}</td>
-            </tr>
-          </table>
-        </td>
-      </tr>
-    </table>
+    <div class="klaviyo-block klaviyo-text-block">
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{{tokens.colors.bg_muted}}" class="dm-card" style="background-color: {{tokens.colors.bg_muted}}; border: 1px solid {{tokens.colors.border_subtle}}; border-radius: {{tokens.layout.radius_card}};">
+        <tr>
+          <td style="padding: 20px 16px;">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td width="33.33%" align="center" class="dm-text" style="font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.success_color}};">&#10003; {{step_1}}</td>
+                <td width="33.33%" align="center" class="dm-text" style="font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 700; color: {{tokens.colors.accent_highlight}};">&#9679; {{step_2}}</td>
+                <td width="33.33%" align="center" class="dm-sub" style="font-family: {{tokens.typography.font_body}}; font-size: 12px; font-weight: 600; color: {{tokens.colors.text_muted}};">&#9675; {{step_3}}</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </div>
   </td>
 </tr>

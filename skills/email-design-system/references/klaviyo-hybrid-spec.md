@@ -33,33 +33,34 @@ Every editable section must sit directly on a `<td>` inside a `<tr>` with an exp
 
 ### Supported Editable Block Wrappers
 - **Text Block:** `<div class="klaviyo-block klaviyo-text-block">...</div>`
-- **Image Block:** `<div class="klaviyo-block klaviyo-image-block">...</div>`
+- **Image Block:** `<div class="klaviyo-block klaviyo-image-block">...</div>` (always use for swappable product/hero/avatar images so Klaviyo exposes its click-to-swap image picker)
 - **Drop-Zone Region:** Any `<td data-klaviyo-region="true" data-klaviyo-region-width-pixels="600">` also lets marketers drag native Klaviyo blocks (Buttons, Spacers, Product Feeds, Universal Content) directly above or below inside the region.
 
 ---
 
 ## 2. Universal Content Blocks (1:1 Naming Convention)
 
-Each individual block (`HDR-01.html`, `HERO-01.html`, `PROD-02.html`, `FTR-01.html`, etc.) can be exported and uploaded to Klaviyo's **Universal Content** library (`POST /api/universal-content/`).
+Each individual block (`HDR-01.html`, `HERO-01.html`, `PROD-02.html`, `FTR-01.html`, etc.) can be exported and uploaded to Klaviyo's **Universal Content** library (`POST /api/template-universal-content/`).
 
-- **1:1 Naming Rule:** Repo block ID `PROD-02` → Klaviyo Universal Content name `EDS | PROD-02 — 2-Column Product Grid`.
+- **1:1 Naming Rule:** Repo block ID `PROD-02` → Klaviyo Universal Content name `EDS | PROD-02 — 2-Column Product Grid` (matching `klaviyo_name` in `blocks/manifest.json` and enforced automatically by `scripts/push-klaviyo.mjs --mode universal`).
 - Marketers can drag any saved Universal Content block straight into any `data-klaviyo-region` zone, or reference a saved block programmatically via `<div data-klaviyo-universal-block="BLOCK_ID">&nbsp;</div>`.
+- **Full Template vs. Universal Content:** Full compiled emails (wrapped in `_shell.html`) go to *Klaviyo → Content → Templates → Import* (`POST /api/templates/`); individual block snippets (`--universal-dir`) go to *Universal Content* (`POST /api/template-universal-content/`).
 
 ---
 
 ## 3. Surviving Real Email Clients (Outlook, Gmail, Dark Mode)
 
 ### Outlook Windows (Microsoft Word Engine)
-- **Layout:** Nested `<table>` with `role="presentation" cellpadding="0" cellspacing="0" border="0"`. Never use `display: flex` or `display: grid`.
-- **Multi-column grids:** Wrap 2-col (`300px` / `268px`) and 3-col (`180px`) columns inside `<!--[if mso]><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="50%" valign="top"><![endif]-->` ghost tables so Outlook aligns columns side-by-side while mobile clients stack `.stack-col { display: block !important; width: 100% !important; }`.
-- **Buttons:** Use table-cell background + explicit `border` padding (or MSO padding) so CTA buttons stay crisp and full-sized in Outlook without fragile VML clipping bugs.
+- **Layout:** Nested `<table>` with `role="presentation" cellpadding="0" cellspacing="0" border="0"`. Never use `display: flex`, `display: grid`, or inline `float: right`.
+- **Multi-column grids:** Use clean presentation `<tr>` + `<td>` columns with `.stack-col { display: block !important; width: 100% !important; }` for mobile stacking (or ghost-table wrappers around `inline-block` `<table>` elements — never interleave `<!--[if mso]></td><td><![endif]-->` between real `<td>` cells inside the same `<tr>`).
+- **Buttons & links:** Never wrap a `<table>` directly inside an `<a>` tag (Outlook strips links around block tables); place `<a>` inside the `<td>` with MSO-safe padding (`mso-text-raise` / explicit table-cell background + border padding).
 - **No CSS `background-image` dependencies:** Avoid relying on CSS background images behind live text unless wrapped in VML; prefer clean solid/tinted section bands + foreground images so Hybrid blocks render identically everywhere.
 
 ### Dark Mode Defense (Apple Mail, Gmail iOS, Outlook)
 1. Declare `<meta name="color-scheme" content="light dark">` and `<meta name="supported-color-schemes" content="light dark">` in `<head>`.
 2. Always set explicit `bgcolor` attributes AND inline `background-color` on outer wrapper and section tables so Hybrid wrappers and Klaviyo `.klaviyo-block` interiors don't invert inconsistently.
-3. Include both `@media (prefers-color-scheme: dark)` and `[data-ogsc]` / `[data-ogsb]` (Outlook dark mode selectors) utility classes `.dm-bg`, `.dm-surface`, `.dm-text`, `.dm-muted`.
-4. Never ship a dark transparent PNG logo without either a dark-mode swap (`ATOM-LOGO`) or a light badge/stroke.
+3. Include both `@media (prefers-color-scheme: dark)` and Outlook `[data-ogsc]` / `[data-ogsb]` dark-mode selectors using `_shell.html`'s utility classes: `.dm-canvas`, `.dm-surface`, `.dm-muted`, `.dm-card`, `.dm-border`, `.dm-text`, `.dm-sub`, `.dm-btn`, `.dm-btn-outline`, `.light-only`, and `.dark-only`.
+4. Never ship a dark transparent PNG logo without either a dark-mode swap (`ATOM-LOGO` / `brand.logo_light_url` + `brand.logo_dark_url`) or a light badge/stroke.
 
 ### Klaviyo Inline-Style Overwrite Defense
 When marketers edit copy inside a `klaviyo-text-block`, Klaviyo may rewrite inline `<p>` / `<span>` attributes. Keep typography defaults clean, standard, and directly inlined on headings/paragraphs rather than relying on deeply nested descendant CSS selectors.
@@ -77,4 +78,4 @@ When marketers edit copy inside a `klaviyo-text-block`, Klaviyo may rewrite inli
 | Back-in-Stock / Price Drop | `{{ event.ProductName }}`, `{{ event.Price }}`, `{{ event.ImageURL }}`, `{{ event.URL }}` |
 | Loyalty / Store Credit | `{{ person\|lookup:'loyalty_points'\|default:'0' }}` / `{{ person\|lookup:'store_credit'\|default:'$0' }}` |
 | 1-Click Zero-Party Poll | `{% update_property_link 'skin_goal' 'hydration' 'https://yourstore.com/collections/hydration' %}` |
-| Required Footer Compliance | `{% unsubscribe 'Unsubscribe' %}`, `{% manage_preferences 'Manage Preferences' %}`, `{{ organization.name }}`, `{{ organization.full_address }}` |
+| Required Footer Compliance | `<a href="{% unsubscribe_link %}">Unsubscribe</a>`, `<a href="{% manage_preferences_link %}">Manage Preferences</a>`, `{{ organization.name }}`, `{{ organization.full_address }}` *(never nest `{% unsubscribe '...' %}` inside an `<a>` tag)* |

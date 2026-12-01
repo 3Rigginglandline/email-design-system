@@ -1,14 +1,22 @@
 <!-- EDS | HDR-04 — Promo-Pill & Co-Branded Collab Header -->
 <tr>
-  <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_surface}}; padding: 18px 28px; border-bottom: 1px solid {{tokens.colors.border_subtle}};">
+  <td align="center" bgcolor="{{tokens.colors.bg_surface}}" class="dm-surface dm-border mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: {{tokens.colors.bg_surface}}; padding: 18px 28px; border-bottom: 1px solid {{tokens.colors.border_subtle}};">
     <div class="klaviyo-block klaviyo-text-block">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
         <tr>
           <td align="left" valign="middle" style="font-family: {{tokens.typography.font_display}}; font-size: 17px; letter-spacing: 0.14em; text-transform: uppercase; color: {{tokens.colors.text_primary}};" class="dm-text">
-            <strong>{{tokens.brand.name}}</strong> <span style="color: {{tokens.colors.text_muted}}; font-weight: 400;">&times;</span> <span style="font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.14em;">{{partner_label}}</span>
+            <a href="{{tokens.brand.url}}" target="_blank" class="dm-text" style="text-decoration: none; color: {{tokens.colors.text_primary}};">{{#if tokens.brand.logo_light_url}}{{#if tokens.brand.logo_dark_url}}<img src="{{tokens.brand.logo_light_url}}" alt="{{tokens.brand.name}}" width="{{tokens.brand.logo_width}}" class="light-only" style="display: inline-block; vertical-align: middle; width: {{tokens.brand.logo_width}}px; max-width: 140px; height: auto; border: 0;" /><!--[if !mso]><!--><img src="{{tokens.brand.logo_dark_url}}" alt="{{tokens.brand.name}}" width="{{tokens.brand.logo_width}}" class="dark-only" style="display: none; vertical-align: middle; width: {{tokens.brand.logo_width}}px; max-width: 140px; height: auto; border: 0; max-height: 0; overflow: hidden;" /><!--<![endif]-->{{else}}<img src="{{tokens.brand.logo_light_url}}" alt="{{tokens.brand.name}}" width="{{tokens.brand.logo_width}}" style="display: inline-block; vertical-align: middle; width: {{tokens.brand.logo_width}}px; max-width: 140px; height: auto; border: 0;" />{{/if}}{{else}}<strong>{{tokens.brand.name}}</strong>{{/if}}</a> <span class="dm-sub" style="color: {{tokens.colors.text_muted}}; font-weight: 400;">&times;</span> <span style="font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.14em;">{{partner_label}}</span>
           </td>
           <td align="right" valign="middle">
-            <a href="{{cta_url}}" target="_blank" class="dm-btn" style="display: inline-block; background-color: {{tokens.colors.accent_primary}}; color: {{tokens.colors.accent_text}}; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; padding: 8px 14px; border-radius: {{tokens.layout.radius_badge}};">{{promo_pill}}</a>
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="right">
+              <tr>
+                <td align="center" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="border-radius: {{tokens.layout.radius_badge}}; background-color: {{tokens.colors.accent_primary}};">
+                  <a href="{{cta_url}}" target="_blank" class="dm-btn" style="display: inline-block; padding: 8px 14px; font-family: {{tokens.typography.font_body}}; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; color: {{tokens.colors.accent_text}}; border-radius: {{tokens.layout.radius_badge}}; border: 1px solid {{tokens.colors.accent_primary}}; mso-padding-alt: 0;">
+                    <!--[if mso]><i style="mso-font-width:120%;mso-text-raise:12pt" hidden>&emsp;</i><span style="mso-text-raise:6pt;"><![endif]-->{{promo_pill}}<!--[if mso]></span><i style="mso-font-width:120%;" hidden>&emsp;&#8203;</i><![endif]-->
+                  </a>
+                </td>
+              </tr>
+            </table>
           </td>
         </tr>
       </table>

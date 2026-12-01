@@ -7,11 +7,51 @@
       <p class="dm-sub" style="margin: 0 0 22px 0; font-family: {{tokens.typography.font_body}}; font-size: 14px; color: {{tokens.colors.text_secondary}};">{{subcopy}}</p>
       <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" style="margin: 0 auto 16px auto;">
         <tr>
-          <td style="padding: 0 5px;"><a href="{{ event.extra.review_url|default:tokens.brand.url }}?rating=1" target="_blank" class="dm-card dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a></td>
-          <td style="padding: 0 5px;"><a href="{{ event.extra.review_url|default:tokens.brand.url }}?rating=2" target="_blank" class="dm-card dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a></td>
-          <td style="padding: 0 5px;"><a href="{{ event.extra.review_url|default:tokens.brand.url }}?rating=3" target="_blank" class="dm-card dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a></td>
-          <td style="padding: 0 5px;"><a href="{{ event.extra.review_url|default:tokens.brand.url }}?rating=4" target="_blank" class="dm-card dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a></td>
-          <td style="padding: 0 5px;"><a href="{{ event.extra.review_url|default:tokens.brand.url }}?rating=5" target="_blank" class="dm-btn" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; background-color: {{tokens.colors.accent_primary}}; border: 1px solid {{tokens.colors.accent_primary}}; border-radius: 6px; font-size: 22px; text-decoration: none; color: {{tokens.colors.accent_text}};">&#9733;</a></td>
+          <td style="padding: 0 5px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td width="46" height="46" align="center" valign="middle" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="width: 46px; height: 46px; background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px;">
+                  <a href="{{ event.extra.review_url_1|default:'{{rating_1_url}}' }}" target="_blank" class="dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td style="padding: 0 5px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td width="46" height="46" align="center" valign="middle" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="width: 46px; height: 46px; background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px;">
+                  <a href="{{ event.extra.review_url_2|default:'{{rating_2_url}}' }}" target="_blank" class="dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td style="padding: 0 5px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td width="46" height="46" align="center" valign="middle" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="width: 46px; height: 46px; background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px;">
+                  <a href="{{ event.extra.review_url_3|default:'{{rating_3_url}}' }}" target="_blank" class="dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td style="padding: 0 5px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td width="46" height="46" align="center" valign="middle" bgcolor="{{tokens.colors.bg_surface}}" class="dm-card" style="width: 46px; height: 46px; background-color: {{tokens.colors.bg_surface}}; border: 1px solid {{tokens.colors.text_primary}}; border-radius: 6px;">
+                  <a href="{{ event.extra.review_url_4|default:'{{rating_4_url}}' }}" target="_blank" class="dm-text" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; font-size: 22px; text-decoration: none; color: {{tokens.colors.text_primary}};">&#9733;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td style="padding: 0 5px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+              <tr>
+                <td width="46" height="46" align="center" valign="middle" bgcolor="{{tokens.colors.accent_primary}}" class="dm-btn" style="width: 46px; height: 46px; background-color: {{tokens.colors.accent_primary}}; border: 1px solid {{tokens.colors.accent_primary}}; border-radius: 6px;">
+                  <a href="{{ event.extra.review_url_5|default:'{{rating_5_url}}' }}" target="_blank" class="dm-btn" style="display: block; width: 46px; height: 46px; line-height: 46px; text-align: center; font-size: 22px; text-decoration: none; color: {{tokens.colors.accent_text}};">&#9733;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
         </tr>
       </table>
       <p class="dm-sub" style="margin: 0; font-family: {{tokens.typography.font_body}}; font-size: 11px; color: {{tokens.colors.text_muted}};">1 = Needs work &nbsp;&middot;&nbsp; 5 = Love it</p>
