@@ -13,7 +13,7 @@ You don't need a formal agency brand book. Any of these work:
 - **A Brand DNA Card** (copy [`tokens/brand-dna.template.md`](../tokens/brand-dna.template.md) and fill in the blanks)
 - **Visual Inspiration** (Meta Ad Library links, previous winning emails via Klaviyo MCP, or emails you love from Milled / Really Good Emails)
 
-*(See `PROMPTS.md` in the repository root for copy-paste onboarding prompts and multi-client agency `brands/<client>/tokens.json` workflows.)*
+*(See `PROMPTS.md` in the repository root for copy-paste brand-styling prompts and multi-client agency `brands/<client>/tokens.json` workflows.)*
 
 ### 2. Ask Your AI Agent to Generate Your `tokens.json`
 Paste your inputs into Antigravity, Claude Code, Cursor, or Codex and say:
@@ -36,7 +36,3 @@ Pass `--tokens ./tokens.json` when running the skill's `scripts/build-email.mjs`
 | **6. Logo Rules** | `brand.logo_light_url`, `logo_dark_url`, `logo_width` | Export at 2× display width (`300px` PNG shown at `150px`); protect dark logos for dark mode. |
 | **7. Color Palette** | `bg_canvas`, `bg_surface`, `bg_muted`, `bg_dark`, `text_primary`, `accent_highlight` | Keep body copy and buttons crisp and readable (verified automatically by `scripts/lint-email.mjs --tokens`). |
 | **8. Compliance Footer** | `footer.reason_text`, `nav_links`, `social_links` | Always keep Klaviyo's `<a href="{% unsubscribe_link %}">Unsubscribe</a>` (never nested inside another `<a>`) and `{{ organization.full_address }}`. |
-
----
-
-*Want deeper creative direction SOPs, moodboard frameworks, and Klaviyo mastery trainings? Explore the free [FlowCandy Systems Library](https://flowcandy.com/systems-library).*

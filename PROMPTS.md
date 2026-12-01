@@ -10,12 +10,12 @@ Every prompt below composes clean, inbox-safe **Klaviyo Hybrid (`USER_DRAGGABLE`
 
 ---
 
-## 1. Two-Minute Website URL Onboarding
+## 1. Style From Your Website URL (2 Minutes)
 
 Use this first on any new store. It extracts your visual system, voice rules, and merchandising proof into reusable `./tokens.json` and `./brand-dna.md` files.
 
 ```text
-Use the email-design-system skill to onboard our brand from https://YOURSTORE.com
+Use the email-design-system skill to style our emails to https://YOURSTORE.com
 (inspect the homepage, 2 best-seller product pages, and the About/FAQ page).
 
 1. Create ./tokens.json matching the skill's tokens/default-tokens.json schema with
@@ -32,7 +32,7 @@ Use the email-design-system skill to onboard our brand from https://YOURSTORE.co
 
 ---
 
-## 2. Meta Ad Library & Static Ad Onboarding
+## 2. Match Your Meta Ad Library & Static Ads
 
 Already have winning Meta static ads or landing pages? Match your email creative directly to your highest-ROAS acquisition hooks so post-click scent stays 100% consistent.
 
@@ -75,7 +75,7 @@ Use Klaviyo MCP together with the email-design-system skill.
 
 ---
 
-## 4. Onboard From Figma via Figma MCP
+## 4. Style From Figma via Figma MCP
 
 Have a Figma brand kit or email style guide? Pull exact design tokens directly from Figma into `tokens.json` so every modular block inherits your designer's system.
 
@@ -198,9 +198,9 @@ KLAVIYO_API_KEY="pk_client_private_key" \
     --mode universal
 ```
 
-### Agency Client-Onboarding Prompt (< 10 Minutes per New Retainer)
+### Agency New-Client Setup Prompt (< 10 Minutes per New Retainer)
 ```text
-Onboard a new agency client using email-design-system:
+Style email-design-system to a new agency client:
 - Client slug: [client-slug]
 - Store URL: https://[client-domain].com
 - Optional references: [Figma URL / Meta Ad Library URL / Klaviyo MCP]

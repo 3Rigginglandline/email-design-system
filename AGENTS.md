@@ -8,7 +8,7 @@ This repository is an open-source **Email Design System (EDS)** built by **Will 
 - `skills/email-design-system/tokens/` — Neutral `default-tokens.json` and `brand-dna.template.md`.
 - `skills/email-design-system/references/` — `brand-rules-and-dna.md` (Bring Your Own Brand guide) and `klaviyo-hybrid-spec.md`.
 - `skills/email-design-system/scripts/` — Zero-dependency Node CLI tools (`build-email.mjs`, `lint-email.mjs`, `lint-all.mjs`, `build-gallery.mjs`, `render-preview.mjs`, `push-klaviyo.mjs`).
-- `PROMPTS.md` — Copy-paste Prompt Cookbook for URL, Meta Ad Library, Klaviyo MCP, and Figma MCP onboarding, composing from the 100 blocks, and multi-client Klaviyo agency setups.
+- `PROMPTS.md` — Copy-paste Prompt Cookbook for styling from your URL, Meta Ad Library, Klaviyo MCP, and Figma MCP, composing from the 100 blocks, and multi-client Klaviyo agency setups.
 - `docs/` — Static GitHub Pages interactive 100-block gallery (`docs/index.html`) and preview images for every block (`docs/assets/blocks/*.png`).
 
 ## Verification Before Any Commit

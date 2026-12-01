@@ -7,17 +7,17 @@
   </picture>
 </h1>
 
-**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails your designer won't hate — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>No slop. 100 modular email blocks. Bring your own Brand DNA.**
+**Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop emails tailored exactly to your brand — for Antigravity, Claude Code, Codex, Gemini, Cursor, and Grok.<br>100 modular black-and-white blocks. Style to your own brand. Zero AI slop.**
 
 [![GitHub stars](https://img.shields.io/github/stars/heywillevans/email-design-system?style=flat-square&color=111111)](https://github.com/heywillevans/email-design-system/stargazers)
 [![Modular Blocks](https://img.shields.io/badge/blocks-100%20modular%20blocks-111111?style=flat-square)](#100-modular-blocks-across-16-categories)
 [![skills.sh](https://img.shields.io/badge/skills.sh-heywillevans%2Femail--design--system-111111?style=flat-square)](https://skills.sh/heywillevans/email-design-system)
-[![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-1D63ED?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
+[![Klaviyo Hybrid](https://img.shields.io/badge/Klaviyo-USER__DRAGGABLE-E1087E?style=flat-square)](skills/email-design-system/references/klaviyo-hybrid-spec.md)
 [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)
 
-**[Live Block Gallery](https://heywillevans.github.io/email-design-system/) · [Prompt Cookbook](PROMPTS.md) · [FlowCandy Systems Library](https://flowcandy.com/systems-library) · [Changelog](CHANGELOG.md)**
+**[Live Block Gallery](https://heywillevans.github.io/email-design-system/) · [Prompt Cookbook](PROMPTS.md) · [Changelog](CHANGELOG.md)**
 
-[Why EDS](#why-email-design-system) · [Install](#install) · [Make It Look Like Your Brand](#how-to-make-it-look-like-your-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export) · [All 100 Blocks](#100-modular-blocks-across-16-categories)
+[Why EDS](#why-email-design-system) · [Install](#install) · [Style to Your Own Brand](#style-to-your-own-brand) · [Klaviyo Export](#klaviyo-drag-and-drop-export) · [All 100 Blocks](#100-modular-blocks-across-16-categories)
 
 <br>
 
@@ -27,7 +27,7 @@ npx skills add heywillevans/email-design-system
 
 <br>
 
-<img src="docs/assets/demo.gif" alt="15-second workflow: onboard your Brand DNA from a URL, style 100 modular B&amp;W blocks to match your brand, and edit natively in Klaviyo's drag-and-drop editor" width="880" />
+<img src="docs/assets/demo.gif" alt="15-second workflow: style 100 modular B&amp;W blocks to your own brand from a URL and edit natively in Klaviyo's drag-and-drop editor" width="880" />
 
 </div>
 
@@ -38,7 +38,7 @@ npx skills add heywillevans/email-design-system
 Most AI-generated emails fail in production for the same five reasons: they lock you into raw HTML (no drag-and-drop edits), look like generic walls of slop, vanish in Dark Mode, collapse in Outlook Windows, and bloat past Gmail's **102 KB** clip ceiling (cutting off your unsubscribe footer).
 
 <div align="center">
-  <img src="docs/assets/ai-vs-eds.png" alt="Comparison: Typical AI-generated locked raw HTML email with broken dark mode and Gmail clipping vs. Email Design System modular Klaviyo USER_DRAGGABLE email under 35 KB" width="900" />
+  <img src="docs/assets/ai-vs-eds.png" alt="Before and After: Raw locked AI HTML email clipped at 118 KB vs. Email Design System styled to your exact brand inside Klaviyo drag-and-drop at 24.8 KB" width="900" />
 </div>
 
 <br>
@@ -79,7 +79,7 @@ npx skills add heywillevans/email-design-system
 
 ### Ask Your Agent in Plain Words
 
-- *"Onboard email-design-system to https://yoursite.com"*
+- *"Style email-design-system to https://yoursite.com"*
 - *"Make me a promotional email with a live countdown bar, 3-SKU comparison matrix, Subscribe-vs-One-Time offer, and footer."*
 - *"Create an Abandoned Cart email with Klaviyo dynamic cart line items, an HSA/FSA + 0% APR strip, a 5-star review card, and a 30-day guarantee."*
 - *"Build our Upcoming Subscription Refill email with 1-click Swap / Skip / Add-On actions, a VIP tier progress bar, and an FDA compliance footer."*
@@ -87,21 +87,21 @@ npx skills add heywillevans/email-design-system
 
 ---
 
-## How to Make It Look Like Your Brand
+## Style to Your Own Brand
 
-Out of the box, all 100 blocks ship in clean **black and white** so they never look like someone else's template. Bring your own Brand DNA once and every email you build inherits your exact colors, fonts, button radius, logos, and voice automatically.
+Out of the box, all 100 blocks ship in clean **black and white** so they never look like someone else's template. Layer your own brand on top once and every email you build inherits your exact colors, fonts, button radius, logos, and voice automatically.
 
 ### The 2-Minute Flow
 
-> **You:** *"Onboard email-design-system to https://yoursite.com"*
+> **You:** *"Style email-design-system to https://yoursite.com"*
 >
 > **Agent:**
 > 1. Inspects your homepage, best-seller product pages, and About/FAQ pages
 > 2. Extracts your color palette, display/body fonts + email-safe fallbacks, button radius, light/dark logos, and voice rules
-> 3. Saves reusable `brand-dna.md` and `tokens.json` — every block you compile afterward matches your brand automatically
+> 3. Saves reusable `brand-dna.md` and `tokens.json` — every block you compile afterward is tailored exactly to your brand
 
 Want even tighter brand fidelity? Grab our copy-paste workflows in **[PROMPTS.md](PROMPTS.md)** (and [`references/brand-rules-and-dna.md`](skills/email-design-system/references/brand-rules-and-dna.md)):
-- **Meta Ad Library Onboarding** — feed screenshots or links of your highest-ROAS static ads so email creative matches your acquisition hooks.
+- **Meta Ad Library Sync** — feed screenshots or links of your highest-ROAS static ads so email creative matches your acquisition hooks.
 - **Klaviyo MCP Past-Winner Extraction** — pull your top-converting historical sends via Klaviyo MCP and rebuild them into modular drag-and-drop templates.
 - **Figma MCP Brand Sync** — point the agent at your Figma brand book or email frames for exact spacing, type scales, and hex codes.
 
@@ -120,7 +120,7 @@ agency-workspace/
         └── ...
 ```
 
-Build and push per client with inline scoped API keys (never stored in git) — see the full agency onboarding playbook in **[PROMPTS.md](PROMPTS.md)**.
+Build and push per client with inline scoped API keys (never stored in git) — see the full multi-client agency setup in **[PROMPTS.md](PROMPTS.md)**.
 
 ---
 
@@ -167,12 +167,11 @@ Every major DTC campaign, Klaviyo lifecycle flow, transactional receipt, subscri
 
 Every block uses a **1:1 ID convention** mirroring saved **Klaviyo Universal Content** names, ships in clean black-and-white out of the box, renders cleanly across Desktop (600px), Mobile (375px), Dark Mode, Gmail, Apple Mail, and Outlook, and links straight into the **[Live Block Gallery](https://heywillevans.github.io/email-design-system/)**.
 
-Click any category below to expand all 100 rendered previews (showing **Subscription & Billing** expanded by default):
+Browse all **100 rendered blocks** below — click any preview to inspect its live Desktop/Mobile/Dark Mode render and copy Klaviyo HTML:
 
-<details>
-<summary><b>Headers</b> (4 blocks — <code>HDR-01</code>, <code>HDR-02</code>, <code>HDR-03</code>, <code>HDR-04</code>)</summary>
+**Jump to category:** [Headers](#headers-4-blocks) · [Banners](#banners-5-blocks) · [Heroes](#heroes-5-blocks) · [Text & Editorial](#text--editorial-9-blocks) · [Product Blocks](#product-blocks-12-blocks) · [Dynamic Product Blocks](#dynamic-product-blocks-6-blocks) · [Klaviyo Product Feeds](#klaviyo-product-feeds-2-blocks) · [Category Blocks](#category-blocks-5-blocks) · [Coupon & Offer Blocks](#coupon--offer-blocks-7-blocks) · [CTA & Conversion](#cta--conversion-6-blocks) · [Brand & Comparison](#brand--comparison-6-blocks) · [Testimonials & Reviews](#testimonials--reviews-6-blocks) · [Social Proof & Retention](#social-proof--retention-15-blocks) · [Subscription & Billing](#subscription--billing-3-blocks) · [Footers & Plain-Text](#footers--plain-text-7-blocks) · [Support & FAQ](#support--faq-2-blocks)
 
-<br>
+### Headers (4 blocks)
 
 <table>
   <tr>
@@ -197,12 +196,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Banners</b> (5 blocks — <code>BAN-01</code>, <code>BAN-02</code>, <code>BAN-03</code>, <code>BAN-04</code>, <code>BAN-05</code>)</summary>
-
-<br>
+### Banners (5 blocks)
 
 <table>
   <tr>
@@ -227,12 +222,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Heroes</b> (5 blocks — <code>HERO-01</code>, <code>HERO-02</code>, <code>HERO-03</code>, <code>HERO-04</code>, <code>HERO-05</code>)</summary>
-
-<br>
+### Heroes (5 blocks)
 
 <table>
   <tr>
@@ -257,12 +248,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Text &amp; Editorial</b> (9 blocks — <code>TEXT-01</code>, <code>TEXT-02</code>, <code>TEXT-03</code>, <code>TEXT-04</code>, <code>TEXT-05</code>, <code>TEXT-06</code>, <code>TEXT-07</code>, <code>TEXT-08</code>, <code>TEXT-09</code>)</summary>
-
-<br>
+### Text & Editorial (9 blocks)
 
 <table>
   <tr>
@@ -297,12 +284,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Product Blocks</b> (12 blocks — <code>PROD-01</code>, <code>PROD-02</code>, <code>PROD-03</code>, <code>PROD-04</code>, <code>PROD-05</code>, <code>PROD-06</code>, <code>PROD-07</code>, <code>PROD-08</code>, <code>PROD-09</code>, <code>PROD-10</code>, <code>PROD-11</code>, <code>PROD-12</code>)</summary>
-
-<br>
+### Product Blocks (12 blocks)
 
 <table>
   <tr>
@@ -347,12 +330,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Dynamic Product Blocks</b> (6 blocks — <code>DYN-01</code>, <code>DYN-02</code>, <code>DYN-03</code>, <code>DYN-04</code>, <code>DYN-05</code>, <code>DYN-06</code>)</summary>
-
-<br>
+### Dynamic Product Blocks (6 blocks)
 
 <table>
   <tr>
@@ -377,12 +356,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Klaviyo Product Feeds</b> (2 blocks — <code>KPF-01</code>, <code>KPF-02</code>)</summary>
-
-<br>
+### Klaviyo Product Feeds (2 blocks)
 
 <table>
   <tr>
@@ -397,12 +372,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Category Blocks</b> (5 blocks — <code>CAT-01</code>, <code>CAT-02</code>, <code>CAT-03</code>, <code>CAT-04</code>, <code>CAT-05</code>)</summary>
-
-<br>
+### Category Blocks (5 blocks)
 
 <table>
   <tr>
@@ -427,12 +398,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Coupon &amp; Offer Blocks</b> (7 blocks — <code>CPN-01</code>, <code>CPN-02</code>, <code>CPN-03</code>, <code>CPN-04</code>, <code>CPN-05</code>, <code>CPN-06</code>, <code>CPN-07</code>)</summary>
-
-<br>
+### Coupon & Offer Blocks (7 blocks)
 
 <table>
   <tr>
@@ -467,12 +434,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>CTA &amp; Conversion</b> (6 blocks — <code>CTA-01</code>, <code>CTA-02</code>, <code>CTA-03</code>, <code>CTA-04</code>, <code>CTA-05</code>, <code>CTA-06</code>)</summary>
-
-<br>
+### CTA & Conversion (6 blocks)
 
 <table>
   <tr>
@@ -497,12 +460,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Brand &amp; Comparison</b> (6 blocks — <code>BRND-01</code>, <code>BRND-02</code>, <code>BRND-03</code>, <code>BRND-04</code>, <code>BRND-05</code>, <code>BRND-06</code>)</summary>
-
-<br>
+### Brand & Comparison (6 blocks)
 
 <table>
   <tr>
@@ -527,12 +486,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Testimonials &amp; Reviews</b> (6 blocks — <code>REV-01</code>, <code>REV-02</code>, <code>REV-03</code>, <code>REV-04</code>, <code>REV-05</code>, <code>REV-06</code>)</summary>
-
-<br>
+### Testimonials & Reviews (6 blocks)
 
 <table>
   <tr>
@@ -557,12 +512,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Social Proof &amp; Retention</b> (15 blocks — <code>RET-01</code>, <code>RET-02</code>, <code>RET-03</code>, <code>RET-04</code>, <code>RET-05</code>, <code>RET-05B</code>, <code>RET-06</code>, <code>RET-07</code>, <code>RET-08</code>, <code>RET-09</code>, <code>RET-10</code>, <code>RET-11</code>, <code>RET-12</code>, <code>RET-13</code>, <code>RET-14</code>)</summary>
-
-<br>
+### Social Proof & Retention (15 blocks)
 
 <table>
   <tr>
@@ -617,12 +568,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details open>
-<summary><b>Subscription &amp; Billing</b> (3 blocks — <code>SUB-01</code>, <code>SUB-02</code>, <code>SUB-03</code>)</summary>
-
-<br>
+### Subscription & Billing (3 blocks)
 
 <table>
   <tr>
@@ -637,12 +584,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Footers &amp; Plain-Text</b> (7 blocks — <code>FTR-01</code>, <code>FTR-02</code>, <code>FTR-03</code>, <code>FTR-04</code>, <code>FTR-05</code>, <code>PLAIN-01</code>, <code>PLAIN-02</code>)</summary>
-
-<br>
+### Footers & Plain-Text (7 blocks)
 
 <table>
   <tr>
@@ -677,12 +620,8 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
-<details>
-<summary><b>Support &amp; FAQ</b> (2 blocks — <code>SUP-01</code>, <code>SUP-02</code>)</summary>
-
-<br>
+### Support & FAQ (2 blocks)
 
 <table>
   <tr>
@@ -697,7 +636,6 @@ Click any category below to expand all 100 rendered previews (showing **Subscrip
   </tr>
 </table>
 
-</details>
 
 ---
 
@@ -720,7 +658,5 @@ Contributions are welcome — new modular blocks, CRM adapters (Omnisend, Mailch
 ## About
 
 Built by **Will Evans** and the team at **[FlowCandy](https://flowcandy.com)** — we've built hundreds of Email Design Systems and retention programs for eCommerce brands.
-
-- Explore our free SOPs, playbooks, and trainings in the **[FlowCandy Systems Library](https://flowcandy.com/systems-library)**
 
 If this saves your team hours every week, **star the repo** so other brands and marketers can find it.
