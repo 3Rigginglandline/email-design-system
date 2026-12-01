@@ -1,6 +1,6 @@
 # Contributing to Email Design System
 
-Thank you for contributing to FlowCandy's open-source Email Design System!
+Thank you for contributing to the open-source Email Design System (built by Will Evans at FlowCandy)!
 
 ## What Makes a Great Contribution
 - **New modular blocks** that solve real ecommerce or newsletter layout needs while staying Outlook-safe, dark-mode resilient, and editable in Klaviyo's drag-and-drop editor.

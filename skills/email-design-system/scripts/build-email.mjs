@@ -16,7 +16,7 @@ const SKILL_DIR = path.resolve(__dirname, '..');
 const BLOCKS_DIR = path.join(SKILL_DIR, 'blocks');
 const DEFAULT_TOKENS_PATH = path.join(SKILL_DIR, 'tokens/default-tokens.json');
 
-export const DEFAULT_ASSET_PREFIX = 'https://flowcandy.github.io/email-design-system/assets/placeholders/';
+export const DEFAULT_ASSET_PREFIX = 'https://heywillevans.github.io/email-design-system/assets/placeholders/';
 
 export function deepMerge(base, override) {
   if (!override || typeof override !== 'object') return base;

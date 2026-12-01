@@ -3,11 +3,11 @@
   "version": "1.2.0",
   "description": "Open-source Email Design System & agent skill that builds Klaviyo drag-and-drop (USER_DRAGGABLE) emails with 100 modular eCommerce email blocks across 16 categories you bring your own Brand DNA to.",
   "author": {
-    "name": "FlowCandy",
+    "name": "Will Evans (FlowCandy)",
     "url": "https://flowcandy.com"
   },
-  "repository": "https://github.com/flowcandy/email-design-system",
-  "homepage": "https://flowcandy.github.io/email-design-system/",
+  "repository": "https://github.com/heywillevans/email-design-system",
+  "homepage": "https://heywillevans.github.io/email-design-system/",
   "license": "MIT",
   "keywords": ["email", "email-design-system", "klaviyo", "dtc", "ecommerce", "html-email"],
   "skills": "./skills/"

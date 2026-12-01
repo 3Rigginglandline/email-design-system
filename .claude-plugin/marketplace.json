@@ -1,11 +1,11 @@
 {
-  "name": "flowcandy-email-design-system",
+  "name": "heywillevans-email-design-system",
   "owner": {
-    "name": "FlowCandy",
+    "name": "Will Evans (FlowCandy)",
     "url": "https://flowcandy.com"
   },
   "metadata": {
-    "description": "FlowCandy's open-source Email Design System skill for building Klaviyo drag-and-drop emails.",
+    "description": "Open-source Email Design System skill built by Will Evans (FlowCandy) for Klaviyo drag-and-drop emails.",
     "version": "1.2.0"
   },
   "plugins": [
@@ -15,7 +15,7 @@
       "description": "100 modular Klaviyo Hybrid (USER_DRAGGABLE) email blocks across 16 categories, Brand DNA onboarding, and 1:1 Universal Content export.",
       "version": "1.2.0",
       "author": {
-        "name": "FlowCandy",
+        "name": "Will Evans (FlowCandy)",
         "url": "https://flowcandy.com"
       }
     }

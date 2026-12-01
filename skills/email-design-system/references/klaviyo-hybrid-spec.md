@@ -1,6 +1,6 @@
 # Klaviyo Hybrid (`USER_DRAGGABLE`) & Universal Content Spec
 
-This guide documents the exact technical patterns used across `flowcandy/email-design-system` so every generated email opens cleanly inside **Klaviyo's drag-and-drop editor** without breaking Outlook or dark mode.
+This guide documents the exact technical patterns used across `heywillevans/email-design-system` so every generated email opens cleanly inside **Klaviyo's drag-and-drop editor** without breaking Outlook or dark mode.
 
 ---
 

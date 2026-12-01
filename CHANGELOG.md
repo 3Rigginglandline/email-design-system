@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `flowcandy/email-design-system` are documented in this file.
+All notable changes to `heywillevans/email-design-system` are documented in this file.
 
 ## [1.2.0] - 2026-12-01
 
@@ -13,7 +13,7 @@ All notable changes to `flowcandy/email-design-system` are documented in this fi
 - **Copy-paste Prompt Cookbook & Agency Setup** (`PROMPTS.md`) covering Website URL onboarding, Meta Ad Library onboarding, Klaviyo MCP winning-email extraction, Figma MCP onboarding, composing from the 100 blocks, and multi-client `brands/<client>/tokens.json` agency workflows.
 
 ### Fixed
-- **Production placeholder URLs (`build-email.mjs`, `build-gallery.mjs`):** Default production `assetPrefix` and gallery `klaviyo_html` now emit hosted GitHub Pages placeholder URLs (`https://flowcandy.github.io/email-design-system/assets/placeholders/`) instead of broken relative `./assets/placeholders/` paths while keeping `--preview` and `--asset-prefix` overrideable for local rendering.
+- **Production placeholder URLs (`build-email.mjs`, `build-gallery.mjs`):** Default production `assetPrefix` and gallery `klaviyo_html` now emit hosted GitHub Pages placeholder URLs (`https://heywillevans.github.io/email-design-system/assets/placeholders/`) instead of broken relative `./assets/placeholders/` paths while keeping `--preview` and `--asset-prefix` overrideable for local rendering.
 - **Template compiler (`build-email.mjs`):** Added nested `{{#if tokens.path}}...{{else}}...{{/if}}` conditional support for adaptive logo tokens, clean `previewMode` handling for Klaviyo tags (`{% unsubscribe_link %}`, `{% manage_preferences_link %}`, `{{ organization.* }}`, `{% for %}`/`{% endfor %}`, `{% if %}`/`{% endif %}`), and skill-relative resolution for `--config` and `--tokens`.
 - **HTML, Outlook, Dark Mode & Klaviyo editability across blocks & `_shell.html`:** Fixed nested `<a>` unsubscribe tags in `FTR-01..03,05`, corrupted MSO ghost-table interleaving across 17 multi-column blocks, unclickable `KPF-02` cards, dynamic line-item/shipping/portal URLs in `DYN-01/04`, `SUB-01`, `REV-06`, `CPN-05`, dark-mode contrast in `PROD-07` and 30 light/muted blocks, Outlook `<a>`-wrapping-`<table>` and `float: right` rules, `.klaviyo-image-block` editability across 13 blocks + `RET-08`, and `ATOM-BTN` / `ATOM-LOGO` parity.
 - **Linter hardening (`lint-email.mjs`, `lint-all.mjs`):** Added automated checks for nested `<a>` (including `{% unsubscribe '...' %}` inside `<a>`), relative `src="./"` in full builds, corrupted MSO ghost-table interleaving, `<a>` wrapping `<table>`, inline `float: right`, and `--tokens` CLI contrast validation.

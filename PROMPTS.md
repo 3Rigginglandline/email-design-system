@@ -3,7 +3,7 @@
 High-signal prompts for **Claude Code**, **Cursor**, **Codex**, and **Antigravity** once you have installed `email-design-system`:
 
 ```bash
-npx skills add flowcandy/email-design-system
+npx skills add heywillevans/email-design-system
 ```
 
 Every prompt below composes clean, inbox-safe **Klaviyo Hybrid (`USER_DRAGGABLE`)** templates plus **1:1 Universal Content blocks** from the 100 modular blocks — styled with your own Brand DNA.

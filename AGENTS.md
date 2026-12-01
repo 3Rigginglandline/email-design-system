@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is an open-source **Email Design System (EDS)** maintained by **FlowCandy** — a modular library of **100 Klaviyo drag-and-drop (`USER_DRAGGABLE`) email blocks across 16 categories** and 5 atomic primitives that you bring your own Brand DNA to.
+This repository is an open-source **Email Design System (EDS)** built by **Will Evans** (**FlowCandy**) — a modular library of **100 Klaviyo drag-and-drop (`USER_DRAGGABLE`) email blocks across 16 categories** and 5 atomic primitives that you bring your own Brand DNA to.
 
 ## Repo Map
 - `skills/email-design-system/SKILL.md` — Primary agent instructions for picking blocks, layering Brand DNA tokens, and exporting to Klaviyo.

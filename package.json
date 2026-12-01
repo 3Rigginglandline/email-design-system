@@ -1,14 +1,14 @@
 {
-  "name": "@flowcandy/email-design-system",
+  "name": "@heywillevans/email-design-system",
   "version": "1.2.0",
   "description": "An open-source Email Design System & cross-agent skill with 100 modular Klaviyo drag-and-drop (USER_DRAGGABLE) email blocks across 16 categories and clean Brand DNA styling hooks.",
   "type": "module",
   "license": "MIT",
-  "author": "FlowCandy <hello@flowcandy.com>",
-  "homepage": "https://flowcandy.github.io/email-design-system/",
+  "author": "Will Evans (FlowCandy) <hello@flowcandy.com>",
+  "homepage": "https://heywillevans.github.io/email-design-system/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/flowcandy/email-design-system.git"
+    "url": "https://github.com/heywillevans/email-design-system.git"
   },
   "keywords": [
     "email-design-system",
