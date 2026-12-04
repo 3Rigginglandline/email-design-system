@@ -1,0 +1,79 @@
+{
+  "name": "Elgo Digital | Newsletter | The Reorder Brief",
+  "email_title": "The 3 flows behind every reorder",
+  "preheader": "What we build first for every medical supply brand, plus how Tiger Medical grew returning revenue 33%.",
+  "blocks": [
+    { "id": "HDR-01", "overrides": { "logo_alt": "Elgo Digital" } },
+    {
+      "id": "HERO-03",
+      "overrides": {
+        "eyebrow": "THE REORDER BRIEF",
+        "headline": "Your customers reorder. Does your email notice?",
+        "body": "Medical supply buyers don't shop like DTC shoppers. They run out, they reorder, and they stay loyal when you make it easy.",
+        "cta_label": "See the Case Study",
+        "cta_url": "https://www.elgodigital.com/#lp6-case"
+      }
+    },
+    {
+      "id": "TEXT-02",
+      "overrides": {
+        "eyebrow": "A NOTE FROM LEVI",
+        "greeting": "Hi {{ first_name|default:'there' }},",
+        "body_1": "I've spent nine years in email marketing, and the pattern in medical supply is the same: brands send emails because they know they should, but nobody can point to the revenue. The fix isn't more sends. It's the right email at the right moment.",
+        "body_2": "Below are three flows we build first for every medical supply brand we work with. If you can't find yours in Klaviyo, hit reply and I'll tell you where to start.",
+        "signature": "Levi Goldfarb, Founder"
+      }
+    },
+    {
+      "id": "TEXT-03",
+      "overrides": {
+        "headline": "Three flows that drive reorders",
+        "step_1_title": "Replenishment reminders",
+        "step_1_desc": "Time a reminder to when supplies actually run out, based on product category and order history.",
+        "step_2_title": "Back-in-stock alerts",
+        "step_2_desc": "Medical buyers won't wait. Capture intent when an item sells out and win the order back.",
+        "step_3_title": "Post-delivery follow-up",
+        "step_3_desc": "Check in after the package lands, answer usage questions, and set up the next order."
+      }
+    },
+    {
+      "id": "TEXT-01",
+      "overrides": {
+        "eyebrow": "CASE STUDY · TIGER MEDICAL",
+        "headline": "Returning-customer revenue up 33% in four months.",
+        "body": "We rebuilt segmentation by product category, purchase behavior, and customer type, completed the lifecycle flow suite, and put campaigns on a monthly designed-approved-sent schedule. Email now drives more than 20% of total revenue.",
+        "link_label": "Read the full case study →",
+        "link_url": "https://www.elgodigital.com/#lp6-case"
+      }
+    },
+    {
+      "id": "BRND-01",
+      "overrides": {
+        "u1_title": "31% → 35%",
+        "u1_desc": "Repeat-purchase rate",
+        "u2_title": "+15% AOV",
+        "u2_desc": "Higher average order value",
+        "u3_title": "$70K+ saved",
+        "u3_desc": "In annual software costs"
+      }
+    },
+    {
+      "id": "REV-01",
+      "overrides": {
+        "quote": "“Before, we were sending emails because we knew you were supposed to. Now, every email has a purpose, a goal, and a result.”",
+        "author": "Shmuel Deutsch",
+        "product_ref": "Director, Tiger Medical"
+      }
+    },
+    {
+      "id": "CTA-01",
+      "overrides": {
+        "headline": "Where's your email revenue hiding?",
+        "subtext": "Book a free 15-minute call. We'll look at your Klaviyo account and show you the gaps.",
+        "cta_label": "Book a Free Call",
+        "cta_url": "https://calendly.com/levi-goldfarb/elgo-digital-intro"
+      }
+    },
+    "FTR-02"
+  ]
+}

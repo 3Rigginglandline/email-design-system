@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
+  <title>The 3 flows behind every reorder</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:AllowPNG/>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style type="text/css">
+    html, body {
+      margin: 0 auto !important;
+      padding: 0 !important;
+      height: 100% !important;
+      width: 100% !important;
+      background-color: #F4F6FA;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+    table, td {
+      mso-table-lspace: 0pt !important;
+      mso-table-rspace: 0pt !important;
+      border-collapse: collapse !important;
+    }
+    img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+      -ms-interpolation-mode: bicubic;
+      display: block;
+    }
+    a {
+      color: inherit;
+    }
+    a[x-apple-data-detectors], .unstyle-auto-detected-links a, #MessageViewBody a {
+      border-bottom: 0 !important;
+      cursor: default !important;
+      color: inherit !important;
+      text-decoration: none !important;
+      font-size: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+    }
+    .email-container {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .dark-only { display: none !important; max-height: 0 !important; overflow: hidden !important; mso-hide: all !important; }
+    @media only screen and (max-width: 600px) {
+      .email-container { width: 100% !important; max-width: 100% !important; }
+      .stack-col { display: block !important; width: 100% !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }
+      .stack-gap { padding-bottom: 20px !important; }
+      .mobile-pad { padding-left: 20px !important; padding-right: 20px !important; }
+      .mobile-center { text-align: center !important; }
+      .mobile-full { width: 100% !important; height: auto !important; }
+      .mobile-h1 { font-size: 28px !important; line-height: 1.18 !important; }
+      .mobile-hide { display: none !important; max-height: 0 !important; overflow: hidden !important; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .dm-canvas { background-color: #0E0E0D !important; }
+      .dm-surface { background-color: #181816 !important; }
+      .dm-muted { background-color: #22221F !important; }
+      .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
+      .dm-border { border-color: #34332F !important; }
+      .dm-text { color: #F5F4F0 !important; }
+      .dm-sub { color: #C2BFB7 !important; }
+      .dm-btn { background-color: #0870F1 !important; color: #FFFFFF !important; border-color: #55544E !important; }
+      .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
+      .light-only { display: none !important; max-height: 0 !important; overflow: hidden !important; }
+      .dark-only { display: block !important; max-height: none !important; overflow: visible !important; }
+    }
+    [data-ogsc] .dm-canvas, [data-ogsb] .dm-canvas { background-color: #0E0E0D !important; }
+    [data-ogsc] .dm-surface, [data-ogsb] .dm-surface { background-color: #181816 !important; }
+    [data-ogsc] .dm-muted, [data-ogsb] .dm-muted { background-color: #22221F !important; }
+    [data-ogsc] .dm-card, [data-ogsb] .dm-card { background-color: #242421 !important; border-color: #383733 !important; }
+    [data-ogsc] .dm-border, [data-ogsb] .dm-border { border-color: #34332F !important; }
+    [data-ogsc] .dm-text, [data-ogsb] .dm-text { color: #F5F4F0 !important; }
+    [data-ogsc] .dm-sub, [data-ogsb] .dm-sub { color: #C2BFB7 !important; }
+    [data-ogsc] .dm-btn, [data-ogsb] .dm-btn { background-color: #0870F1 !important; color: #FFFFFF !important; border-color: #55544E !important; }
+    [data-ogsc] .dm-btn-outline, [data-ogsb] .dm-btn-outline { background-color: transparent !important; color: #F5F4F0 !important; border-color: #F5F4F0 !important; }
+    [data-ogsc] .light-only, [data-ogsb] .light-only { display: none !important; max-height: 0 !important; overflow: hidden !important; }
+    [data-ogsc] .dark-only, [data-ogsb] .dark-only { display: block !important; max-height: none !important; overflow: visible !important; }
+  </style>
+</head>
+<body width="100%" bgcolor="#F4F6FA" class="dm-canvas" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #F4F6FA;">
+  <!-- Hidden Preheader + Zero-Width Whitespace Padding (ATOM-PREHEADER) -->
+  <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">
+    What we build first for every medical supply brand, plus how Tiger Medical grew returning revenue 33%.&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;
+  </div>
+  <center role="article" aria-roledescription="email" lang="en" style="width: 100%; background-color: #F4F6FA;" class="dm-canvas">
+    <!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#F4F6FA">
+    <tr><td align="center">
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" align="center">
+    <tr><td>
+    <![endif]-->
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" align="center" class="email-container dm-surface" bgcolor="#FFFFFF" style="max-width: 600px; margin: 0 auto; background-color: #FFFFFF;">
+<!-- EDS | HDR-01 — Minimal Centered Logo Header -->
+<tr>
+  <td align="center" bgcolor="#FFFFFF" class="dm-surface dm-border mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #FFFFFF; padding: 24px 32px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <a href="https://www.elgodigital.com" target="_blank" class="dm-text" style="text-decoration: none; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #0A1630;"><img src="./assets/logo-light.png" alt="Elgo Digital" width="156" class="light-only" style="display: block; margin: 0 auto; width: 156px; max-width: 100%; height: auto; border: 0;" /><!--[if !mso]><!--><img src="./assets/logo-dark.png" alt="Elgo Digital" width="156" class="dark-only" style="display: none; margin: 0 auto; width: 156px; max-width: 100%; height: auto; border: 0; max-height: 0; overflow: hidden;" /><!--<![endif]--></a>
+    </div>
+  </td>
+</tr>
+
+<!-- EDS | HERO-03 — Typography-First Hero -->
+<tr>
+  <td align="center" bgcolor="#F4F6FA" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #F4F6FA; padding: 44px 40px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <p class="dm-text" style="margin: 0 0 10px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #0870F1;">THE REORDER BRIEF</p>
+      <h1 class="mobile-h1 dm-text" style="margin: 0 0 14px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 36px; line-height: 1.08; font-weight: 400; color: #0A1630;">Your customers reorder. Does your email notice?</h1>
+      <p class="dm-sub" style="margin: 0 0 26px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #3D4A5C;">Medical supply buyers don't shop like DTC shoppers. They run out, they reorder, and they stay loyal when you make it easy.</p>
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+  <tr>
+    <td align="center" bgcolor="#0870F1" class="dm-btn" style="border-radius: 12px; background-color: #0870F1;">
+      <a href="https://www.elgodigital.com/#lp6-case" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; color: #FFFFFF; border-radius: 12px; border: 1px solid #0870F1; mso-padding-alt: 0;">
+        <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:21pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->See the Case Study<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+      </a>
+    </td>
+  </tr>
+</table>
+    </div>
+  </td>
+</tr>
+
+<!-- EDS | TEXT-02 — Founder Letter Card -->
+<tr>
+  <td align="center" bgcolor="#F4F6FA" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #F4F6FA; padding: 32px 32px;">
+
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#FFFFFF" class="dm-card" style="background-color: #FFFFFF; border: 1px solid #E3E8F0; border-radius: 12px;">
+      <tr>
+        <td style="padding: 32px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: left;">
+            <p class="dm-text" style="margin: 0 0 10px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #0870F1;">A NOTE FROM LEVI</p>
+            <p class="dm-text" style="margin: 0 0 14px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 20px; color: #0A1630;">Hi {{ first_name|default:'there' }},</p>
+            <p class="dm-sub" style="margin: 0 0 14px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.65; color: #3D4A5C;">I've spent nine years in email marketing, and the pattern in medical supply is the same: brands send emails because they know they should, but nobody can point to the revenue. The fix isn't more sends. It's the right email at the right moment.</p>
+            <p class="dm-sub" style="margin: 0 0 20px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.65; color: #3D4A5C;">Below are three flows we build first for every medical supply brand we work with. If you can't find yours in Klaviyo, hit reply and I'll tell you where to start.</p>
+            <p class="dm-text" style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-style: italic; font-size: 18px; color: #0A1630;">&mdash; Levi Goldfarb, Founder</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- EDS | TEXT-03 — Numbered 3-Step Routine -->
+<tr>
+  <td align="center" bgcolor="#FFFFFF" class="dm-surface mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #FFFFFF; padding: 36px 40px;">
+
+    <div class="klaviyo-block klaviyo-text-block">
+      <h2 class="dm-text" style="margin: 0 0 24px 0; text-align: center; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 26px; line-height: 1.15; font-weight: 400; color: #0A1630;">Three flows that drive reorders</h2>
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tr>
+          <td width="44" valign="top" class="dm-text" style="padding: 0 14px 18px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; color: #0870F1;">01</td>
+          <td valign="top" style="padding-bottom: 18px; border-bottom: 1px solid #E3E8F0;" class="dm-border">
+            <p class="dm-text" style="margin: 0 0 4px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #0A1630;">Replenishment reminders</p>
+            <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; line-height: 1.55; color: #3D4A5C;">Time a reminder to when supplies actually run out, based on product category and order history.</p>
+          </td>
+        </tr>
+        <tr>
+          <td width="44" valign="top" class="dm-text" style="padding: 18px 14px 18px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; color: #0870F1;">02</td>
+          <td valign="top" style="padding: 18px 0; border-bottom: 1px solid #E3E8F0;" class="dm-border">
+            <p class="dm-text" style="margin: 0 0 4px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #0A1630;">Back-in-stock alerts</p>
+            <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; line-height: 1.55; color: #3D4A5C;">Medical buyers won't wait. Capture intent when an item sells out and win the order back.</p>
+          </td>
+        </tr>
+        <tr>
+          <td width="44" valign="top" class="dm-text" style="padding: 18px 14px 0 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; color: #0870F1;">03</td>
+          <td valign="top" style="padding-top: 18px;">
+            <p class="dm-text" style="margin: 0 0 4px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #0A1630;">Post-delivery follow-up</p>
+            <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; line-height: 1.55; color: #3D4A5C;">Check in after the package lands, answer usage questions, and set up the next order.</p>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </td>
+</tr>
+
+<!-- EDS | TEXT-01 — Single-Column Editorial -->
+<tr>
+  <td align="center" bgcolor="#FFFFFF" class="dm-surface mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #FFFFFF; padding: 36px 40px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: left;">
+      <p class="dm-text" style="margin: 0 0 10px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #0870F1;">CASE STUDY · TIGER MEDICAL</p>
+      <h2 class="dm-text" style="margin: 0 0 12px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 26px; line-height: 1.15; font-weight: 400; color: #0A1630;">Returning-customer revenue up 33% in four months.</h2>
+      <p class="dm-sub" style="margin: 0 0 16px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #3D4A5C;">We rebuilt segmentation by product category, purchase behavior, and customer type, completed the lifecycle flow suite, and put campaigns on a monthly designed-approved-sent schedule. Email now drives more than 20% of total revenue.</p>
+      <a href="https://www.elgodigital.com/#lp6-case" target="_blank" class="dm-text" style="font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; text-decoration: underline; color: #0A1630;">Read the full case study →</a>
+    </div>
+  </td>
+</tr>
+
+<!-- EDS | BRND-01 — 3-Column USP Bar -->
+<tr>
+  <td align="center" bgcolor="#F4F6FA" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #F4F6FA; padding: 28px 24px;">
+
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td width="33.33%" valign="top" align="center" class="stack-col stack-gap" style="padding: 0 10px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <p class="dm-text" style="margin: 0 0 8px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 20px; color: #0870F1;">&#10022;</p>
+            <p class="dm-text" style="margin: 0 0 4px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0A1630;">31% → 35%</p>
+            <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; line-height: 1.45; color: #3D4A5C;">Repeat-purchase rate</p>
+          </div>
+        </td>
+        <td width="33.33%" valign="top" align="center" class="stack-col stack-gap" style="padding: 0 10px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <p class="dm-text" style="margin: 0 0 8px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 20px; color: #0870F1;">&#10003;</p>
+            <p class="dm-text" style="margin: 0 0 4px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0A1630;">+15% AOV</p>
+            <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; line-height: 1.45; color: #3D4A5C;">Higher average order value</p>
+          </div>
+        </td>
+        <td width="33.33%" valign="top" align="center" class="stack-col" style="padding: 0 10px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <p class="dm-text" style="margin: 0 0 8px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 20px; color: #0870F1;">&#8634;</p>
+            <p class="dm-text" style="margin: 0 0 4px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0A1630;">$70K+ saved</p>
+            <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; line-height: 1.45; color: #3D4A5C;">In annual software costs</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- EDS | REV-01 — 5-Star Featured Quote -->
+<tr>
+  <td align="center" bgcolor="#F4F6FA" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #F4F6FA; padding: 32px 32px;">
+
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#FFFFFF" class="dm-card" style="background-color: #FFFFFF; border: 1px solid #E3E8F0; border-radius: 12px;">
+      <tr>
+        <td align="center" style="padding: 32px 32px;">
+          <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+            <p class="dm-text" style="margin: 0 0 12px 0; font-size: 16px; letter-spacing: 3px; color: #0870F1;">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p class="dm-text" style="margin: 0 0 16px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 20px; line-height: 1.45; font-style: italic; color: #0A1630;">“Before, we were sending emails because we knew you were supposed to. Now, every email has a purpose, a goal, and a result.”</p>
+            <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #3D4A5C;">Shmuel Deutsch &middot; Director, Tiger Medical</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- EDS | CTA-01 — Centered Closing CTA Band -->
+<tr>
+  <td align="center" bgcolor="#F4F6FA" class="dm-muted mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #F4F6FA; padding: 36px 40px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <h2 class="dm-text" style="margin: 0 0 10px 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; font-weight: 400; color: #0A1630;">Where's your email revenue hiding?</h2>
+      <p class="dm-sub" style="margin: 0 0 22px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.55; color: #3D4A5C;">Book a free 15-minute call. We'll look at your Klaviyo account and show you the gaps.</p>
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+  <tr>
+    <td align="center" bgcolor="#0870F1" class="dm-btn" style="border-radius: 12px; background-color: #0870F1;">
+      <a href="https://calendly.com/levi-goldfarb/elgo-digital-intro" target="_blank" class="dm-btn" style="display: inline-block; padding: 14px 28px; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; color: #FFFFFF; border-radius: 12px; border: 1px solid #0870F1; mso-padding-alt: 0;">
+        <!--[if mso]><i style="mso-font-width:150%;mso-text-raise:21pt" hidden>&emsp;</i><span style="mso-text-raise:10pt;"><![endif]-->Book a Free Call<!--[if mso]></span><i style="mso-font-width:150%;" hidden>&emsp;&#8203;</i><![endif]-->
+      </a>
+    </td>
+  </tr>
+</table>
+    </div>
+  </td>
+</tr>
+
+<!-- EDS | FTR-02 — Minimal Editorial Footer -->
+<tr>
+  <td align="center" bgcolor="#F4F6FA" class="dm-muted dm-border mobile-pad" data-klaviyo-region="true" data-klaviyo-region-width-pixels="600" style="background-color: #F4F6FA; padding: 28px 32px;">
+
+    <div class="klaviyo-block klaviyo-text-block" style="text-align: center;">
+      <p class="dm-sub" style="margin: 0 0 8px 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; line-height: 1.5; color: #3D4A5C;">{{ organization.name }} &middot; {{ organization.full_address }}</p>
+      <p class="dm-sub" style="margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; color: #3D4A5C;">
+        <a href="{% manage_preferences_link %}" class="dm-text" style="color: #0A1630; text-decoration: underline;">Update Preferences</a> &nbsp;&middot;&nbsp;
+        <a href="{% unsubscribe_link %}" class="dm-text" style="color: #0A1630; text-decoration: underline;">Unsubscribe</a>
+      </p>
+    </div>
+  </td>
+</tr>
+
+    </table>
+    <!--[if mso | IE]>
+    </td></tr></table>
+    </td></tr></table>
+    <![endif]-->
+  </center>
+</body>
+</html>
